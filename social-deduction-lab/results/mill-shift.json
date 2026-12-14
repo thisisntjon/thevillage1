@@ -1,0 +1,88 @@
+{
+  "generated_villages": 64,
+  "village_days": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "prize": 40,
+  "invite": 1140,
+  "opening": {
+    "decisions": 512,
+    "clean_final": 195,
+    "clean_repeat": 466,
+    "skip_to_clean": 271,
+    "clean_to_skip": 0,
+    "both_clean_final": 42,
+    "both_clean_repeat": 211,
+    "pairs": 256
+  },
+  "observed_rematches": {
+    "rounds": 451,
+    "after_unreciprocated_clean": 67,
+    "switched_to_skip": 36,
+    "after_mutual_skip": 12,
+    "resumed_mutual_cleanup": 0
+  },
+  "with_vs_without_quips_on_repeat_arm": {
+    "opening_choices": 512,
+    "different_opening_choices": 0,
+    "later_choices": 902,
+    "different_later_choices": 27,
+    "clean_only_with_quips": 19,
+    "skip_only_with_quips": 8
+  },
+  "examples": [
+    {
+      "seed": "61878104324331934658654322886",
+      "day": 2,
+      "name": "Greta",
+      "partner": "Kira",
+      "final": "skip",
+      "repeat": "clean",
+      "final_pay": 5,
+      "repeat_pay": 3,
+      "final_reason": "Skipping improves my expected pay by 1.57 coins. Cleaning puts an expected 3.43 more coins in Kira\u2019s pocket.",
+      "repeat_reason": "If we draw another batch, I give Kira a 78% chance of cleaning after I help and 29% after I skip. Skipping improves my expected pay by 1.57 coins."
+    },
+    {
+      "seed": "61878104324331934658654322886",
+      "day": 2,
+      "name": "Rin",
+      "partner": "Ansel",
+      "final": "skip",
+      "repeat": "clean",
+      "final_pay": 5,
+      "repeat_pay": 3,
+      "final_reason": "Skipping improves my expected pay by 1.67 coins. Cleaning puts an expected 3.33 more coins in Ansel\u2019s pocket.",
+      "repeat_reason": "If we draw another batch, I give Ansel a 84% chance of cleaning after I help and 32% after I skip. Skipping improves my expected pay by 1.67 coins."
+    }
+  ],
+  "first_choice_divergences_after_a_quip": {
+    "warmed": {
+      "seed": "2809474617307757112976539139",
+      "day": 4,
+      "pair_index": 3,
+      "batch": 3,
+      "heard_from": "Otis",
+      "line": "My broom says it enjoyed the company.",
+      "listener": "Alden",
+      "reaction": "When Otis joked, we had both put the work in and I took it in good humor.",
+      "with_quip": "clean",
+      "without_quip": "skip"
+    },
+    "irritated": {
+      "seed": "46247520934399483255944868662",
+      "day": 5,
+      "pair_index": 0,
+      "batch": 3,
+      "heard_from": "Uma",
+      "line": "My broom slept through payday.",
+      "listener": "Alma",
+      "reaction": "When Uma joked, I was the one left with the broom and it rubbed me the wrong way.",
+      "with_quip": "skip",
+      "without_quip": "clean"
+    }
+  }
+}

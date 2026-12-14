@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Engraved stone gatehall, monumental bronze dragon gate, flaring brass lantern, and four travelers at Lanternhold">
+  <defs>
+    <linearGradient id="l-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091310"/>
+      <stop offset="48%" stop-color="#152821"/>
+      <stop offset="100%" stop-color="#283a2e"/>
+    </linearGradient>
+    <linearGradient id="l-bronze" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#5e5037"/>
+      <stop offset="48%" stop-color="#3c3323"/>
+      <stop offset="100%" stop-color="#1d1a13"/>
+    </linearGradient>
+    <linearGradient id="l-stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13221c"/>
+      <stop offset="50%" stop-color="#1f322a"/>
+      <stop offset="100%" stop-color="#12201a"/>
+    </linearGradient>
+    <radialGradient id="l-flare" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6d4" stop-opacity="0.98"/>
+      <stop offset="22%" stop-color="#f2bd61" stop-opacity="0.62"/>
+      <stop offset="56%" stop-color="#b86f2c" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#b86f2c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l-mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192c24" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#101f19" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#08120e" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="l-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="480" fill="url(#l-bg)"/>
+
+  <g fill="none" stroke="#2c4439" stroke-width="1.2" opacity="0.55">
+    <path d="M510 0 L510 480 M620 0 L620 480 M1110 0 L1110 480"/>
+    <path d="M510 74 L1200 74 M510 156 L690 156 M510 242 L690 242 M510 328 L690 328"/>
+    <path d="M1086 156 L1200 156 M1086 242 L1200 242 M1086 328 L1200 328"/>
+  </g>
+
+  <g fill="url(#l-stone)">
+    <rect x="646" y="0" width="56" height="480"/>
+    <rect x="1086" y="0" width="114" height="480"/>
+    <rect x="646" y="0" width="554" height="52"/>
+  </g>
+
+  <path d="M708 480 L708 190 A184 184 0 0 1 1076 190 L1076 480 Z" fill="#172821" stroke="#53685c" stroke-width="3"/>
+  <path d="M726 480 L726 194 A166 166 0 0 1 1058 194 L1058 480 Z" fill="#1d2f27" stroke="#6f654b" stroke-width="2"/>
+  <path d="M746 480 L746 198 A146 146 0 0 1 1038 198 L1038 480 Z" fill="url(#l-bronze)" stroke="#9e824c" stroke-width="2.6"/>
+
+  <line x1="892" y1="52" x2="892" y2="480" stroke="#16140f" stroke-width="6"/>
+  <line x1="892" y1="52" x2="892" y2="480" stroke="#b99756" stroke-width="1" opacity="0.5"/>
+
+  <g fill="none" stroke="#c7a562" stroke-width="2.2" opacity="0.72">
+    <circle cx="892" cy="212" r="92"/>
+    <circle cx="892" cy="212" r="76" stroke-dasharray="6 6" opacity="0.6"/>
+    <circle cx="892" cy="212" r="54" opacity="0.75"/>
+    <path d="M832 230 C834 174 912 148 948 188 C974 218 952 268 908 274 C868 280 848 250 868 224 C884 204 914 208 918 228 C920 242 904 250 894 242" stroke-width="2.8"/>
+    <path d="M852 178 L862 162 L872 174 M928 172 L942 160 L946 176" stroke-width="1.6"/>
+    <rect x="774" y="330" width="96" height="58" rx="3" opacity="0.55"/>
+    <rect x="914" y="330" width="96" height="58" rx="3" opacity="0.55"/>
+    <circle cx="854" cy="306" r="10" stroke-width="2.6"/>
+    <circle cx="930" cy="306" r="10" stroke-width="2.6"/>
+  </g>
+
+  <g fill="#182821" stroke="#364c41" stroke-width="1">
+    <polygon points="484,404 1126,404 1166,426 446,426"/>
+    <polygon points="432,430 1148,430 1188,454 392,454"/>
+    <polygon points="376,458 1172,458 1200,480 348,480"/>
+  </g>
+  <g fill="#f0c46c" opacity="0.65">
+    <ellipse cx="776" cy="414" rx="4" ry="2"/>
+    <ellipse cx="792" cy="418" rx="3.5" ry="1.8"/>
+    <ellipse cx="814" cy="415" rx="4" ry="1.8"/>
+    <ellipse cx="834" cy="442" rx="4.5" ry="2" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.65">
+    <line x1="462" y1="196" x2="462" y2="226" stroke="#516154" stroke-width="2"/>
+    <circle cx="462" cy="196" r="22" fill="url(#l-flare)"/>
+    <circle cx="462" cy="196" r="2.8" fill="#ffe29c"/>
+
+    <line x1="546" y1="186" x2="546" y2="218" stroke="#5b6b5c" stroke-width="2.2"/>
+    <circle cx="546" cy="186" r="28" fill="url(#l-flare)"/>
+    <circle cx="546" cy="186" r="3.2" fill="#ffe5a4"/>
+
+    <line x1="632" y1="176" x2="632" y2="212" stroke="#6a7967" stroke-width="2.4"/>
+    <circle cx="632" cy="176" r="34" fill="url(#l-flare)"/>
+    <circle cx="632" cy="176" r="3.8" fill="#ffecb4"/>
+  </g>
+
+  <g>
+    <line x1="726" y1="108" x2="726" y2="226" stroke="#7d6c4d" stroke-width="3.2"/>
+    <polygon points="714,226 738,226 732,216 720,216" fill="#4f432c"/>
+    <rect x="714" y="226" width="24" height="36" rx="4" fill="#2c2214" stroke="#dfa952" stroke-width="2"/>
+    <rect x="719" y="232" width="14" height="24" rx="2" fill="#fff0b8"/>
+    <circle cx="726" cy="244" r="142" fill="url(#l-flare)" filter="url(#l-glow)"/>
+    <circle cx="726" cy="244" r="8" fill="#fff9df"/>
+  </g>
+
+  <g fill="#0e1814" stroke="#475c50" stroke-width="0.9">
+    <path d="M558 408 L566 364 L580 364 L588 408 Z"/>
+    <circle cx="573" cy="355" r="6"/>
+    <ellipse cx="560" cy="382" rx="6" ry="12" fill="#1b2b23" stroke="#988052" stroke-width="1.2"/>
+
+    <path d="M598 410 L604 378 L620 378 L626 410 Z"/>
+    <circle cx="612" cy="370" r="6"/>
+
+    <path d="M636 408 L644 366 L658 366 L666 408 Z"/>
+    <circle cx="651" cy="357" r="6"/>
+    <path d="M641 366 Q651 356 661 366" fill="none" stroke="#5f866c" stroke-width="2"/>
+
+    <path d="M676 408 L683 364 L696 364 L703 408 Z"/>
+    <circle cx="689" cy="355" r="6"/>
+    <line x1="704" y1="342" x2="698" y2="408" stroke="#928364" stroke-width="2.2"/>
+    <circle cx="704" cy="340" r="3" fill="#f0cb82"/>
+  </g>
+
+  <rect y="330" width="1200" height="150" fill="url(#l-mist)"/>
+</svg>

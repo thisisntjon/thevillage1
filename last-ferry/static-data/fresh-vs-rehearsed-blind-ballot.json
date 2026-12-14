@@ -1,0 +1,228 @@
+{
+  "schema_version": "blind-ballot.v1",
+  "project_id": "lanternhold",
+  "ballot_id": "fresh-vs-rehearsed-w17-c2-t3",
+  "date": "2026-12-11",
+  "prompt_question": "Which performance of The Road Under the Silver would you continue into Chapter 2, and whose choice stood out most?",
+  "context_summary": "Same world seed (17), same take seed (3), same director brief. Labels, rehearsal counts, and rubric scores are stripped until reveal.",
+  "choices": [
+    {
+      "blind_label": "Option A",
+      "headline": "Performance A",
+      "transcript": [
+        {
+          "speaker": "Dungeon Master",
+          "line": "Inez puts the survey needle against the place where the ridge road used to be. A bead of blue fire jumps onto its point.",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "Inez, who will walk with the bucket children if their blue line disappears?",
+          "citation_id": "#E002"
+        },
+        {
+          "speaker": "Inez",
+          "line": "The carriers followed my chalk signs up the pass. They expect me to bring them back.",
+          "citation_id": "#E003"
+        },
+        {
+          "speaker": "Mira",
+          "line": "I heard this from Theo. The crown's map can keep two roads if a guide signs its margin and walks the second route each new moon for a year.",
+          "citation_id": "#E004"
+        },
+        {
+          "speaker": "Theo",
+          "line": "Mira, why does this matter so much to you?",
+          "citation_id": "#E005"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "The old silver rim lifts at one corner. Theo slides a folded archive leaf into the light. At the well road a girl fills two buckets before the blue line moves. Theo's question is still hanging between them. Mira has the floor.",
+          "citation_id": "#E006"
+        },
+        {
+          "speaker": "Mira",
+          "line": "I hammered that silver thin in the guild school. Erase a road often enough and you see the stone through it.",
+          "citation_id": "#E007"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "I'll sign the margin and walk the pass each new moon for a year. My shield can stay at the lower gate when the road needs me.",
+          "citation_id": "#E008"
+        },
+        {
+          "speaker": "Inez",
+          "line": "Bring the pass back. The route was mine when the carriers took it.",
+          "citation_id": "#E009"
+        },
+        {
+          "speaker": "Theo",
+          "line": "“The carriers followed my chalk signs up the pass.” I keep thinking about that answer, Inez.",
+          "citation_id": "#E010"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "The first mountain star appears in the skylight. The plate will hold the next stroke for a year. The six carriers turn their kite broadside to the star. Inez steadies the needle. There is a way to act on what they have heard. The offer still stands.",
+          "citation_id": "#E011"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "A knight in full parade armor makes a remarkably poor well bucket.",
+          "citation_id": "#E012"
+        },
+        {
+          "speaker": "Theo",
+          "line": "You said “I'll sign the margin and walk the pass each new moon for a year.” Rowan, I will hold you to that.",
+          "citation_id": "#E013"
+        },
+        {
+          "speaker": "Inez",
+          "line": "Rowan, why would you take that on yourself?",
+          "citation_id": "#E014"
+        },
+        {
+          "speaker": "Mira",
+          "line": "Keep the well road on its old line. I saw a child slip on that bank at noon, when the markers were still bright.",
+          "citation_id": "#E015"
+        },
+        {
+          "speaker": "Inez",
+          "line": "The well road stays. Draw the pass beside it. The name in the margin will be yours, and I will witness the bargain.",
+          "citation_id": "#E016"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "Two blue lines burn side by side. The coal carriers send down their kite with six names on the tail. The guide owes twelve nights to the pass. Rowan hangs a shield on the survey peg and asks for walking boots.",
+          "citation_id": "#E017"
+        },
+        {
+          "speaker": "Ending",
+          "line": "Two roads on one plate: Two blue lines burn side by side. The coal carriers send down their kite with six names on the tail. The guide owes twelve nights to the pass. Rowan hangs a shield on the survey peg and asks for walking boots.",
+          "citation_id": "#END"
+        }
+      ],
+      "reveal": {
+        "arm_name": "Practiced cast (1,000 rehearsals with learned lore notebooks)",
+        "sha256": "7316ae4253fe16d07dca76d3eff82f7d6dd75eb70208880d984ed062eac088ba",
+        "causal_summary": "Mira recalls the margin clause learned from Theo in rehearsal 2; Rowan volunteers to walk the pass each new moon, unlocking the two-road compromise.",
+        "metrics": {
+          "arm_key": "rehearsed_1000",
+          "rehearsals": 1000,
+          "ending_key": "third",
+          "ending_title": "Two roads on one plate",
+          "ensemble_score": 4.0,
+          "notebook_uses_count": 1
+        }
+      }
+    },
+    {
+      "blind_label": "Option B",
+      "headline": "Performance B",
+      "transcript": [
+        {
+          "speaker": "Dungeon Master",
+          "line": "Inez puts the survey needle against the place where the ridge road used to be. A bead of blue fire jumps onto its point.",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "Keep that blue road. No knight has the right to trade the valley's water for his winter coal.",
+          "citation_id": "#E002"
+        },
+        {
+          "speaker": "Inez",
+          "line": "The old cistern above the lost road has a roof and a spring. Its emergency ladder stops seven rungs short of the lower path.",
+          "citation_id": "#E003"
+        },
+        {
+          "speaker": "Mira",
+          "line": "Keep the well road on its old line. I saw a child slip on that bank at noon, when the markers were still bright.",
+          "citation_id": "#E004"
+        },
+        {
+          "speaker": "Theo",
+          "line": "The king pays by the mile of map ink. When the river bends, I eat well.",
+          "citation_id": "#E005"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "The old silver rim lifts at one corner. Theo slides a folded archive leaf into the light. At the well road a girl fills two buckets before the blue line moves.",
+          "citation_id": "#E006"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "Inez, who will walk with the bucket children if their blue line disappears?",
+          "citation_id": "#E007"
+        },
+        {
+          "speaker": "Inez",
+          "line": "Bring the pass back. The route was mine when the carriers took it.",
+          "citation_id": "#E008"
+        },
+        {
+          "speaker": "Theo",
+          "line": "Draw the pass back in. Six letters came down on a kite this morning. Every one asked for the road home.",
+          "citation_id": "#E009"
+        },
+        {
+          "speaker": "Mira",
+          "line": "The star map and the gate are cast from the same silver. A road rubbed off the map leaves a scar on the plate.",
+          "citation_id": "#E010"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "The first mountain star appears in the skylight. The plate will hold the next stroke for a year. The six carriers turn their kite broadside to the star. Inez steadies the needle. Rowan's question is still hanging between them. Inez has the floor.",
+          "citation_id": "#E011"
+        },
+        {
+          "speaker": "Inez",
+          "line": "I can spell 'north' in six trail hands. Nobody ever asks me how to spell 'sorry.'",
+          "citation_id": "#E012"
+        },
+        {
+          "speaker": "Rowan",
+          "line": "A knight in full parade armor makes a remarkably poor well bucket.",
+          "citation_id": "#E013"
+        },
+        {
+          "speaker": "Theo",
+          "line": "I'll sign the margin and walk the pass each new moon for a year. My class can read their stars by another lamp.",
+          "citation_id": "#E014"
+        },
+        {
+          "speaker": "Mira",
+          "line": "An apprentice once polished a lake off this plate. The fishermen still send him bills.",
+          "citation_id": "#E015"
+        },
+        {
+          "speaker": "Inez",
+          "line": "I'm drawing the pass. Put ropes at the well road before the mist takes the markers.",
+          "citation_id": "#E016"
+        },
+        {
+          "speaker": "Dungeon Master",
+          "line": "Six coal carts begin to trundle down the bright new track. The well keepers tie their buckets together and feel their way along the unlit bank.",
+          "citation_id": "#E017"
+        },
+        {
+          "speaker": "Ending",
+          "line": "A path bought with water: Six coal carts begin to trundle down the bright new track. The well keepers tie their buckets together and feel their way along the unlit bank.",
+          "citation_id": "#END"
+        }
+      ],
+      "reveal": {
+        "arm_name": "Fresh cast (0 rehearsals, starting role cards only)",
+        "sha256": "3b9f031e9acf3587e79a0bdfebb32bcb1917472670852f8bb411e3500c69faa2",
+        "causal_summary": "No prior rehearsal notebooks. Without the mapwright's margin clause recalled on stage, the cast leaves the well road dark.",
+        "metrics": {
+          "arm_key": "fresh_0_rehearsals",
+          "rehearsals": 0,
+          "ending_key": "risk",
+          "ending_title": "A path bought with water",
+          "ensemble_score": 0.8333,
+          "notebook_uses_count": 0
+        }
+      }
+    }
+  ]
+}

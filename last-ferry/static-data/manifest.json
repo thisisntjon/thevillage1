@@ -1,0 +1,211 @@
+{
+  "schema_version": "lanternhold-static-manifest.v1",
+  "project_id": "lanternhold",
+  "date": "2026-12-11",
+  "default_production_id": "w17-c2-t3-r1000",
+  "blind_ballot_schema": "blind-ballot-schema.json",
+  "silver_map_ballot": "silver-map-blind-ballot.json",
+  "fresh_vs_rehearsed_ballot": "fresh-vs-rehearsed-blind-ballot.json",
+  "study_summary": "study_summary.json",
+  "emotions_view": "emotions-100-view.json",
+  "book_studio_sample": "book-studio-sample.json",
+  "silas_fork_snapshot": "silas-fork-snapshot.json",
+  "lanternhold_curve": "lanternhold-curve.json",
+  "astro_pack_manifest": "astro-pack-manifest.json",
+  "productions": [
+    {
+      "id": "w17-c2-t3-r1000",
+      "label": "Silver Map · Take 3 · Fresh (0) vs. Rehearsed (1,000)",
+      "description": "Flagship comparison: fresh cast leaves the well road dark; rehearsed cast recalls Theo's clause and saves both roads.",
+      "world": 17,
+      "chapter": 2,
+      "take": 3,
+      "rehearsals": 1000,
+      "answers": null,
+      "nudge": null,
+      "default": true,
+      "path": "productions/w17-c2-t3-r1000.json",
+      "bytes": 28164,
+      "gzip_bytes": 4861,
+      "sha256": "a1bda820d24d24fc8be2bbfc2670710a66bf167a8cc5bbc94885c4482bad3135"
+    },
+    {
+      "id": "w17-c1-t27-r1000",
+      "label": "The Thirteenth Lantern · Take 27 · Fresh (0) vs. Rehearsed (1,000)",
+      "description": "Opening gatehall adventure comparing fresh vs. 1,000-rehearsal cast on the default take.",
+      "world": 17,
+      "chapter": 1,
+      "take": 27,
+      "rehearsals": 1000,
+      "answers": null,
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c1-t27-r1000.json",
+      "bytes": 28022,
+      "gzip_bytes": 4543,
+      "sha256": "1b895dc7c596d21c33443ae4d155258218e8a757e0fc6a15531fe46267b89acd"
+    },
+    {
+      "id": "w17-c1-t21-r1000",
+      "label": "The Thirteenth Lantern · Take 21 · Same Ending, Different Payer",
+      "description": "Both casts reach 'A lamp on either side', but fresh Theo pays vs. rehearsed Inez.",
+      "world": 17,
+      "chapter": 1,
+      "take": 21,
+      "rehearsals": 1000,
+      "answers": null,
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c1-t21-r1000.json",
+      "bytes": 29163,
+      "gzip_bytes": 4539,
+      "sha256": "cdad4d0d0c827cbc8ef6ad0487a0618a2fbd7a9bdf61a6a42d18dd077c02958f"
+    },
+    {
+      "id": "w17-c2-t14-r0-source-v1",
+      "label": "Silver Map · Take 14 · Source-Aware Answers (Fresh Cast)",
+      "description": "Theo reads the mapwright's leaf at beat 4; Inez cites that reading under source-v1.",
+      "world": 17,
+      "chapter": 2,
+      "take": 14,
+      "rehearsals": 0,
+      "answers": "source-v1",
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c2-t14-r0-source-v1.json",
+      "bytes": 21539,
+      "gzip_bytes": 4147,
+      "sha256": "168efeae312fa6215456e6a6d1339ba9816f940c39c8db9e963b63f003bd54ac"
+    },
+    {
+      "id": "w17-c2-t3-r1000-source-v1",
+      "label": "Silver Map · Take 3 · Source-Aware Answers (1,000 Rehearsals)",
+      "description": "Rehearsed acting habits with onstage-only knowledge isolation (backstage notebooks withheld).",
+      "world": 17,
+      "chapter": 2,
+      "take": 3,
+      "rehearsals": 1000,
+      "answers": "source-v1",
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c2-t3-r1000-source-v1.json",
+      "bytes": 27212,
+      "gzip_bytes": 4744,
+      "sha256": "93bdc501f6a6c61758ba8afff73e3e180d3034175da767eef7e67ffd39c74173"
+    },
+    {
+      "id": "w17-c2-t0-r0-source-v1",
+      "label": "Silver Map · Take 0 · Leaf Nudge Control (Fresh Cast)",
+      "description": "Control arm for the matched leaf-v1 DM invitation test (fresh cast, usual direction).",
+      "world": 17,
+      "chapter": 2,
+      "take": 0,
+      "rehearsals": 0,
+      "answers": "source-v1",
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c2-t0-r0-source-v1.json",
+      "bytes": 20564,
+      "gzip_bytes": 4084,
+      "sha256": "e491353343888c3f4aff738a561e6e259816374bbf8d05e891a0c8991e028bc3"
+    },
+    {
+      "id": "w17-c2-t0-r0-source-v1-leaf-v1",
+      "label": "Silver Map · Take 0 · Leaf Nudge Treatment (Fresh Cast · Null Result)",
+      "description": "DM invites Theo to read the leaf; Theo passes, adding 0 factual answers and 0 ending changes.",
+      "world": 17,
+      "chapter": 2,
+      "take": 0,
+      "rehearsals": 0,
+      "answers": "source-v1",
+      "nudge": "leaf-v1",
+      "default": false,
+      "path": "productions/w17-c2-t0-r0-source-v1-leaf-v1.json",
+      "bytes": 21072,
+      "gzip_bytes": 4179,
+      "sha256": "07c577d9e21618c60c9b26fa50f9c4e3f02dcbee660b80349354411b5fea4743"
+    },
+    {
+      "id": "w17-c2-t5-r1000-source-v1",
+      "label": "Silver Map · Take 5 · Leaf Nudge Control (1,000 Rehearsals)",
+      "description": "Control arm for the matched leaf-v1 DM invitation test (rehearsed cast, usual direction).",
+      "world": 17,
+      "chapter": 2,
+      "take": 5,
+      "rehearsals": 1000,
+      "answers": "source-v1",
+      "nudge": null,
+      "default": false,
+      "path": "productions/w17-c2-t5-r1000-source-v1.json",
+      "bytes": 28149,
+      "gzip_bytes": 4984,
+      "sha256": "de9d7a777c23df45aeed6251a12d3d0180e92eb0fdab0f3e2302771d7f85e833"
+    },
+    {
+      "id": "w17-c2-t5-r1000-source-v1-leaf-v1",
+      "label": "Silver Map · Take 5 · Leaf Nudge Treatment (1,000 Rehearsals · Null Result)",
+      "description": "DM invites Theo to read the leaf; Theo passes (one of 11 rehearsed passes, 0 accepted).",
+      "world": 17,
+      "chapter": 2,
+      "take": 5,
+      "rehearsals": 1000,
+      "answers": "source-v1",
+      "nudge": "leaf-v1",
+      "default": false,
+      "path": "productions/w17-c2-t5-r1000-source-v1-leaf-v1.json",
+      "bytes": 28418,
+      "gzip_bytes": 5092,
+      "sha256": "f4500b6e6921894f6e7bdb182c2a290e2721e33c45e9a82806640ccab8b981a2"
+    }
+  ],
+  "artifacts": {
+    "blind-ballot-schema.json": {
+      "path": "blind-ballot-schema.json",
+      "bytes": 2743,
+      "gzip_bytes": 703,
+      "sha256": "194cb99a94d4e9856b91b27ff3317937957819202be1bf229ecfa60003722d1d"
+    },
+    "silver-map-blind-ballot.json": {
+      "path": "silver-map-blind-ballot.json",
+      "bytes": 6827,
+      "gzip_bytes": 1657,
+      "sha256": "591e185dec215ca77ef3a8a597302e683614ebf7cddb750e3aff01ef765f10ca"
+    },
+    "fresh-vs-rehearsed-blind-ballot.json": {
+      "path": "fresh-vs-rehearsed-blind-ballot.json",
+      "bytes": 10012,
+      "gzip_bytes": 2547,
+      "sha256": "baaa980579a0b3c457d18fa08666426ebb0b29b08a948347dddb6c7ac6414e3b"
+    },
+    "emotions-100-view.json": {
+      "path": "emotions-100-view.json",
+      "bytes": 252668,
+      "gzip_bytes": 13043,
+      "sha256": "07155e11a0473fd6a44be85f590cb0b39fa7c6eb63e3af6a7eef3b1d13836216"
+    },
+    "book-studio-sample.json": {
+      "path": "book-studio-sample.json",
+      "bytes": 8397,
+      "gzip_bytes": 1324,
+      "sha256": "cb321a17ba3aa5a71daf2be6078d55ae08eb0e448958058def1599b0d75930ac"
+    },
+    "study_summary.json": {
+      "path": "study_summary.json",
+      "bytes": 4555,
+      "gzip_bytes": 1969,
+      "sha256": "45e6aec567970be75db78d7c04fb7e671ec1143526e66eb5caa5245e68782244"
+    },
+    "silas-fork-snapshot.json": {
+      "path": "silas-fork-snapshot.json",
+      "bytes": 8252,
+      "gzip_bytes": 2050,
+      "sha256": "7cb84c7683ef73b6d3ceee4e14870e2c6e6a5ccf8e3057a15d370cd45f319fb5"
+    },
+    "lanternhold-curve.json": {
+      "path": "lanternhold-curve.json",
+      "bytes": 1934,
+      "gzip_bytes": 491,
+      "sha256": "b053f8ad49ae50bdc673f6abeee35df6b83e5da075a814ef03dd8ea929f0b2f6"
+    }
+  }
+}

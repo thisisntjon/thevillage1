@@ -1,0 +1,935 @@
+{
+  "version": 1,
+  "checkpoint_digest": "011ee8446872ca601dfa25f6513b89095460ba61aa5876ee1992b5b8e691e7d8",
+  "training_ids": [
+    "bellmaker",
+    "winter_oven",
+    "glass_orchard"
+  ],
+  "heldout_id": "last_ferry",
+  "primary_seed": 27,
+  "stage": 240,
+  "stages": [
+    0,
+    24,
+    60,
+    120,
+    240
+  ],
+  "max_stage": 480,
+  "rubric": {
+    "answered_questions": 2,
+    "callbacks": 2,
+    "owner_voice": 1,
+    "shared_contributors": 3
+  },
+  "test_count": 32,
+  "practice_curve": [
+    {
+      "stage": 0,
+      "takes": 9,
+      "mean_score": 1.6666666666666667
+    },
+    {
+      "stage": 24,
+      "takes": 9,
+      "mean_score": 3.962962962962963
+    },
+    {
+      "stage": 60,
+      "takes": 9,
+      "mean_score": 4.0
+    },
+    {
+      "stage": 120,
+      "takes": 9,
+      "mean_score": 4.0
+    },
+    {
+      "stage": 240,
+      "takes": 9,
+      "mean_score": 4.0
+    }
+  ],
+  "untrained": {
+    "mean_score": 2.28125,
+    "mean_metrics": {
+      "answered_questions": 0.40625,
+      "callbacks": 2.8125,
+      "owner_voice": 0.34375,
+      "shared_contributors": 2.34375,
+      "continuity_errors": 0.0
+    },
+    "moves_per_take": {
+      "answer": 0.40625,
+      "aside": 1.65625,
+      "ask": 1.0625,
+      "disclose": 2.6875,
+      "offer": 1.15625,
+      "press": 3.15625,
+      "recall": 1.875
+    },
+    "endings": {
+      "keep": 17,
+      "third": 14,
+      "risk": 1
+    }
+  },
+  "trained": {
+    "mean_score": 3.96875,
+    "mean_metrics": {
+      "answered_questions": 2.8125,
+      "callbacks": 3.6875,
+      "owner_voice": 1.0,
+      "shared_contributors": 3.0,
+      "continuity_errors": 0.0
+    },
+    "moves_per_take": {
+      "answer": 2.8125,
+      "aside": 0.53125,
+      "ask": 3.0,
+      "disclose": 2.5,
+      "offer": 0.6875,
+      "press": 1.96875,
+      "recall": 0.5
+    },
+    "endings": {
+      "third": 20,
+      "keep": 8,
+      "risk": 4
+    }
+  },
+  "paired": {
+    "higher": 32,
+    "tied": 0,
+    "lower": 0
+  },
+  "cast": [
+    {
+      "seat": 0,
+      "rehearsals": 240,
+      "choices": 720,
+      "solo_mean_score": 2.692708333333333
+    },
+    {
+      "seat": 1,
+      "rehearsals": 240,
+      "choices": 720,
+      "solo_mean_score": 2.8385416666666665
+    },
+    {
+      "seat": 2,
+      "rehearsals": 240,
+      "choices": 720,
+      "solo_mean_score": 2.0572916666666665
+    },
+    {
+      "seat": 3,
+      "rehearsals": 240,
+      "choices": 720,
+      "solo_mean_score": 2.8489583333333335
+    }
+  ],
+  "cases": [
+    {
+      "seed": 27,
+      "untrained": {
+        "score": 3.1666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 811,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 4,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 1,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 812,
+      "untrained": {
+        "score": 3.1666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 813,
+      "untrained": {
+        "score": 3.1666666666666665,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 2,
+          "owner_voice": 1,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 814,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 5,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 815,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 816,
+      "untrained": {
+        "score": 2.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 2,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 817,
+      "untrained": {
+        "score": 2.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 818,
+      "untrained": {
+        "score": 2.5,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 819,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 6,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 820,
+      "untrained": {
+        "score": 2.1666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 821,
+      "untrained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 822,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 823,
+      "untrained": {
+        "score": 2.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 824,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 6,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 825,
+      "untrained": {
+        "score": 3.1666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "risk",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 6,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 826,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 827,
+      "untrained": {
+        "score": 3.5,
+        "ending": "risk",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 828,
+      "untrained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 2,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 829,
+      "untrained": {
+        "score": 3.1666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 2,
+          "callbacks": 1,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 830,
+      "untrained": {
+        "score": 1.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 1,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 831,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 832,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 833,
+      "untrained": {
+        "score": 2.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 4,
+          "owner_voice": 0,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 834,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 835,
+      "untrained": {
+        "score": 1.1666666666666665,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 1,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 836,
+      "untrained": {
+        "score": 3.5,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "risk",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 5,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 837,
+      "untrained": {
+        "score": 0.8333333333333333,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 1,
+          "owner_voice": 0,
+          "shared_contributors": 1,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 838,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 3,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 5,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 839,
+      "untrained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 3,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 2,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 840,
+      "untrained": {
+        "score": 3.5,
+        "ending": "third",
+        "metrics": {
+          "answered_questions": 1,
+          "callbacks": 4,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "risk",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 5,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    },
+    {
+      "seed": 841,
+      "untrained": {
+        "score": 1.6666666666666665,
+        "ending": "keep",
+        "metrics": {
+          "answered_questions": 0,
+          "callbacks": 2,
+          "owner_voice": 0,
+          "shared_contributors": 2,
+          "continuity_errors": 0
+        }
+      },
+      "trained": {
+        "score": 4.0,
+        "ending": "risk",
+        "metrics": {
+          "answered_questions": 3,
+          "callbacks": 5,
+          "owner_voice": 1,
+          "shared_contributors": 3,
+          "continuity_errors": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+# Bringing Kithloom and Story Foundry into Living Village
+
+**Planning status, December 9, 2026.** Our Lanternhold sandbox and Neon's Living Village, including Story Foundry, are developing independently. This document preserves the technical investigation and the earlier merge proposal for reference. The active roadmap is the [Lanternhold project report and master plan](LANTERNHOLD-MASTER-PLAN.md).
+
+**Source locations.** Paths under `living-village-poc/` and `docs/`, along with `AGENTS.md`, refer to the separately managed Living Village workspace inspected for this report. Paths under `kithloom-poc/` refer to the sibling Kithloom package in that workspace. Archived build outputs are identified by their recorded locations.
+
+## Decision
+
+**Choose scope A first. Keep Kithloom independently maintainable under Apache-2.0.** Vendor a pinned copy of the headless Godot kernel and its required license, notices and fixtures. Author Village-specific rules in the Village repository. Bring the voice synthesizer into the presentation layer after the headless feature passes replay tests. Defer the Spotlight camera and the 3D prop collection. One consequence should be readable in dialogue and the adult epilogue before we spend time staging it.
+
+**The first playable story is a childhood pact.** A player earns a confidence and makes a promise. The villager who heard it can later say what was promised and by whom. Someone outside the room can learn it only through a subsequent, attributable telling. The adult villager can remember that specific encounter ten years later. Living Village already emits a `CHILDHOOD_PACT` event and uses the pact in selected adult epilogues. This is a smaller and more revealing first integration than importing all four Lanternhold actors. Pact creation (`living-village-poc/sim/social_engine.gd`) · Adult epilogues (`living-village-poc/sim/world_compiler.gd`)
+
+## What is actually available
+
+| Project | What we can use | What the evidence establishes |
+|---|---|---|
+| **Living Village** | Authoritative world clock, social and wand commands, causal events, per-observer knowledge, pacts and ten-year compiler | The inspected working tree was based on `a1fad2d28e2d` with uncommitted Foundry, Chamber and deduction changes. Current architecture lint passed. The save constant is **19** and the loader rejects other envelope versions. The older Foundry v18 document and test labels describe a different baseline. |
+| **Kithloom** | Witness-scoped personal adaptation, bounded memories, salient recollections, composable dialogue, voice profiles | All five standalone gates passed in an isolated copy with Godot 4.7.2 actually running. JS and Godot matched **`0x18ae04c34ed67a18`** on the Ash Road fixture. The profiler exercised 750 scenarios across seeds and the hygiene scan passed. This digest summarizes selected fields, including memory **count**. Village needs its own hash of memory contents, attribution and rule state. |
+| **Story Foundry** | Environmental interventions, lossless branch snapshots, independent workers, six-axis score, critic, chronicler and replay exports | Its current Godot suite passed **11/11** in an isolated copy. A new Godot process replayed the archived top champion, seed **20261426**, to the exact expected hash at tick **1260**. The archived 100-seed offline run shows 86 wins and 14 losses on its own score, a mean lift of **2.45**, and five exact champion replay checks at the time. The winning branches used storms in **160 of 200** act slots. Every winner was flagged for a flat arc. No reader preferences were measured. |
+| **Lanternhold** | DM brief with three acts and intended ending, four-role reference stories, paired evaluation method, 1,000 training transcripts | In 252 rehearsals a borrowed fact was individually decisive at the final choice. The cast also earned answer credit 215 times when it knew the map clause but replied about chalk signs. Use these as positive and negative examples for Village dialogue. |
+
+Kithloom accomplishment artifact (`kithloom-accomplishments-and-usage-guide.md`, supplied separately) · Kithloom API and merge guide (`kithloom-poc/docs/HOW_TO_USE_AND_MERGE.md`) · Foundry architecture (`docs/STORY_FOUNDRY.md`) · Foundry tournament records (`living-village-poc/build/story_foundry/tournament_100_live/tournament_100.json`) · [Lanternhold sweep](LANTERNHOLD-SWEEP.md)
+
+## Ownership and handoff
+
+| Owner | Responsibility in the combined system |
+|---|---|
+| **Village simulation** | Commits a command outcome once, allocates the canonical event ID, establishes who could observe it, and owns relationships, contract state and the clock. |
+| **Kithloom adapter** | Receives an accepted, observable player encounter for the affected villager. Keeps a bounded personal recollection linked to the originating Village receipt. Supplies salient, attributable material for a response. |
+| **Foundry** | Receives a frozen three-act brief, forks from the same checkpoint, applies a legal environmental nudge or waits, and compares consequences. The intended ending is a direction for the DM. NPCs retain the choice. |
+| **Dialogue, chronicler and presentation** | Dialogue receives the speaker's authorized evidence. The chronicler receives audience-safe receipts from the selected branch. HUD, audio and eventual props consume the committed output without advancing simulation state. |
+
+Keep Village's three global acts and Kithloom's five personal arc stages at their own scales. One resident can be in a personal reversal while the village story is still in Act I. Keep the Lanternhold Python performer weights and discarded rehearsal endings in the research harness. The two-person Village Chamber offers a later stage for performances; it has different roles and mechanics from the four-person Lanternhold company.
+
+## Merge sequence and acceptance
+
+### 1. Establish the real integration baseline
+
+Take a clean staging checkout. Select and review the Foundry hunks in the command bus, replay recorder, worker and Python client. Declare or decouple the Chamber and expected-world-model class dependencies used at parse time. Verify Village mode loads with the Chamber pack disabled and run Chamber mode separately when its prerequisites are present. Keep unrelated deduction and presentation changes with their owners. The older typed-array lint warning did not reproduce in this checkout.
+
+Pin Kithloom's upstream source and manifest by content digest. The local directory is ignored by the host repository and has no nested Git history. Its guide, package and citation metadata currently report different versions. Preserve the license and notice with the import, keep host-specific rules outside the vendor tree, and document how to verify an update. Add the Foundry Godot and Python QA suites explicitly to the integration gate. The current Village launch script invokes Chamber and foundation QA but omits those two Foundry suites. Host boundaries (`AGENTS.md`) · Launch script (`living-village-poc/run-poc.ps1`)
+
+### 2. Bridge one witnessed encounter
+
+Start with an accepted `SOCIAL_VERB` that produces `CHILDHOOD_PACT`. Deliver one observation to the participating villager after Village commits the event. Carry the event ID, tick, actor, observer, location, authorized claim and source. Use `flat_social_ecology` for this slice. Keep Village gossip, NPC-to-NPC commitments and environmental nudges on their native paths. Kithloom's avatar encounter records its counterpart as the player. Its `witnessed=false` flag still allows memory recording and rule evaluation, so the adapter must filter ineligible observers **before calling the kernel**. Keep the standalone duel profile, `personal_foil`, available upstream for its separate one-to-one use case.
+
+**Acceptance:** a qualifying witness remembers one occurrence; an absent villager learns nothing; a later relay credits its source. Replaying or retrying the same receipt adds no second memory. A rejected command leaves both hashes unchanged. A pre-pact save is a usable control. Once this passes, extend the adapter to the remaining accepted social outcomes and then to responsible and dark wand effects using the host's real command names and observer tests. Village commands (`living-village-poc/sim/core/command_bus.gd`) · Kernel implementation (`kithloom-poc/godot/addons/kithloom/kithloom_kernel.gd`)
+
+### 3. Make a memory survive playback, branching and aging
+
+Seed the kernel through its scenario load and define how its encounter clock relates to committed Village events. Serialize the authoritative snapshot, an upstream/rules digest, and the mapping from local memories to durable Village receipts. Retain the provenance of long-lived pacts when the ordinary DAG rolls past its 480-event cap. Load into a validated fresh instance and swap only after success. Specify defaults or migration for previously supported saves and preserve the old disabled-feature replay path. Include nondefault presets and rules in portable replay configuration. Preserve or recompute branch-prefix audit history so comparing branches includes the same history.
+
+The engine can consume RNG while selecting a bark even when history recording is disabled. Commit the selected line and voice descriptor once and let readers consume that result. **Acceptance:** fork before the pact, play both continuations, restart in another process, and reproduce each branch's memories, sources, dialogue, component hashes and adult consequence. Include seed `20261222`, a nondefault preset, an over-retention-length history, an invalid restore, muted audio and repeated HUD reads. The ten-year jump compiles consequences; an epilogue may only assert fulfillment where a settlement event or explicit time-jump rule warrants it. Save and hash contract (`living-village-poc/sim/core/state_hash.gd`) · Bounded event history (`living-village-poc/sim/epistemic/causal_dag.gd`) · Snapshot and replay worker (`living-village-poc/tests/sim_pipe_worker.gd`)
+
+### 4. Direct one scene and judge what the characters say
+
+Freeze the DM's summary, dramatic question, cast roles and motives, act opportunities, intended ending, and allowed public pressures before the run. Ask “What did we promise?” before the encounter, after witnessing it, and after hearing a secondhand account. A relevant answer can quote the pact, express uncertainty, or give a character-specific reason to withhold it. A generic motive alone earns no factual-answer credit. Score this independently of which ending the DM wanted.
+
+Fork between `hold_back` and a legal environmental intervention before the time jump. Check event, branch, actor, action and visibility for material claims in both dialogue and chronicle. A real event number attached to the wrong deed currently passes the chronicler's ID check. Director telemetry includes information actors cannot know, and Chamber transcripts can contain private thoughts. Build separate speaker and reader views. Render from structured, verified facts if generated prose fails. Add voice playback here; switching audio on and off must produce the same transcript and world hash. Chronicler verifier (`living-village-poc/tools/foundry/chronicler.py`) · Chamber actor brief (`living-village-poc/sim/narrative/story_dm.gd`) · Environmental interventions (`living-village-poc/sim/narrative/world_dm_nudge.gd`)
+
+### 5. Decide whether to expand
+
+Start with eight fixed seeds across ordinary situations plus explicit witness, rejected-command and stale-receipt test fixtures. Cross Kithloom on/off with Foundry direction on/off at the same starting state, actor roles, rule set and horizon. Keep a genuine organic branch. To isolate the value of the **selector**, also compare Foundry with a simple seeded selector given exactly the same legal candidate set and branch budget. Equal numbers of identical no-op replays would add no information.
+
+Run the wider 100-seed paired panel once the integrity cases pass. Record heard → used → consequential facts, relevant answers, who paid, ending diversity, intervention frequency, work per accepted story and replay agreement. Score candidate branches with the existing fitness for comparability; separately check whether gains survive excluding score credit attached directly to DM-created events. Give readers shuffled, unlabeled pairs, including identical endings with different personal costs. Measure which continuation they choose and what promise they remember. Use held-out seeds for decisions about expansion.
+
+**Expansion order:** first add a single pooled prop where readers struggle to perceive an established consequence. Compare comprehension with audio and text alone before importing the camera dolly. Next adapt the silver-map bargain into an optional role-based Village adventure. Only a committed two-road ending creates the volunteer's obligation. Stage the first promised walk before the jump, and record fulfillment, breach or an open debt. Introduce DM policy learning or new NPC casting as a later experiment with these same replay and audience controls.
+
+**Host release checks.** Run Kithloom's five gates with the Godot executable present, Village architecture lint, `run_foundry_qa.gd`, `test_story_foundry.py`, and the multiworker pipe tests. Run `run-poc.ps1 -SkipBlender -Capture` on the selected integration checkout for foundation QA, fresh-process prime-tick resume, contention and rejection checks, 3D smoke, export and capture. Add the pact fork, full memory hash and unauthorized-observer fixtures alongside those existing gates. Foundry QA (`living-village-poc/tests/run_foundry_qa.gd`) · Python cross-worker QA (`living-village-poc/tools/foundry/test_story_foundry.py`) · Kithloom CI (`kithloom-poc/tools/ci_guard.mjs`)
+
+**Execution status:** the investigation verified the standalone gates, the current Foundry Godot suite, one historical champion replay, and current Village lint. It also reproduced four kernel edge cases: an unwitnessed input creates a memory, changed memory text retains the portable digest, a bark lookup can advance RNG, and a rejected restore can alter the tick. A clean host integration, save migration proof, full Village build/export and reader panel belong to the implementation phases.

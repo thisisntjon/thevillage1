@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Night Ledger · Dilemma training</title>
+<style>
+:root{--ground:#141f1e;--surface:#1c2c29;--raised:#233731;--line:#3a5147;--ink:#f1ead9;--dim:#b8c7bd;--mint:#b4dba6;--gold:#e4c38d;--serif:Georgia,"Times New Roman",serif;--sans:Inter,"Segoe UI",system-ui,sans-serif;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.5 var(--sans)}
+.wrap{max-width:1180px;margin:auto;padding-inline:clamp(16px,4vw,48px)}header{border-bottom:1px solid var(--line)}.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}.brand{display:flex;gap:13px;align-items:center;font:24px var(--serif)}.moon{border-radius:50%;height:19px;width:19px;margin-left:5px;box-shadow:-6px 3px 0 var(--gold);transform:translateY(-2px)}
+a,summary{color:var(--mint);text-underline-offset:4px}main{padding-block:28px 50px}h1,h2,h3,h4,p,blockquote,dl,dd{margin:0}h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.025em}h1{font-size:clamp(36px,5vw,55px)}h2{font-size:clamp(25px,3vw,33px)}h3{font-size:23px}h4{font-size:19px}
+.lead,.sub,.caption{color:var(--dim)}.lead{max-width:80ch;margin-top:6px}.sub{font-size:14px;margin:4px 0 10px}.caption{font:13px var(--mono)}section{margin-top:18px}
+.results,.branches{display:grid;gap:16px}.results{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.branches{grid-template-columns:repeat(2,minmax(0,1fr))}.panel,.branch{padding:16px;border-radius:8px;border:1px solid var(--line);background:var(--surface);min-width:0}.branch{border-top:3px solid var(--gold)}.branch.trained{border-top-color:var(--mint)}
+.branch h3{margin-bottom:12px}.worker+.worker{margin-top:11px;padding-top:11px;border-top:1px solid var(--line)}.worker-head,.row{display:flex;gap:3px 10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}.amount{font:13px var(--mono);color:var(--dim)}.action{font-size:16px;font-weight:650;color:var(--mint)}.skip{color:var(--gold)}.sealed{color:var(--dim)}.worker p{margin-top:4px}.worker blockquote{margin-top:7px;font:17px var(--serif);color:var(--gold);border-left:2px solid var(--gold);padding-left:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left;font-variant-numeric:tabular-nums}th,td{padding:6px 7px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:550}td:not(:first-child),th:not(:first-child){text-align:right}th:first-child,td:first-child{padding-left:0}td:last-child,th:last-child{padding-right:0}
+details{margin-top:8px}summary{cursor:pointer;font-weight:550}details p{margin:6px 0;color:var(--dim)}.worker details{font-size:13px}.setup{padding-block:14px;border-block:1px solid var(--line);margin:10px 0 12px}
+.fields,.buttons{display:flex;gap:8px 11px;flex-wrap:wrap;align-items:end}label{display:grid;gap:4px;color:var(--dim);font-size:13px;font-weight:550}.fields label{flex:1 1 155px;min-width:0}.fields label:first-child{flex-grow:1.5}button,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:6px;background:var(--raised);min-height:35px;padding:5px 10px;cursor:pointer}select{width:100%;font-size:14px;color:var(--ink);font-weight:400}button.primary{background:var(--mint);color:#203325;font-weight:650}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.stage{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin:12px 0}.stage p{font-weight:600}.round{font:14px var(--mono);color:var(--dim)}#error{color:var(--gold);margin-top:10px}#error:empty{display:none}
+@media(max-width:790px){.results{grid-template-columns:1fr}.results,.branches{gap:9px}.wrap{padding-inline:15px}.panel,.branch{padding:11px}}@media(max-width:540px){.branches{grid-template-columns:1fr}.mast{min-height:52px}.brand{font-size:22px}main{padding-block-start:16px}.fields label:first-child{flex-basis:100%}.fields label{flex-basis:135px}th,td{padding:5px 3px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast"><div class="brand"><span class="moon" aria-hidden="true"></span>Night Ledger</div><a href="/dilemma">Back to the dilemma</a></div></header>
+<main class="wrap">
+  <h1>Did training pay off?</h1>
+  <p class="lead" id="method">Mira, Rowan, Inez and Theo each trained for the coins they earned in a four-round game.</p>
+  <p id="error" role="status">Opening the evaluation…</p>
+  <div id="lab" hidden>
+    <section class="results" aria-label="Held-out evaluation">
+      <article class="panel"><h2>One trained villager</h2>
+        <p class="sub">Average coins per four-round game against the same three untrained neighbors.</p>
+        <table><thead><tr><th>Villager</th><th>Untrained</th><th>Trained</th><th>Change</th></tr></thead><tbody id="individuals"></tbody></table>
+        <details><summary>How often did each earn more?</summary><p>Each arrangement counts once. The interval estimates uncertainty in the mean change across arrangements.</p>
+          <table><thead><tr><th>Villager</th><th>More</th><th>Same</th><th>Less</th><th>95% interval</th></tr></thead><tbody id="gains"></tbody></table>
+        </details>
+      </article>
+      <article class="panel"><h2>All four trained</h2>
+        <p class="sub" id="group-note"></p>
+        <table><thead><tr><th>Outcome</th><th>Untrained</th><th>Trained</th></tr></thead><tbody id="group"></tbody></table>
+      </article>
+    </section>
+    <section aria-label="Replay a held-out game">
+      <h2>Replay an unseen arrangement</h2>
+      <div class="setup"><div class="fields">
+        <label for="case">Slider arrangement<select id="case"></select></label>
+        <label for="focal">Who learned?<select id="focal"></select></label>
+        <label for="pair">Pair to watch<select id="pair"></select></label>
+      </div>
+      <details><summary>Starting sliders and payoffs</summary><table><thead id="slider-head"></thead><tbody id="sliders"></tbody></table>
+        <p>Both clean for 3 coins each. If one cleans alone, they earn 0 and their partner earns 5. Both skipping pays 1 each. Each pairing starts fresh and lasts four rounds.</p></details></div>
+      <div class="buttons"><button id="prev">‹ Previous</button><button id="play" class="primary">Play</button><button id="next">Reveal choices ›</button></div>
+      <div class="stage"><p id="stage" role="status"></p><span id="clock" class="round"></span></div>
+      <div class="branches"><article class="branch"><h3>Untrained</h3><div id="before"></div></article>
+        <article class="branch trained"><h3 id="trained-title">Trained</h3><div id="after"></div></article></div>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const state={report:null,run:null,step:0,serial:0,timer:null,pair:0,loading:false};
+function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function name(id){return state.report.people.find(p=>p.id===id).name;}
+const fmt=n=>n.toLocaleString(undefined,{maximumFractionDigits:2});
+const signed=n=>(n>0?"+":"")+fmt(n);
+const capital=s=>s[0].toUpperCase()+s.slice(1);
+function tr(values,head=false){const row=node("tr");for(const v of values)row.append(node(head?"th":"td",v));return row;}
+function summary(r){
+  const counts=r.training.per_villager.map(p=>p.episodes);
+  const practice=new Set(counts).size===1?" Each practiced in "+fmt(counts[0])+" games.":"";
+  by("method").textContent="Mira, Rowan, Inez and Theo trained for their own coins on "+r.training.arrangements+" slider arrangements."+practice+" Their learned policies were frozen for the "+r.heldout_count+" new arrangements below.";
+  by("individuals").replaceChildren(...r.individuals.map(i=>tr([name(i.id),fmt(i.baseline),fmt(i.trained),signed(i.delta)])));
+  by("gains").replaceChildren(...r.individuals.map(i=>tr([name(i.id),i.better,i.tied,i.worse,i.ci95.map(signed).join(" to ")])));
+  by("group-note").textContent="Combined coins and pair outcomes over the same "+fmt(r.group.pair_rounds)+" rounds.";
+  const outcomes=[["coins","Coins earned"],["both_clean","Both cleaned"],["split","One cleaned"],["both_skip","Both skipped"]];
+  by("group").replaceChildren(...outcomes.map(([k,label])=>tr([label,fmt(r.group.untrained[k]),fmt(r.group.trained[k])])));
+  by("slider-head").replaceChildren(tr(["Villager",...r.traits.map(capital)],true));
+}
+function setSliders(profiles){
+  by("sliders").replaceChildren(...state.report.people.map(p=>tr([p.name,...state.report.traits.map(t=>profiles[p.id][t])])));
+}
+function clock(m){return String(Math.floor(m/60)%24).padStart(2,"0")+":"+String(m%60).padStart(2,"0");}
+function card(d,revealed){
+  const el=node("div",undefined,"worker"),head=node("div",undefined,"worker-head");head.append(node("h4",d.name));el.append(head);
+  if(!revealed){head.append(node("span","Choice sealed","sealed"));return el;}
+  head.append(node("span",d.action==="clean"?"Cleaned":"Skipped","action"+(d.action==="skip"?" skip":"")));
+  el.append(node("p","+"+d.payoff+" coins · wallet "+d.wallet_before+" → "+d.wallet_after,"amount"));
+  if(d.quip)el.append(node("blockquote","“"+d.quip+"”"));
+  const detail=node("details");detail.append(node("summary","Why "+d.name+" chose this"),node("p",d.reason));
+  if(d.heard_quip)detail.append(node("p",d.heard_quip.reason));
+  el.append(detail);return el;
+}
+function last(){return state.run.untrained.pairs[state.pair].rounds.length*2-1;}
+function buttons(){const blocked=state.loading||!state.run;
+  by("prev").disabled=blocked||state.step===0;by("next").disabled=blocked||state.step>=last();
+  by("play").disabled=blocked;by("pair").disabled=blocked;
+  by("play").textContent=state.timer?"Pause":!blocked&&state.step===last()?"Replay":"Play";
+}
+function pause(){clearTimeout(state.timer);state.timer=null;}
+function render(){
+  if(!state.run)return;
+  const index=Math.floor(state.step/2),revealed=state.step%2===1;
+  const first=state.run.untrained.pairs[state.pair].rounds[index],second=state.run.trained.pairs[state.pair].rounds[index];
+  by("before").replaceChildren(...first.decisions.map(d=>card(d,revealed)));by("after").replaceChildren(...second.decisions.map(d=>card(d,revealed)));
+  by("stage").textContent="Round "+first.number+" of "+state.run.untrained.pairs[state.pair].rounds.length+(revealed?" · Choices revealed in both replays":" · Choices sealed in both replays");
+  by("clock").textContent=clock(revealed?first.end_minute:first.minute);
+  by("next").textContent=revealed?"Next round ›":"Reveal choices ›";buttons();
+}
+function step(n){pause();state.step=n;render();}
+function play(){if(!state.run||state.loading)return;if(state.timer){pause();render();return;}
+  if(state.step===last())state.step=0;
+  const tick=()=>{state.step++;if(state.step===last())pause();else state.timer=setTimeout(tick,state.step%2?5300:1700);render();};
+  state.timer=setTimeout(tick,state.step%2?5300:1100);render();
+}
+function syncUrl(){
+  const url=new URL(location.href);url.searchParams.set("case",by("case").value);
+  if(by("focal").value==="all")url.searchParams.delete("focal");else url.searchParams.set("focal",by("focal").value);
+  if(state.pair)url.searchParams.set("pair",String(state.pair));else url.searchParams.delete("pair");
+  history.replaceState(null,"",url);
+}
+async function load(){
+  const serial=++state.serial;pause();state.run=null;state.loading=true;state.step=0;
+  by("before").replaceChildren();by("after").replaceChildren();by("pair").replaceChildren();by("clock").textContent="";by("stage").textContent="Opening the matched replay…";by("error").textContent="";buttons();
+  const cid=Number(by("case").value),focal=by("focal").value==="all"?null:Number(by("focal").value);
+  setSliders(state.report.cases.find(c=>c.id===cid).profiles);
+  by("trained-title").textContent=focal===null?"All four trained":name(focal)+" trained";
+  try{
+    const response=await fetch("/api/dilemma/training",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({case:cid,focal})});
+    const result=await response.json();if(serial!==state.serial)return;if(!response.ok)throw new Error(result.error||"Could not load the replay.");
+    state.run=result;
+    for(const [i,pair] of result.untrained.pairs.entries()){
+      if(focal===null||pair.workers.includes(focal))by("pair").add(new Option(pair.workers.map(name).join(" & "),String(i)));
+    }
+    if(!Array.from(by("pair").options).some(o=>Number(o.value)===state.pair))state.pair=Number(by("pair").options[0].value);
+    by("pair").value=String(state.pair);syncUrl();state.loading=false;render();
+  }catch(e){if(serial===state.serial){by("error").textContent=e.message;by("stage").textContent="Replay unavailable.";state.loading=false;buttons();}}
+}
+by("case").onchange=load;by("focal").onchange=load;
+by("pair").onchange=()=>{state.pair=Number(by("pair").value);syncUrl();step(0);};
+by("prev").onclick=()=>step(Math.max(0,state.step-1));by("next").onclick=()=>step(Math.min(last(),state.step+1));by("play").onclick=play;
+async function openLab(){
+  try{
+    const response=await fetch("/api/dilemma/training"),report=await response.json();
+    if(!response.ok)throw new Error(report.error||"Could not open the training results.");
+    state.report=report;summary(report);
+    for(const c of report.cases)by("case").add(new Option(c.id+". "+c.name,String(c.id)));
+    by("focal").add(new Option("All four villagers","all"));for(const p of report.people)by("focal").add(new Option(p.name+" only",String(p.id)));
+    const params=new URL(location.href).searchParams;
+    if(report.cases.some(c=>String(c.id)===params.get("case")))by("case").value=params.get("case");
+    if(report.people.some(p=>String(p.id)===params.get("focal")))by("focal").value=params.get("focal");
+    state.pair=Number(params.get("pair"))||0;by("lab").hidden=false;await load();
+  }catch(e){by("error").textContent=e.message;}
+}
+openLab();
+</script>
+</body>
+</html>

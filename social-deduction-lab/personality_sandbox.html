@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Night Ledger · Evening replay</title>
+<style>
+:root{--ground:#141f1e;--surface:#1c2c29;--layer:#233732;--line:#3a4f45;--ink:#f1ead9;--dim:#acbbb0;--mint:#b4dba6;--gold:#e4c38d;--red:#f6b69f;--font:Inter,"Segoe UI",system-ui,sans-serif;--serif:Georgia,"Times New Roman",serif;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.48 var(--font)}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button:disabled,input:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button,.box-input,select{border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+button{padding:8px 14px;font-weight:600}
+button:hover:not(:disabled),select:hover{border-color:var(--mint)}
+.primary{color:#203325;background:var(--mint);border-color:var(--mint)}
+.quiet{background:transparent}
+.shell{max-width:1250px;margin:0 auto;padding:0 clamp(16px,4vw,54px)}
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:clamp(15px,4vw,55px);min-height:69px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font:600 25px var(--serif);letter-spacing:-.04em;white-space:nowrap}
+.moon{width:21px;height:21px;display:inline-block;border-radius:50%;box-shadow:-6px 3px 0 var(--gold);transform:translateY(-2px);margin-left:5px}
+nav{align-self:stretch;display:flex;gap:17px}
+nav button{border:0;border-radius:0;background:none;color:var(--dim);font-weight:500;padding:8px 0;border-bottom:2px solid transparent}
+nav button[aria-selected="true"]{color:var(--mint);border-bottom-color:var(--mint)}
+nav a{align-self:center;color:var(--gold);text-underline-offset:4px;font-size:14px}
+.village-actions{display:flex;align-items:center;gap:7px;margin-left:auto}
+.village-actions button,.village-actions select{padding:5px 10px;min-height:36px;height:auto;font-size:14px}
+main{padding-top:26px!important;padding-bottom:50px!important}
+[hidden]{display:none!important}
+h1,h2,h3,h4,p,blockquote{margin:0}
+h1,h2{font:400 clamp(29px,4vw,42px)/1.1 var(--serif);letter-spacing:-.035em}
+h2{font-size:26px}
+h3{font-size:16px} h4{font-size:14px}
+.heading,.section-top{display:flex;gap:15px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.heading{margin-bottom:13px}
+.context,.note,.notice,.meta,.empty{color:var(--dim)}
+.notice{margin-top:8px;font-size:14px}.notice:empty{display:none}.notice.error{color:var(--red)}
+.setup{display:flex;flex-wrap:wrap;align-items:end;gap:8px 16px}
+.setup>button{align-self:end}
+.field{display:grid;gap:4px;color:var(--dim);font-size:13px;font-weight:600}
+.box-input,select{height:38px;padding:5px 10px;font-weight:500}
+#seed{width:21ch;font:14px var(--mono)}#day{width:68px}#mode{min-width:170px}
+.comparison-setup{padding-bottom:18px}
+.assertion{display:grid;gap:2px;min-width:180px}
+input[type=range]{margin:0;width:100%;accent-color:var(--mint);cursor:pointer;min-height:28px}
+.player{padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-top:1px}
+.transport{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.clock{display:flex;gap:9px;align-items:baseline;white-space:nowrap;margin-right:auto;font-family:var(--mono)}
+.clock strong{font-size:29px;line-height:1.15;color:var(--ink);letter-spacing:-.05em}.clock small{color:var(--mint);font-size:13px}
+.controls{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.controls button,.controls select{padding:5px 10px;min-height:32px;height:auto;font-size:13px}
+.controls .primary{min-width:69px}
+#scrub{margin:7px 0 0}.times{display:flex;justify-content:space-between;color:var(--dim);font:12px var(--mono)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:15px}
+.branch{border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:8px;background:var(--surface);min-width:0;overflow-wrap:anywhere}
+.branch:nth-child(2){border-top-color:var(--gold)}
+.branch-head{padding:16px 17px 12px}
+.branch-head .context{color:var(--mint);font-size:13px}
+.branch:nth-child(2) .branch-head .context{color:var(--gold)}
+.reading{border-block:1px solid var(--line);padding:13px 17px}
+.now{display:flex;gap:6px 12px;justify-content:space-between;flex-wrap:wrap}
+.readings{display:flex;flex-wrap:wrap;gap:7px 19px;margin-top:5px}
+.readings span{white-space:nowrap;color:var(--dim);font-size:13px}.readings b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.state-detail{margin-top:7px;border:0}.state-detail summary{padding:3px 0;font-size:13px}.state-detail p{color:var(--dim);font-size:14px}
+.entry-stage{padding:16px 17px;min-height:128px;background:var(--layer)}
+.entry-meta,.meta{font:12px/1.4 var(--mono);overflow-wrap:anywhere}
+.entry-meta{color:var(--gold);margin-bottom:6px}.entry-stage p{font:400 clamp(18px,2.1vw,25px)/1.32 var(--serif)}
+.entry-stage .reply{font:14px/1.45 var(--font);color:var(--dim);border-left:2px solid var(--line);padding-left:9px;margin-top:10px}
+.breakfast-note{border-top:1px solid var(--line);padding:12px 17px}.breakfast-note strong{color:var(--mint)}.breakfast-note p{margin-top:4px}
+.breakfast-note blockquote{margin:10px 0 0;border-left:2px solid var(--gold);padding-left:10px;font:18px/1.38 var(--serif)}
+.object-ledger{padding:13px 17px 16px;border-top:1px solid var(--line)}
+.object-ledger h3{font:22px var(--serif);margin-bottom:9px}
+.object-ledger select{width:100%;max-width:32ch}
+.object-trail{margin:12px 0;padding:0;list-style:none;display:grid;gap:5px}
+.object-trail li{display:grid;grid-template-columns:5ch 1fr;gap:10px;align-items:baseline}
+.object-trail time{font:12px var(--mono);color:var(--gold)}
+.object-mind{border-left:2px solid var(--mint);padding-left:10px;margin-top:10px}
+.object-mind h4{margin:0 0 3px;color:var(--mint)}
+.object-mind p{font-size:14px}
+.object-mind dl{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:7px 0 0;font-size:13px}
+.object-mind dt{color:var(--dim)}.object-mind dd{margin:0;font-variant-numeric:tabular-nums}
+details{border-top:1px solid var(--line)}
+summary{padding:10px 17px;font-size:14px;color:var(--mint);font-weight:600;cursor:pointer}
+.log{max-height:340px;overflow:auto;padding:0 17px 10px;margin:0;list-style:none}
+.log li{border-top:1px solid var(--line);padding:8px 0;display:grid;gap:2px}
+.cast-layout{display:grid;grid-template-columns:minmax(140px,220px) minmax(0,1fr);gap:20px}
+.people{display:flex;flex-direction:column;gap:4px}
+.person{display:flex;align-items:center;gap:10px;text-align:left;padding:8px 10px;border-color:transparent;background:transparent}
+.person[aria-pressed="true"]{background:var(--layer);border-color:var(--line)}
+.initial{width:26px;height:26px;display:inline-grid;place-items:center;border-radius:50%;font:600 15px var(--serif);background:var(--swatch);color:var(--ground);flex:none}
+.profile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:clamp(15px,2.5vw,27px)}
+.identity h2{font-size:32px}.identity .note{font-size:14px;margin-top:3px}
+.traits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin:22px 0}
+.trait label{display:flex;justify-content:space-between;font-weight:600}
+.trait output,.assertion output{font-family:var(--mono);color:var(--mint)}
+.ends{color:var(--dim);display:flex;justify-content:space-between;gap:7px;font-size:12px;line-height:1.3}
+.belief{border-left:3px solid var(--gold);padding-left:13px;margin:16px 0 24px}
+.belief p{color:var(--dim);font-size:13px}.belief blockquote{font:21px var(--serif)}
+.common-ground{margin:0 0 18px;border-block:1px solid var(--line)}
+.common-ground summary{padding:7px 0}
+.common-ground dl{display:grid;grid-template-columns:minmax(6em,auto) 1fr;gap:4px 13px;margin:2px 0 10px;font-size:14px}
+.common-ground dt{color:var(--mint)}.common-ground dd{margin:0}
+.cast-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.mill-intro{max-width:76ch;color:var(--dim);margin-bottom:16px}
+.mill-top{display:flex;flex-wrap:wrap;align-items:end;gap:8px 16px;margin:16px 0}
+.mill-top input[inputmode="numeric"]{width:21ch;font:14px var(--mono)}.mill-top input[type="number"]{width:68px}
+.mill-rules{margin-bottom:18px;border-block:1px solid var(--line)}
+.mill-rules summary{padding:8px 0}
+.mill-rules table{border-collapse:collapse;margin:0 0 12px;text-align:left;font-size:14px}
+.mill-rules th,.mill-rules td{padding:4px 14px 4px 0}
+.mill-rules th{color:var(--dim);font-weight:500}
+.mill-pair-picker{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:14px}
+.mill-stage-label{margin-top:8px;color:var(--dim)}
+.mill-worker{border-top:1px solid var(--line);padding:14px 17px}
+.mill-worker .worker-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:3px 12px}
+.mill-worker .worker-head strong{font-size:17px}.mill-worker .earned{color:var(--gold);font:14px var(--mono)}
+.mill-worker p,.mill-worker details{margin-top:4px}
+.mill-worker details{border:none}.mill-worker summary{padding:3px 0;font-size:13px}
+.mill-worker blockquote{border-left:2px solid var(--gold);margin:10px 0 0;padding-left:10px;font:19px/1.35 var(--serif)}
+.mill-footer{border-top:1px solid var(--line);padding:10px 17px;color:var(--dim);font-size:14px}
+.bike-holder{padding:8px 17px;color:var(--dim);font-size:14px}
+.bike-assessment{border-top:1px solid var(--line);padding:14px 17px}
+.bike-assessment dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:8px 0}
+.bike-assessment dt{color:var(--dim)}.bike-assessment dd{margin:0;font:14px var(--mono);align-self:center}
+.bike-assessment p{font-size:14px}.bike-decision{font:26px var(--serif);color:var(--mint);margin-bottom:6px}
+.bike-assessment details{margin-top:8px}.bike-assessment summary{padding:6px 0}
+.bike-decision.keep{color:var(--gold)}
+@media(max-width:700px){.pair,.cast-layout{grid-template-columns:1fr}.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.person{justify-content:center}.person .initial{display:none}.bar{min-height:59px}.player{padding:12px}.entry-stage{min-height:0}}
+@media(max-width:440px){.traits{grid-template-columns:1fr}.bar{gap:14px}.brand{font-size:21px}.clock{width:100%}nav{gap:10px}nav button{font-size:14px}.setup{gap:7px 10px}.context{font-size:14px}.people{gap:1px}.person{padding:6px 3px}main{padding-top:18px!important}}
+.identity #person-background:not(:empty){margin-top:10px;max-width:65ch}
+@media(max-width:650px){.bar{gap:0 14px;padding-block:8px}.village-actions{order:1;margin-left:auto}.bar nav{order:2;width:100%}}
+@media(max-width:650px){.bar nav{flex-wrap:wrap;gap:0 13px}}
+@media(max-width:440px){.village-actions{gap:4px}.village-actions button,.village-actions select{font-size:12px;padding:5px 6px}.person{min-width:0;overflow-wrap:anywhere}}
+</style>
+<header><div class="shell bar">
+  <div class="brand"><i class="moon" aria-hidden="true"></i>Night Ledger</div>
+  <nav aria-label="Sandbox views"><button id="replay-tab" aria-selected="true">Evening replay</button>
+    <button id="mill-tab" aria-selected="false">Mill shift</button>
+    <button id="bicycle-tab" aria-selected="false">Late bicycle</button>
+    <button id="cast-tab" aria-selected="false">Personalities</button>
+    <a id="dilemma-link" href="/dilemma">Prisoner’s dilemma</a><a href="/story">Story theatre</a></nav>
+  <div class="village-actions">
+   <button type="button" id="new-village" class="primary" disabled>New village</button>
+   <select id="cast-library" aria-label="Load a cast" disabled>
+    <option value="">Load cast…</option><option value="saved">Saved cast</option><option value="original">Original cast · Seed 27</option>
+   </select>
+  </div>
+</div></header>
+<main class="shell">
+<section id="replay-view" aria-labelledby="replay-title">
+  <div class="heading"><h1 id="replay-title">Evening replay</h1><span class="context" id="offer"></span></div>
+  <form class="comparison-setup" id="setup">
+    <div class="setup">
+      <label class="field">Village seed<input class="box-input" id="seed" type="text" inputmode="numeric" required maxlength="40" pattern="-?[0-9]{1,39}" autocomplete="off" spellcheck="false"></label>
+      <label class="field">Evening<input class="box-input" id="day" type="number" step="1" min="1" max="30" required></label>
+      <label class="field">Change only<select id="mode"><option value="supper">Supper</option><option value="assertiveness">Assertiveness</option></select></label>
+      <div id="assert-wrap" class="assertion" hidden>
+        <label class="field" for="fork-assert">Comparison assertiveness <output id="fork-value"></output></label>
+        <input id="fork-assert" type="range" min="0" max="100" value="85" aria-label="Comparison assertiveness">
+      </div>
+      <button class="primary" id="run" type="submit" disabled>Run comparison</button>
+    </div>
+    <p class="notice" id="run-status" role="status"></p>
+  </form>
+  <div class="player">
+   <div class="transport">
+    <div class="clock"><small id="clock-day">Village clock</small><strong id="clock">—</strong></div>
+    <div class="controls">
+      <button id="prev" type="button" disabled aria-label="Previous event">‹ Previous</button>
+      <button id="play" class="primary" type="button" disabled>Play</button>
+      <button id="next" type="button" disabled aria-label="Next event">Next ›</button>
+      <select id="speed" aria-label="Playback speed"><option value="1">1× speed</option><option value="2">2× speed</option><option value="4">4× speed</option></select>
+      <button id="breakfast" type="button" disabled>Breakfast &amp; rolls</button>
+    </div>
+   </div>
+   <input id="scrub" type="range" min="0" max="1" step="1" value="0" aria-label="Shared village clock" disabled>
+   <div class="times"><span id="start-time">Before supper</span><span id="end-time">After breakfast</span></div>
+  </div>
+  <div class="pair" id="branches"></div>
+</section>
+<section id="mill-view" aria-labelledby="mill-title" hidden>
+  <div class="heading"><h1 id="mill-title">The mill shift</h1><span class="context">Cooperation experiment</span></div>
+  <p class="mill-intro">Eight villagers pair up at the mill. Each privately decides whether to clean their station. Watch the same workers hear two different offers for their next shift.</p>
+  <form id="mill-setup" class="mill-top">
+    <label class="field">Village seed<input class="box-input" id="mill-seed" type="text" inputmode="numeric" required maxlength="40" pattern="-?[0-9]{1,39}" autocomplete="off" spellcheck="false"></label>
+    <label class="field">Day<input class="box-input" id="mill-day" type="number" min="1" max="30" step="1" required></label>
+    <button class="primary" id="mill-run" type="submit" disabled>Run mill shift</button>
+  </form>
+  <details class="mill-rules"><summary>What the workers can earn</summary>
+    <table><thead><tr><th>Your decision</th><th>If your partner cleans</th><th>If your partner skips</th></tr></thead>
+    <tbody><tr><td>Clean</td><td>3 coins</td><td>0 coins</td></tr><tr><td>Skip</td><td>5 coins</td><td>1 coin</td></tr></tbody></table>
+    <p class="note">The wallets start with the villagers’ own money. Earnings stay in that version of the mill experiment.</p>
+  </details>
+  <p class="notice" id="mill-status" role="status"></p>
+  <div class="player" id="mill-player" hidden>
+    <div class="transport">
+      <div class="clock"><small id="mill-clock-day"></small><strong id="mill-clock"></strong></div>
+      <label class="mill-pair-picker">Follow pair <select id="mill-pair"></select></label>
+      <div class="controls">
+        <button type="button" id="mill-prev" aria-label="Previous mill event">‹ Previous</button>
+        <button type="button" class="primary" id="mill-play">Play</button>
+        <button type="button" id="mill-next" aria-label="Next mill event">Next ›</button>
+      </div>
+    </div>
+    <p class="mill-stage-label" id="mill-stage" aria-live="polite"></p>
+  </div>
+  <div class="pair" id="mill-branches"></div>
+</section>
+<section id="bicycle-view" aria-labelledby="bicycle-title" hidden>
+  <div class="heading"><h1 id="bicycle-title">The late bicycle</h1><span class="context" id="bicycle-names"></span></div>
+  <p class="mill-intro">A neighbor brings a borrowed bicycle back late. The next morning they ask to borrow it again. Replay the same return with two different views of the blocked bridge.</p>
+  <form id="bicycle-setup" class="mill-top">
+    <label class="field">Village seed<input class="box-input" id="bicycle-seed" type="text" inputmode="numeric" required maxlength="40" pattern="-?[0-9]{1,39}" autocomplete="off" spellcheck="false"></label>
+    <label class="field">Day of loan<input class="box-input" id="bicycle-day" type="number" min="1" max="30" step="1" required></label>
+    <button class="primary" id="bicycle-run" type="submit" disabled>Run bicycle replay</button>
+  </form>
+  <p class="notice" id="bicycle-status" role="status"></p>
+  <div class="player" id="bicycle-player" hidden>
+    <div class="transport">
+      <div class="clock"><small id="bicycle-clock-day"></small><strong id="bicycle-clock"></strong></div>
+      <label class="mill-pair-picker">Scene <select id="bicycle-scene"></select></label>
+      <div class="controls">
+        <button type="button" id="bicycle-prev" aria-label="Previous bicycle event">‹ Previous</button>
+        <button type="button" id="bicycle-play" class="primary">Play</button>
+        <button type="button" id="bicycle-next" aria-label="Next bicycle event">Next ›</button>
+      </div>
+    </div>
+    <p class="mill-stage-label" id="bicycle-stage" aria-live="polite"></p>
+    <p class="note" id="bicycle-source" hidden></p>
+  </div>
+  <div class="pair" id="bicycle-branches"></div>
+</section>
+<section id="cast-view" aria-labelledby="cast-title" hidden>
+ <div class="heading"><h1 id="cast-title">Village personalities</h1></div>
+ <p class="note" id="cast-note">These settings apply from day one in both paths.</p>
+ <div class="belief"><p>All eight villagers believe</p><blockquote id="belief"></blockquote></div>
+ <details class="common-ground"><summary>What every villager starts with</summary><dl id="baseline-facts"></dl></details>
+ <div class="cast-layout">
+  <div class="people" id="people" aria-label="Choose a villager"></div>
+  <div class="profile">
+    <div class="identity"><h2 id="person-name">Villager</h2><p class="note" id="person-goal"></p><p id="person-background"></p><p class="note" id="person-humor"></p></div>
+    <div class="traits" id="traits"></div>
+    <div class="cast-actions"><button type="button" class="primary" id="try-cast">Replay with this cast</button>
+    <button type="button" id="try-mill">Watch their mill shift</button>
+    <button type="button" id="save-cast">Save cast</button></div>
+    <p class="notice" id="cast-status" role="status"></p>
+  </div>
+ </div>
+</section>
+</main>
+<script>
+"use strict";
+const by = id => document.getElementById(id);
+const colors = ["#e79870","#a5c981","#d5a2de","#78c9d4","#e8bd78","#e597af","#99b9ec","#bfd98c"];
+const limits = {
+  attention:["Broad strokes","Notices details"], improvisation:["Plans ahead","Thinks on their feet"],
+  assertiveness:["Holds back","Takes the floor"], tact:["Blunt","Diplomatic"],
+  composure:["Easily rattled","Steady under pressure"], forgiveness:["Holds a grudge","Lets it go"],
+  humor:["Rarely jokes","Quick to make a joke"]
+};
+const app = {config:null, profiles:{}, selected:2, replay:null, marks:[], minute:0, timer:null,
+  loading:false, saving:false, view:"replay", lastScenario:"replay", replayKey:null, millKey:null,
+  mill:null, pair:0, millStep:0, millTimer:null, bicycle:null, bicycleKey:null, bicycleStep:0, bicycleTimer:null};
+function el(tag, content, cls){
+  const node = document.createElement(tag);
+  if(content != null) node.textContent = content;
+  if(cls) node.className = cls;
+  return node;
+}
+function message(id, text, error=false){
+  by(id).textContent=text; by(id).classList.toggle("error",error);
+}
+function clock(minute){
+  const t = Math.floor(minute)%1440;
+  return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0");
+}
+function dayAt(minute){return Math.floor(minute/1440)+1;}
+function dateTime(minute){return "Day "+dayAt(minute)+" · "+clock(minute);}
+function human(str){return String(str??"").replaceAll("_"," ").replace(/^./, c=>c.toUpperCase());}
+function show(view){
+  pause();pauseMill();pauseBicycle();
+  app.view=view;
+  if(view!=="cast")app.lastScenario=view;
+  for(const key of ["cast","replay","mill","bicycle"]){
+    by(key+"-view").hidden=view!==key;
+    by(key+"-tab").setAttribute("aria-selected",String(view===key));
+  }
+  const address=new URL(location.href);
+  if(view==="replay")address.searchParams.delete("view");
+  else address.searchParams.set("view",view);
+  history.replaceState(null,"",address);
+}
+async function query(path, body){
+  const response = await fetch(path, body ? {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)} : {});
+  const data=await response.json();
+  if(!response.ok) throw new Error(typeof data.error==="string"?data.error:"The village could not run this comparison.");
+  return data;
+}
+function markDirty(){
+  pause();pauseMill();pauseBicycle();
+  const changingSeed=app.config&&by("seed").value.trim()!==String(app.config.seed);
+  message("run-status",changingSeed?"Run comparison to load the villagers generated by this seed.":
+          app.replay?"Settings changed. Run the comparison to apply them.":"");
+  if(app.mill)message("mill-status","Settings changed. Run the mill shift to apply them.");
+  if(app.bicycle)message("bicycle-status","Settings changed. Run the bicycle replay to apply them.");
+}
+function modeLabel(){
+  const assertion=by("mode").value==="assertiveness";
+  by("assert-wrap").hidden=!assertion;
+  by("fork-value").textContent=(app.profiles[2]?.assertiveness??"—")+" → "+by("fork-assert").value;
+}
+function personPanel(){
+  const cfg=app.config; if(!cfg) return;
+  const person=cfg.people.find(p=>p.id===app.selected);
+  const who=app.profiles[person.id];
+  for(const btn of by("people").children) btn.setAttribute("aria-pressed",String(Number(btn.dataset.id)===person.id));
+  by("person-name").textContent=person.name;
+  by("person-goal").textContent=[person.employer&&human(person.employer),person.goal&&"Saving for "+person.goal].filter(Boolean).join(" · ");
+  by("person-background").textContent=person.background||"";
+  by("person-humor").textContent=person.humor_style?"Humor style · "+person.humor_style:"";
+  by("traits").replaceChildren();
+  for(const key of cfg.traits){
+    const control=el("div",null,"trait");
+    const label=el("label",cfg.labels[key]); label.htmlFor="slider-"+key;
+    const output=el("output",who[key]); output.htmlFor=label.htmlFor; label.append(output);
+    const range=el("input"); range.type="range"; range.id=label.htmlFor; range.min=0;range.max=100;range.step=1;range.value=who[key];
+    const ends=el("div",null,"ends");ends.append(...limits[key].map(v=>el("span",v)));
+    range.addEventListener("input",()=>{
+      who[key]=Number(range.value);output.textContent=range.value;
+      markDirty();modeLabel();message("cast-status","Edited cast. Replay to try it, or save it to use again.");
+    });
+    control.append(label,range,ends);by("traits").append(control);
+  }
+}
+function populate(config){
+  app.config=config;app.profiles=structuredClone(config.profiles);
+  by("people").replaceChildren();by("baseline-facts").replaceChildren();
+  const name=resident(2);
+  by("mode").options[0].textContent=name+"’s supper";
+  by("mode").options[1].textContent=name+"’s assertiveness";
+  by("fork-assert").setAttribute("aria-label",name+"’s assertiveness in the comparison");
+  by("cast-note").textContent="These settings apply from day one in both paths. Evening replay lets you change "+name+" alone at the start of the chosen evening.";
+  message("cast-status","");
+  by("belief").textContent=config.belief;
+  const baseline=config.baseline;
+  const facts=by("baseline-facts");
+  facts.closest("details").hidden=!baseline;
+  if(baseline){
+    for(const [label,value] of [["Appearance",baseline.body.appearance],["Recognition",baseline.body.recognition],
+                               ["Familiarity",baseline.social.description],["Gravity and support",baseline.physics.support]]){
+      facts.append(el("dt",label),el("dd",value));
+    }
+  }
+  by("seed").value=String(config.seed);by("day").max=config.max_day||30;by("day").value=config.day??1;
+  for(const view of ["mill","bicycle"]){
+    by(view+"-seed").value=by("seed").value;by(view+"-day").max=by("day").max;by(view+"-day").value=by("day").value;
+  }
+  by("offer").textContent="Game invitation at "+clock(config.invite)+" · "+config.prize+"-coin prize";
+  by("fork-assert").value=config.assertiveness??85;
+  for(const p of config.people){
+    const btn=el("button",null,"person");btn.type="button";btn.dataset.id=p.id;
+    const mark=el("span",p.name.slice(0,1),"initial");mark.style.setProperty("--swatch",colors[p.id]);mark.setAttribute("aria-hidden","true");
+    btn.append(mark,el("span",p.name));btn.onclick=()=>{app.selected=p.id;personPanel();};
+    by("people").append(btn);
+  }
+  modeLabel();personPanel();
+}
+function pause(){clearTimeout(app.timer);app.timer=null;by("play").textContent="Play";}
+function ready(){
+  return app.replay!==null&&!app.loading;
+}
+function lastAt(items, minute){
+  let lo=0,hi=items.length;
+  while(lo<hi){const mid=lo+Math.floor((hi-lo)/2);if(items[mid].minute<=minute)lo=mid+1;else hi=mid;}
+  return lo;
+}
+function eventKind(event){
+  if(event.type==="object_intent")return resident(2)+"’s intention";
+  if(event.type==="object_interpretation")return resident(2)+"’s reading of a gift";
+  if(event.type==="object_action")return human(event.object_kind);
+  if(event.audience==="private"||event.audience==="inez") return "Private to "+resident(2)+" · "+human(event.type);
+  if(event.type==="game_debate"){
+    const listener=resident(event.to);
+    return [resident(event.actor),listener?"to "+listener:null,"· "+human(event.move||"Debate"),
+            event.ref?"· Reply to "+event.ref:null,Number.isFinite(event.minutes_left)?"· "+event.minutes_left+" min left":null]
+           .filter(Boolean).join(" ");
+  }
+  const labels={breakfast:"Breakfast",meal:"Meal",game_votes:"Hall ballot",game_result:"Game result",no_game:"Meeting cancelled",decision:"Invitation",game_start:"Meeting",game_dawn:"Hall dawn"};
+  return labels[event.type]||human(event.type).replace(/^Game /,"Hall · ");
+}
+function stateAt(branch){
+  return branch.frames[lastAt(branch.frames,app.minute)-1]||null;
+}
+function resident(id){
+  return app.config.people.find(p=>p.id===id)?.name;
+}
+function namedPlace(place){
+  const home=/^home([0-7])$/.exec(place);
+  return home?resident(Number(home[1]))+"’s home":human(place);
+}
+function renderObjects(pane,events,openingObjects=[]){
+  const box=pane.querySelector(".object-ledger"), select=box.querySelector("select");
+  const rows=events.filter(e=>e.object_id);
+  const items=new Map();
+  for(const past of openingObjects){
+    items.set(past.object_id,{...past,object_kind:past.kind,opening:true});
+  }
+  for(const e of rows){
+    if(e.type==="object_action"&&!items.has(e.object_id))items.set(e.object_id,e);
+  }
+  box.hidden=items.size===0;
+  if(!items.size){select.replaceChildren();box.querySelector(".object-detail").replaceChildren();return;}
+  select.replaceChildren();
+  const days=new Set([...items.values()].filter(i=>i.object_kind==="roll").map(i=>dayAt(i.minute)));
+  for(const item of items.values()){
+    const given=rows.find(e=>e.object_id===item.object_id&&e.type==="object_action"&&e.action==="share");
+    const date=days.size>1&&item.object_kind==="roll"?"Day "+dayAt(item.minute)+" · ":"";
+    const name=date+resident(item.actor)+"’s "+item.object_kind+(given?" → "+resident(given.recipient):"");
+    const option=el("option",name);option.value=item.object_id;select.append(option);
+  }
+  const morning=app.replay.day*1440;
+  const incoming=rows.find(e=>e.type==="object_interpretation"&&e.minute>=morning);
+  const mine=[...items.values()].find(i=>i.minute>=morning&&i.actor===2);
+  const preferred=incoming||mine||[...items.values()][0];
+  select.value=items.has(select.dataset.chosen)?select.dataset.chosen:preferred.object_id;
+  function selectedTrail(){
+    const item=items.get(select.value);
+    const trail=rows.filter(e=>e.object_id===item.object_id), list=el("ol",null,"object-trail");
+    const detail=box.querySelector(".object-detail");
+    const movements=trail.filter(e=>e.type==="object_action");
+    if(item.opening){
+      const row=el("li");row.append(el("time",clock(item.minute)),
+        el("span",resident(item.actor)+" bought the "+item.object_kind+" at the "+item.place+" on day "+dayAt(item.minute)+"."));
+      list.append(row);
+    }
+    for(const e of movements){
+      const row=el("li"),action=el("div");
+      if(e.action==="use"){
+        action.append(el("span",resident(e.actor)+" set off from "+namedPlace(e.place)+" for "+namedPlace(e.destination)+"."),
+                      el("p","By bicycle "+e.riding_minutes+" min · On foot "+e.walking_minutes+" min","note"));
+      }else action.textContent=e.text;
+      row.append(el("time",clock(e.minute)),action);list.append(row);
+    }
+    detail.replaceChildren(list);
+    const location=movements.at(-1);
+    if(item.object_kind==="roll"&&location?.holder!=null&&location.support){
+      detail.append(el("p",resident(location.holder)+" · "+human(location.place)+" · "+human(location.support),"note"));
+    }
+    const receipts=trail.filter(e=>e.type==="object_intent"||e.type==="object_interpretation");
+    for(const receipt of item.object_kind==="bicycle"?receipts.slice(-1):receipts){
+      const mind=el("div",null,"object-mind");
+      if(receipt.type==="object_intent"){
+        mind.append(el("h4",resident(2)+"’s intention · "+receipt.goal),el("p",receipt.reason||receipt.text));
+      }else{
+        mind.append(el("h4",resident(2)+"’s reading of "+resident(receipt.giver)+"’s gesture"),el("p",human(receipt.inference)));
+        const values=el("dl");
+        const change=(before,after,digits)=>before.toFixed(digits)+" → "+after.toFixed(digits);
+        values.append(el("dt","Practical trust"),el("dd",change(receipt.trust_before,receipt.trust_after,3)),
+                      el("dt","Composure"),el("dd",change(receipt.composure_before,receipt.composure_after,2)+" / 100"),
+                      el("dt","Starting slider"),el("dd",receipt.base_composure+" / 100"),
+                      el("dt","Familiarity"),el("dd",receipt.familiarity.toFixed(2)+" / 1"));
+        mind.append(values);
+      }
+      detail.append(mind);
+    }
+  }
+  select.onchange=()=>{select.dataset.chosen=select.value;selectedTrail();};selectedTrail();
+}
+function branchFrame(branch,index){
+  const pane=by("branch-"+index);
+  const frame=stateAt(branch), events=branch.events.slice(0,lastAt(branch.events,app.minute));
+  const who=pane.querySelector(".location"),mood=pane.querySelector(".mood");
+  who.textContent=frame?[resident(2),human(frame.place),human(frame.action)].filter(Boolean).join(" · "):resident(2);
+  mood.textContent=frame?"Mood · "+human(typeof frame.mood==="string"?frame.mood:frame.mood?.name):"";
+  const privateState=pane.querySelector(".state-detail");
+  privateState.hidden=!frame;
+  privateState.querySelector("p").textContent=[frame?.reason,Number.isFinite(frame?.mood_strain)?"Strain "+Math.round(100*frame.mood_strain)+"/100":null].filter(Boolean).join(" · ");
+  const readings=pane.querySelector(".readings");readings.replaceChildren();
+  for(const key of ["hunger","energy","coins","assertiveness"]){
+    const item=el("span",human(key)+" ");
+    item.append(el("b",frame?.[key]==null?"—":Math.round(frame[key])));readings.append(item);
+  }
+  if(frame){
+    if(Number.isFinite(frame.composure)){
+      const composure=el("span","Composure ");composure.append(el("b",String(+frame.composure.toFixed(2))));
+      readings.append(composure);
+    }
+    const meal=el("span","Ate supper ");meal.append(el("b",frame.supper?"Yes":"No"));readings.append(meal);
+  }
+  const stage=pane.querySelector(".entry-stage"), log=pane.querySelector(".log");
+  const batch=events.filter(e=>e.minute===events.at(-1)?.minute);
+  const latest=batch.find(e=>e.type==="game_debate"||e.type==="game_result"||e.type==="game_votes")||
+               batch.find(e=>e.type==="breakfast"&&e.actor===2)||
+               batch.find(e=>e.type==="breakfast_finished"&&e.actors?.includes(2))||
+               batch.find(e=>e.actors?.length===1&&e.actors[0]===2)||batch.at(-1);
+  stage.replaceChildren(el("div",latest?clock(latest.minute)+" · "+eventKind(latest):"At the branch point","entry-meta"),
+                         el("p",latest?latest.text:"Both paths begin at the same village moment."));
+  if(latest?.ref){
+    const earlier=events.findLast(e=>e.type==="game_debate"&&e.uid===latest.ref&&e.match_day===latest.match_day&&e.minute<=latest.minute);
+    if(earlier)stage.append(el("p","Answering "+resident(earlier.actor)+" at "+clock(earlier.minute)+" · “"+earlier.text+"”","reply"));
+  }
+  const tomorrow=events.filter(e=>e.minute>=app.replay.day*1440);
+  const breakfast=tomorrow.find(e=>e.type==="breakfast"&&e.actor===2);
+  const privateReason=tomorrow.find(e=>e.type==="breakfast_choice"&&e.actor===2);
+  const result=pane.querySelector(".breakfast-note");
+  result.hidden=!breakfast;
+  stage.hidden=Boolean(breakfast&&latest===breakfast);
+  if(breakfast){
+    result.replaceChildren(el("strong",resident(2)+" at breakfast · "+clock(breakfast.minute)),el("p",breakfast.text));
+    if(privateReason)result.append(el("p","Private reason · "+privateReason.text,"note"));
+    const memory=privateReason?.witnessed;
+    if(memory?.source){
+      const voice=resident(memory.speaker);
+      result.append(el("blockquote",(voice?voice+" said, “":"“")+memory.source+"”"));
+      if(memory.fact){
+        const receipt=memory.kind==="promise_broken"?"The published ballot contradicted the promise.":human(memory.fact);
+        result.append(el("p",receipt,"note"));
+      }
+    }
+  }else result.replaceChildren();
+  renderObjects(pane,events,branch.opening_objects);
+  pane.querySelector(".history summary").textContent="Event history ("+events.length+")";
+  log.replaceChildren();
+  for(let i=events.length-1;i>=0;i--){
+    const e=events[i], row=el("li");
+    row.append(el("span",dateTime(e.minute)+" · "+eventKind(e),"meta"),el("span",e.text));
+    log.append(row);
+  }
+}
+function createBranches(){
+  const box=by("branches");box.replaceChildren();
+  app.replay.branches.forEach((branch,index)=>{
+    const pane=el("article",null,"branch");pane.id="branch-"+index;
+    const head=el("div",null,"branch-head");head.append(el("div",index===0?"First path":"Comparison path","context"),el("h2",branch.label));
+    const read=el("div",null,"reading"),now=el("div",null,"now");
+    now.append(el("strong",resident(2),"location"),el("span",null,"mood"));
+    const privateState=el("details",null,"state-detail");privateState.append(el("summary",resident(2)+"’s private state"),el("p"));
+    read.append(now,el("div",null,"readings"),privateState);
+    const details=el("details",null,"history");details.append(el("summary","Event history"),el("ol",null,"log"));
+    const morning=el("div",null,"breakfast-note");morning.hidden=true;
+    const ledger=el("section",null,"object-ledger");ledger.hidden=true;
+    const select=el("select");select.setAttribute("aria-label","Follow an object in "+branch.label);
+    ledger.append(el("h3","Follow an object"),select,el("div",null,"object-detail"));
+    pane.append(head,read,el("div",null,"entry-stage"),morning,ledger,details);box.append(pane);
+  });
+}
+function timeTo(minute){
+  if(!app.replay) return;
+  app.minute=Math.max(app.replay.start,Math.min(app.replay.end,Math.round(minute)));
+  by("clock").textContent=clock(app.minute);by("clock-day").textContent="Day "+dayAt(app.minute);
+  by("scrub").value=app.minute;by("scrub").setAttribute("aria-valuetext",dateTime(app.minute));
+  by("prev").disabled=!ready()||app.minute<=app.replay.start;by("next").disabled=!ready()||app.minute>=app.replay.end;
+  by("play").disabled=!ready();by("scrub").disabled=!ready();by("breakfast").disabled=!ready();
+  by("play").textContent=app.timer?"Pause":app.minute>=app.replay.end?"Replay":"Play";
+  app.replay.branches.forEach(branchFrame);
+}
+function nextMark(){return app.marks.find(t=>t>app.minute)??app.replay.end;}
+function previousMark(){return app.marks.findLast(t=>t<app.minute)??app.replay.start;}
+function install(data){
+  if(!Array.isArray(data.branches)||data.branches.length!==2||!Number.isFinite(data.start)||!Number.isFinite(data.end)||data.end<=data.start) throw new Error("Incomplete replay data.");
+  for(const b of data.branches){b.frames.sort((x,y)=>x.minute-y.minute);b.events.sort((x,y)=>x.minute-y.minute);}
+  app.replay=data;app.marks=[...new Set([data.start,data.end,...data.branches.flatMap(b=>b.events.map(e=>e.minute))])].filter(t=>t>=data.start&&t<=data.end).sort((a,b)=>a-b);
+  by("scrub").min=data.start;by("scrub").max=data.end;by("start-time").textContent=dateTime(data.start);by("end-time").textContent=dateTime(data.end);
+  createBranches();timeTo(data.start);
+}
+function pauseMill(){
+  clearTimeout(app.millTimer);app.millTimer=null;
+  if(app.mill)by("mill-play").textContent=app.millStep===lastMillStep()?"Replay":"Play";
+}
+function millPair(){return app.mill.pairs[app.pair];}
+function lastMillStep(){
+  const pair=millPair();
+  return 2*Math.max(pair.final.rounds.length,pair.repeat.rounds.length);
+}
+function receivePay(worker,decisions){
+  const card=el("div",null,"mill-worker"), head=el("div",null,"worker-head");
+  head.append(el("strong",worker.name+(worker.action==="clean"?" cleaned":" skipped")),
+              el("span","+"+worker.payoff+" coins","earned"));
+  card.append(head,el("p","Wallet · "+worker.wallet_before+" → "+worker.wallet_after+" coins","note"));
+  if(worker.quip){
+    card.append(el("blockquote","“"+worker.quip+"”"));
+    const listener=decisions.find(d=>d.heard_quip?.speaker_id===worker.id);
+    if(listener)card.append(el("p",listener.name+"’s reaction · "+listener.heard_quip.reason,"note"));
+  }
+  const privateView=el("details");
+  privateView.append(el("summary","Why "+worker.name+" chose this"),el("p",worker.reason));
+  const percent=p=>Math.round(p*100)+"%";
+  const memory=worker.previous_partner_action==="clean"?"Their partner cleaned last time.":
+               worker.previous_partner_action==="skip"?"Their partner skipped last time.":"This was their first batch together here.";
+  privateView.append(el("p",memory+" They estimated a "+percent(worker.partner_probability)+" chance their partner would clean. "+
+                        "After the reveal, their estimate is "+percent(worker.estimated_after)+".","note"));
+  card.append(privateView);
+  return card;
+}
+function renderMillBranch(key,roundIndex,revealed){
+  const rounds=millPair()[key].rounds, done=roundIndex>=rounds.length, finalOffer=key==="final";
+  const round=rounds[Math.min(roundIndex,rounds.length-1)];
+  const pane=el("article",null,"branch"),head=el("div",null,"branch-head");
+  const chance=Math.round(app.mill.repeat_chance*100);
+  head.append(el("div",finalOffer?"Final shift":"Possible return","context"),
+              el("h2",finalOffer?"One batch together":chance+"% chance of another batch"));
+  pane.append(head);
+  if(app.millStep===0){
+    const scene=el("div",null,"entry-stage");
+    scene.append(el("div","The mill booking","entry-meta"),
+                 el("p",finalOffer?"The pair will part after their first batch.":
+                    "The same pair may work together again, for up to "+app.mill.max_rounds+" batches."));
+    pane.append(scene);return pane;
+  }
+  if(!done&&!revealed){
+    const stage=el("div",null,"entry-stage");
+    stage.append(el("div","Batch "+round.number+" · Choices sealed","entry-meta"),
+                 el("p","Both workers choose privately. They will see each other’s choice at "+clock(round.end_minute)+"."));
+    pane.append(stage,el("div",round.continuation_chance?
+      "Chance of another batch together · "+Math.round(round.continuation_chance*100)+"%":
+      "Each worker knows this is their last batch together.","mill-footer"));
+    return pane;
+  }
+  pane.append(el("div","Batch "+round.number+" settled at "+clock(round.end_minute),"mill-footer"));
+  for(const worker of round.decisions)pane.append(receivePay(worker,round.decisions));
+  pane.append(el("div",round.next_shift?"The pair has been offered another batch together.":
+                 "This pair’s mill shift has ended.","mill-footer"));
+  return pane;
+}
+function renderMill(){
+  if(!app.mill)return;
+  const data=app.mill, pair=millPair(), step=app.millStep;
+  const roundIndex=Math.max(0,Math.ceil(step/2)-1), revealed=step>0&&step%2===0;
+  const round=pair.repeat.rounds[roundIndex]||pair.final.rounds[roundIndex];
+  const minute=step===0?data.start_minute:revealed?round.end_minute:round.minute;
+  by("mill-clock-day").textContent="Day "+data.day;by("mill-clock").textContent=clock(minute);
+  const workers=pair.workers.map(id=>data.people.find(p=>p.id===id));
+  let caption;
+  if(step===0){
+    caption=workers.map(p=>p.travel_minutes?p.name+" travels "+p.travel_minutes+" minutes":
+      p.name+" is already at the mill").join(" · ")+" · First batch at "+clock(data.first_minute);
+  }else if(step===2){
+    const first=pair.final.rounds[0].decisions, second=pair.repeat.rounds[0].decisions;
+    const changes=first.flatMap(d=>{
+      const other=second.find(o=>o.id===d.id);
+      return other.action===d.action?[]:[d.name+" goes from "+(d.action==="skip"?"skipping to cleaning":"cleaning to skipping")];
+    });
+    caption=changes.length?changes.join(" and ")+" with a chance of another batch.":"Both workers made the same choices under either offer.";
+  }else{
+    caption="Batch "+round.number+(revealed?" · The two choices are public.":" · Each worker knows the payoffs and the offer.");
+  }
+  by("mill-stage").textContent=caption;
+  by("mill-branches").replaceChildren(...["final","repeat"].map(key=>renderMillBranch(key,roundIndex,revealed)));
+  const last=step>=lastMillStep();
+  by("mill-prev").disabled=app.loading||step===0;by("mill-next").disabled=app.loading||last;
+  by("mill-next").textContent=step===0?"Hear the offer ›":revealed&&!last?"Next batch ›":revealed?"Next ›":"Reveal choices ›";
+  by("mill-play").disabled=app.loading;by("mill-play").textContent=app.millTimer?"Pause":last?"Replay":"Play";
+}
+function selectMillPair(index,bookmark=false){
+  pauseMill();
+  app.pair=index;app.millStep=0;by("mill-pair").value=String(index);
+  if(bookmark){
+    const address=new URL(location.href);address.searchParams.set("pair",String(index));
+    history.replaceState(null,"",address);
+  }
+  renderMill();
+}
+function installMill(data){
+  if(!Array.isArray(data.pairs)||data.pairs.length!==4||!Array.isArray(data.people))throw new Error("Incomplete mill shift data.");
+  app.mill=data;
+  const picker=by("mill-pair");picker.replaceChildren();
+  for(const [index,pair] of data.pairs.entries()){
+    const option=el("option",pair.workers.map(id=>data.people.find(p=>p.id===id).name).join(" & "));
+    option.value=String(index);picker.append(option);
+  }
+  selectMillPair(app.pair);by("mill-player").hidden=false;
+}
+function playMill(){
+  if(!app.mill||app.loading)return;
+  if(app.millTimer){pauseMill();return;}
+  if(app.millStep===lastMillStep())app.millStep=0;
+  const tick=()=>{
+    app.millStep++;
+    if(app.millStep===lastMillStep())pauseMill();
+    else app.millTimer=setTimeout(tick,app.millStep%2===0?6500:2800);
+    renderMill();
+  };
+  app.millTimer=setTimeout(tick,1000);renderMill();
+}
+const bicycleScenes={loan:"The loan",due:"Promised return",return:"The late return",work:"Missed work",
+                     request:"The next request",decision:"The answer"};
+function bicycleEvents(){return app.bicycle.branches.witnessed.events;}
+function pauseBicycle(){
+  clearTimeout(app.bicycleTimer);app.bicycleTimer=null;
+  if(app.bicycle)by("bicycle-play").textContent=app.bicycleStep===bicycleEvents().length-1?"Replay":"Play";
+}
+function bicycleBelief(reading,lender){
+  const box=el("div",null,"bike-assessment"), numbers=el("dl");
+  const percent=n=>Math.round(n*100)+"%";
+  numbers.append(el("dt","Confidence in the explanation"),el("dd",percent(reading.credibility)),
+                 el("dt","Blame assigned to borrower"),el("dd",Math.round(reading.blame*100)+" / 100"),
+                 el("dt","Trust in borrower"),el("dd",percent(reading.trust_before)+" → "+percent(reading.trust_after)));
+  box.append(el("h3",lender+(reading.accepts?" accepts the explanation":" doubts the explanation")),numbers,el("p",reading.reason));
+  return box;
+}
+function bicycleDecision(event){
+  const answer=el("div",null,"bike-assessment"), d=event.decision;
+  answer.append(el("h3",event.text,d.lend?"bike-decision":"bike-decision keep"),el("p",d.reason));
+  const detail=el("details"), terms=el("dl"), score=t=>(t>0?"+":"")+t.toFixed(2);
+  for(const [name,term] of [["Helping the borrower",d.terms.helping],["Risk to the commute",d.terms.commute],
+                            ["Blame for lost work",d.terms.grievance],["Net value of lending",d.margin]]){
+    terms.append(el("dt",name),el("dd",score(term)));
+  }
+  detail.append(el("summary","What tipped the decision?"),
+                el("p","The lender estimated a "+Math.round(d.delay_risk*100)+"% chance of another delay. "+
+                  "They valued these tradeoffs in minutes of their own time and would lend if the total was positive."),
+                terms);answer.append(detail);
+  return answer;
+}
+function renderBicycle(){
+  if(!app.bicycle)return;
+  const {lender,borrower,bicycle,branches}=app.bicycle, index=app.bicycleStep;
+  const current=bicycleEvents()[index], last=index===bicycleEvents().length-1;
+  by("bicycle-clock-day").textContent="Day "+current.day;by("bicycle-clock").textContent=clock(current.minute);
+  by("bicycle-scene").value=String(index);
+  const sharedText=current.text===branches.reported.events[index].text;
+  by("bicycle-stage").textContent=sharedText&&current.stage!=="decision"?current.text:(bicycleScenes[current.stage]??current.title);
+  by("bicycle-source").hidden=current.stage!=="loan"||!bicycle.source;
+  by("bicycle-source").textContent=bicycle.source||"";
+  const panes=[];
+  for(const [key,label] of [["witnessed","Saw the blocked bridge"],["reported","Heard the explanation"]]){
+    const seen=branches[key].events.slice(0,index+1), event=seen.at(-1);
+    const pane=el("article",null,"branch"), header=el("div",null,"branch-head");
+    header.append(el("h2",label));pane.append(header);
+    if(event.decision){
+      pane.append(bicycleDecision(event));
+    }else if(!sharedText){
+      const scene=el("div",null,"entry-stage");
+      scene.append(el("div",bicycleScenes[event.stage]??event.title,"entry-meta"),el("p",event.text));
+      pane.append(scene);
+    }
+    const holder=event.holder===lender.id?lender:borrower;
+    pane.append(el("p","Bicycle with "+holder.name,"bike-holder"));
+    const assessed=seen.findLast(e=>e.assessment);
+    if(assessed)pane.append(bicycleBelief(assessed.assessment,lender.name));
+    panes.push(pane);
+  }
+  by("bicycle-branches").replaceChildren(...panes);
+  by("bicycle-prev").disabled=app.loading||index===0;by("bicycle-next").disabled=app.loading||last;
+  by("bicycle-next").textContent=bicycleEvents()[index+1]?.stage==="decision"?"Hear the answer ›":"Next ›";
+  by("bicycle-play").disabled=app.loading;by("bicycle-play").textContent=app.bicycleTimer?"Pause":last?"Replay":"Play";
+}
+function installBicycle(data){
+  const witnessed=data.branches?.witnessed?.events,reported=data.branches?.reported?.events;
+  if(!witnessed?.length||witnessed.length!==reported?.length||
+     !witnessed.every((e,i)=>e.stage===reported[i].stage&&e.day===reported[i].day&&e.minute===reported[i].minute)){
+    throw new Error("The bicycle replay is missing a matched scene.");
+  }
+  app.bicycle=data;app.bicycleStep=0;
+  by("bicycle-names").textContent=data.lender.name+" (lender) · "+data.borrower.name+" (borrower)";
+  const picker=by("bicycle-scene");picker.replaceChildren();
+  for(const [i,event] of witnessed.entries()){
+    const option=el("option",bicycleScenes[event.stage]??event.title);option.value=String(i);picker.append(option);
+  }
+  by("bicycle-player").hidden=false;renderBicycle();
+}
+function playBicycle(){
+  if(!app.bicycle||app.loading)return;
+  if(app.bicycleTimer){pauseBicycle();return;}
+  const end=bicycleEvents().length-1;
+  if(app.bicycleStep===end)app.bicycleStep=0;
+  const advance=()=>{
+    app.bicycleStep++;
+    if(app.bicycleStep===end)pauseBicycle();
+    else app.bicycleTimer=setTimeout(advance,app.bicycleStep>=2?6000:3500);
+    renderBicycle();
+  };
+  app.bicycleTimer=setTimeout(advance,1600);renderBicycle();
+}
+function lockSetup(busy){
+  for(const key of ["new-village","cast-library","seed","day","mode","fork-assert","run","try-cast","save-cast",
+                    "mill-seed","mill-day","mill-run","mill-pair","try-mill","bicycle-seed","bicycle-day","bicycle-run",
+                    "bicycle-scene","cast-tab","replay-tab","mill-tab","bicycle-tab"])by(key).disabled=busy;
+  by("traits").inert=busy;
+}
+const scenarios={
+  replay:{status:"run-status",run:"run",form:"setup",button:"Run comparison",install,render:()=>timeTo(app.minute)},
+  mill:{status:"mill-status",run:"mill-run",form:"mill-setup",button:"Run mill shift",install:installMill,render:renderMill},
+  bicycle:{status:"bicycle-status",run:"bicycle-run",form:"bicycle-setup",button:"Run bicycle replay",install:installBicycle,render:renderBicycle}
+};
+async function loadScenario(view,villageRequest=null,reuse=false){
+  const {status,run,button,install,render}=scenarios[view];
+  const form=by(scenarios[view].form);
+  if(!app.config||app.loading||app.saving||(!villageRequest&&!form.reportValidity()))return;
+  pause();pauseMill();pauseBicycle();app.loading=true;lockSetup(true);
+  by(run).textContent="Simulating…";
+  render();message(status,"Preparing the replay…");
+  if(villageRequest)message("cast-status","Loading villagers…");
+  try{
+    const requestedSeed=villageRequest?null:BigInt(by("seed").value.trim()).toString();
+    const manualSeed=!villageRequest&&requestedSeed!==String(app.config.seed);
+    const request=villageRequest||(manualSeed?{seed:requestedSeed,day:Number(by("day").value)}:null);
+    const cfg=request?await query("/api/village",request):app.config;
+    const day=villageRequest?cfg.day:Number(by("day").value);
+    const mode=villageRequest?"supper":by("mode").value;
+    const assertion=villageRequest?cfg.assertiveness:Number(by("fork-assert").value);
+    const body={seed:cfg.seed,day,profiles:request?cfg.profiles:app.profiles,roster:cfg.roster??null,
+                prize:cfg.prize,invite:cfg.invite,object_influence:cfg.object_influence};
+    if(view==="replay")Object.assign(body,{mode,assertiveness:assertion});
+    const cacheKey=view+"Key", key=JSON.stringify(body);
+    if(reuse&&!request&&app[cacheKey]===key){message(status,"");return;}
+    const data=await query("/api/"+view,body);
+    if(request){
+      populate(cfg);
+      for(const other of Object.keys(scenarios)){
+        if(other===view)continue;
+        app[other]=null;app[other+"Key"]=null;
+        if(other==="replay"){by("branches").replaceChildren();continue;}
+        by(other+"-player").hidden=true;by(other+"-branches").replaceChildren();
+      }
+    }
+    if(request || new URLSearchParams(location.search).has("seed")){
+      const address=new URL(location.href);
+      address.searchParams.delete("seed");address.searchParams.delete("day");
+      if(cfg.roster && !request?.saved && !request?.original){
+        address.searchParams.set("seed",cfg.seed);address.searchParams.set("day",day);
+      }
+      history.replaceState(null,"",address);
+    }
+    by("bicycle-day").value=by("mill-day").value=by("day").value=day;
+    by("mode").value=mode;by("fork-assert").value=assertion;
+    modeLabel();install(data);
+    app[cacheKey]=key;message(status,"");
+    if(request)message("cast-status","");
+  }catch(err){
+    message(status,err.message,true);message("cast-status",err.message,true);
+  }finally{
+    app.loading=false;lockSetup(false);by(run).textContent=button;render();
+  }
+}
+function play(){
+  if(!ready())return;
+  if(app.timer){pause();return;}
+  if(app.minute===app.replay.end)timeTo(app.replay.start);
+  const tick=()=>{
+    timeTo(nextMark());
+    if(app.minute>=app.replay.end){pause();timeTo(app.minute);return;}
+    const simultaneous=app.replay.branches.flatMap(b=>b.events.filter(e=>e.minute===app.minute));
+    const words=Math.max(0,...simultaneous.map(e=>e.text.split(/\s+/).length));
+    const delay=Math.min(7500,Math.max(800,550+words*195))/Number(by("speed").value);
+    app.timer=setTimeout(tick,delay);by("play").textContent="Pause";
+  };
+  app.timer=setTimeout(tick,160);by("play").textContent="Pause";
+}
+function openScenario(view){show(view);return loadScenario(view,null,true);}
+by("cast-tab").onclick=()=>show("cast");by("replay-tab").onclick=()=>openScenario("replay");
+by("mill-tab").onclick=()=>openScenario("mill");
+by("bicycle-tab").onclick=()=>openScenario("bicycle");
+by("new-village").onclick=()=>loadScenario(app.lastScenario,{});
+by("cast-library").onchange=()=>{
+  const source=by("cast-library").value;by("cast-library").value="";
+  if(source==="saved")loadScenario(app.lastScenario,{saved:true,seed:app.config.seed,day:Number(by("day").value)||app.config.day});
+  else if(source==="original")loadScenario(app.lastScenario,{original:true});
+};
+by("setup").onsubmit=e=>{e.preventDefault();loadScenario("replay");};
+by("mill-setup").onsubmit=e=>{e.preventDefault();loadScenario("mill");};
+by("bicycle-setup").onsubmit=e=>{e.preventDefault();loadScenario("bicycle");};
+for(const id of ["seed","day"]){
+  const fields=[by(id),by("mill-"+id),by("bicycle-"+id)];
+  for(const field of fields)field.oninput=()=>{
+    for(const other of fields)if(other!==field)other.value=field.value;
+    markDirty();
+  };
+}
+for(const id of ["mode","fork-assert"])by(id).addEventListener("input",()=>{markDirty();modeLabel();});
+by("mill-pair").onchange=()=>selectMillPair(Number(by("mill-pair").value),true);
+by("mill-play").onclick=playMill;
+by("mill-next").onclick=()=>{pauseMill();if(app.millStep<lastMillStep())app.millStep++;renderMill();};
+by("mill-prev").onclick=()=>{pauseMill();if(app.millStep>0)app.millStep--;renderMill();};
+by("bicycle-scene").onchange=()=>{pauseBicycle();app.bicycleStep=Number(by("bicycle-scene").value);renderBicycle();};
+by("bicycle-prev").onclick=()=>{pauseBicycle();if(app.bicycleStep>0)app.bicycleStep--;renderBicycle();};
+by("bicycle-next").onclick=()=>{pauseBicycle();if(app.bicycleStep<bicycleEvents().length-1)app.bicycleStep++;renderBicycle();};
+by("bicycle-play").onclick=playBicycle;
+by("play").onclick=play;by("next").onclick=()=>{pause();timeTo(nextMark());};
+by("prev").onclick=()=>{pause();timeTo(previousMark());};
+by("scrub").oninput=()=>{pause();timeTo(Number(by("scrub").value));};
+by("breakfast").onclick=()=>{
+  if(!ready())return;
+  pause();
+  const tomorrow=app.replay.day*1440;
+  const breakfasts=app.replay.branches.flatMap(b=>b.events)
+    .filter(e=>e.minute>=tomorrow&&e.type==="breakfast"&&e.actor===2);
+  timeTo(breakfasts.length?Math.min(...breakfasts.map(e=>e.minute)):app.replay.end);
+};
+by("try-cast").onclick=()=>openScenario("replay");
+by("try-mill").onclick=async()=>{
+  await openScenario("mill");
+  if(app.mill&&!by("mill-status").classList.contains("error")){
+    const index=app.mill.pairs.findIndex(pair=>pair.workers.includes(app.selected));
+    if(index>=0)selectMillPair(index,true);
+  }
+};
+by("save-cast").onclick=async()=>{
+  if(!app.config||app.saving||app.loading)return;app.saving=true;lockSetup(true);
+  try{await query("/api/cast",{roster:app.config.roster??null,profiles:app.profiles});message("cast-status","Saved. Choose Load cast to use these villagers again.");}
+  catch(err){message("cast-status",err.message,true);}finally{app.saving=false;lockSetup(false);}
+};
+const requestedView=new URLSearchParams(location.search).get("view");
+const requestedPair=new URLSearchParams(location.search).get("pair");
+if(/^[0-3]$/.test(requestedPair??""))app.pair=Number(requestedPair);
+show(["mill","bicycle","cast"].includes(requestedView)?requestedView:"replay");lockSetup(true);
+query("/api/config"+location.search).then(config=>{
+  populate(config);lockSetup(false);
+  if(app.view!=="cast")return loadScenario(app.view);
+}).catch(err=>message(app.view==="cast"?"cast-status":scenarios[app.view].status,err.message,true));
+</script>
+</html>

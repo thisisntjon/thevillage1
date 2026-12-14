@@ -1,0 +1,154 @@
+{
+  "schema_version": "blind-ballot.v1",
+  "project_id": "lanternhold",
+  "ballot_id": "silver-map-readthrough-w17",
+  "date": "2026-12-11",
+  "prompt_question": "Theo asks Inez: \"Inez, did the first guide leave you any instructions for the empty margin?\" Which reply answers the question best, and which sounds most like the speaker?",
+  "context_summary": "Four deterministic replies from the same map-room checkpoint under hidden hearing and rule conditions. Choice order is fixed by seed; sources stay hidden until reveal.",
+  "choices": [
+    {
+      "blind_label": "Option A",
+      "headline": "Reply A",
+      "transcript": [
+        {
+          "speaker": "Theo",
+          "line": "Inez, did the first guide leave you any instructions for the empty margin?",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Inez",
+          "line": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+          "citation_id": "#E002"
+        }
+      ],
+      "reveal": {
+        "arm_name": "source-v1 before disclosure (leaf still folded)",
+        "sha256": "5533818c93eda0b0b119c18ab05fa8294cb3b4711211d0d753408bd5a874add1",
+        "causal_summary": "Theo holds the folded leaf. Inez answers before anyone reads it aloud. Inez has no witnessed reading in this timeline and admits uncertainty without leaking discarded-branch knowledge.",
+        "metrics": {
+          "case_id": "before",
+          "condition_title": "Before the leaf is read",
+          "setup": "Theo holds the folded leaf. Inez answers before anyone reads it aloud.",
+          "answer_rules": "source-v1",
+          "hearing_condition": "before",
+          "answer_mode": "uncertainty",
+          "answer_source": "the limits of the speaker's role card and testimony",
+          "source_speaker": "",
+          "source_event_id": "",
+          "source_text": "",
+          "question_id": "e1",
+          "factual_credit": false,
+          "legacy_answer_credit": false
+        }
+      }
+    },
+    {
+      "blind_label": "Option B",
+      "headline": "Reply B",
+      "transcript": [
+        {
+          "speaker": "Theo",
+          "line": "Inez, did the first guide leave you any instructions for the empty margin?",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Inez",
+          "line": "I heard Theo read it aloud. The crown's map can keep two roads if a guide signs its margin and walks the second route each new moon for a year. My chalk can mark both roads. It can't sign for anyone.",
+          "citation_id": "#E003"
+        }
+      ],
+      "reveal": {
+        "arm_name": "source-v1 after witnessed disclosure (leaf read aloud)",
+        "sha256": "735e1f0b68095d0769b95133eecedbe9c99eb470b078b3e766cb34b5bf8baf9d",
+        "causal_summary": "Theo unfolds the leaf and reads the mapwright’s words. Inez is at the table. Inez cites Theo (#E002) and earns source-backed factual credit.",
+        "metrics": {
+          "case_id": "witnessed",
+          "condition_title": "After the reading",
+          "setup": "Theo unfolds the leaf and reads the mapwright’s words. Inez is at the table.",
+          "answer_rules": "source-v1",
+          "hearing_condition": "witnessed",
+          "answer_mode": "fact",
+          "answer_source": "the archive's surviving leaf of the mapwright's instructions",
+          "source_speaker": "Theo",
+          "source_event_id": "e2",
+          "source_text": "The crown's map can keep two roads if a guide signs its margin and walks the second route each new moon for a year.",
+          "question_id": "e1",
+          "factual_credit": true,
+          "legacy_answer_credit": false
+        }
+      }
+    },
+    {
+      "blind_label": "Option C",
+      "headline": "Reply C",
+      "transcript": [
+        {
+          "speaker": "Theo",
+          "line": "Inez, did the first guide leave you any instructions for the empty margin?",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Inez",
+          "line": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+          "citation_id": "#E002"
+        }
+      ],
+      "reveal": {
+        "arm_name": "source-v1 after returning to checkpoint (discarded branch isolated)",
+        "sha256": "ac51263cdbe024a68f0166f04b8f04443700944267292c07b3e20466605defff",
+        "causal_summary": "The take where Theo read the leaf has been set aside. Here, the leaf is still folded. Inez has no witnessed reading in this timeline and admits uncertainty without leaking discarded-branch knowledge.",
+        "metrics": {
+          "case_id": "discarded",
+          "condition_title": "After returning to the checkpoint",
+          "setup": "The take where Theo read the leaf has been set aside. Here, the leaf is still folded.",
+          "answer_rules": "source-v1",
+          "hearing_condition": "discarded",
+          "answer_mode": "uncertainty",
+          "answer_source": "the limits of the speaker's role card and testimony",
+          "source_speaker": "",
+          "source_event_id": "",
+          "source_text": "",
+          "question_id": "e1",
+          "factual_credit": false,
+          "legacy_answer_credit": false
+        }
+      }
+    },
+    {
+      "blind_label": "Option D",
+      "headline": "Reply D",
+      "transcript": [
+        {
+          "speaker": "Theo",
+          "line": "Inez, did the first guide leave you any instructions for the empty margin?",
+          "citation_id": "#E001"
+        },
+        {
+          "speaker": "Inez",
+          "line": "The carriers followed my chalk signs up the pass. They expect me to bring them back.",
+          "citation_id": "#E003"
+        }
+      ],
+      "reveal": {
+        "arm_name": "archived legacy rules after reading (motive fallback)",
+        "sha256": "b3e61ff8aeb14423292ab406a67dc8d1737e1a1482130cddc95de6e8b3fd2aff",
+        "causal_summary": "Theo unfolds the leaf and reads the mapwright’s words. Inez is at the table. Legacy rules awarded answer credit for a generic motive line even though Inez had already heard the clause.",
+        "metrics": {
+          "case_id": "archived",
+          "condition_title": "After the reading, archived rules",
+          "setup": "Theo unfolds the leaf and reads the mapwright’s words. Inez is at the table.",
+          "answer_rules": "archive",
+          "hearing_condition": "witnessed",
+          "answer_mode": "motive",
+          "answer_source": "the ranger’s assigned motive in the archived story rules",
+          "source_speaker": "Inez",
+          "source_event_id": "",
+          "source_text": "",
+          "question_id": "e1",
+          "factual_credit": false,
+          "legacy_answer_credit": true
+        }
+      }
+    }
+  ]
+}

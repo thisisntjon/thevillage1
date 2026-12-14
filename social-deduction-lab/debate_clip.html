@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night Ledger · Meeting replay</title>
+<style>
+:root{color-scheme:dark;--ink:#f1ead9;--muted:#a9b9b0;--paper:#1d322e;--bg:#132321;--edge:#3d5850;--mint:#b5dfa8;--amber:#e9c77e;--rust:#efaa88}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+header,main{width:min(1140px,calc(100% - 44px));margin:auto}body>header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0 23px;border-bottom:1px solid var(--edge)}
+.brand{font:600 25px/1.2 Georgia,serif;letter-spacing:-.04em}.brand::before{content:"";display:inline-block;vertical-align:-3px;width:19px;height:19px;border-radius:50%;box-shadow:-5px 3px 0 var(--mint);margin:0 13px 0 6px}
+.meta,.tag,.time{font:600 12px/1.5 Consolas,monospace;letter-spacing:.04em;color:var(--muted)}main{padding:35px 0 54px}
+h1,h2,h3,p{margin:0} h1{font:500 clamp(33px,6vw,54px)/1.05 Georgia,serif;letter-spacing:-.045em;margin-bottom:23px}
+h2{font-size:18px;font-weight:600;line-height:1.35} h3{font-size:15px;font-weight:600}.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(270px,1fr);gap:21px;align-items:start}
+.grid>*,.auditgrid>*{min-width:0}.tools select{max-width:100%}
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:14px;padding:23px}.stage{border-top:3px solid var(--mint)}
+.stagehead,.person,.tools,.cardhead,.audithead{display:flex;align-items:center;gap:12px}.stagehead,.cardhead,.audithead{justify-content:space-between}.person{margin:23px 0 13px}
+.avatar{border-radius:50%;color:#172822;background:var(--mint);width:45px;height:45px;display:grid;place-items:center;font-weight:700}.person strong{font-size:21px}.address{color:var(--muted);font-size:14px}
+.tag{text-transform:uppercase;color:var(--mint)}.quote{font:500 clamp(22px,3vw,33px)/1.27 Georgia,serif;letter-spacing:-.025em;overflow-wrap:anywhere}
+.ref{margin:18px 0 0;border-left:2px solid var(--edge);padding-left:12px;color:var(--muted);font-size:14px}.cue{color:var(--muted);font-size:13px;margin:18px 0 0}
+.progress{height:3px;background:#324a43;margin-top:24px;border-radius:3px}.progress>div{background:var(--mint);height:100%;border-radius:inherit}
+.tools{margin-top:16px;flex-wrap:wrap}.tools .count{margin-left:auto}
+button,select{font:600 14px/1.25 "Segoe UI",sans-serif;color:var(--ink);background:#263d35;border:1px solid #536e60;border-radius:7px;padding:9px 13px;cursor:pointer}
+button:hover:not(:disabled),button:focus-visible,select:focus-visible{border-color:var(--mint);outline:1px solid var(--mint)}button.primary{background:var(--mint);color:#172920;border-color:var(--mint)}
+button:disabled{opacity:.42;cursor:default}.publicnotes{margin-top:18px}details summary{cursor:pointer;color:var(--amber);font-size:14px}.facts{padding-left:19px;color:var(--muted);font-size:14px}
+.muted{color:var(--muted)}.thread{list-style:none;margin:16px -4px 0;padding:0;max-height:412px;overflow:auto}.thread li+li{margin-top:4px}
+.turn{width:100%;text-align:left;display:block;font-weight:400;background:transparent;border:1px solid transparent;padding:9px;font-size:14px}.turn span{display:block}.turn .line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.turn.current{border-color:var(--edge);background:#2d443a}.empty{padding:9px 3px;color:var(--muted);font-size:14px}
+.auditbox{border-top:3px solid var(--amber);margin-top:21px}.audithead{flex-wrap:wrap}.audithead .tag{color:var(--amber)}
+.auditgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:21px;border-top:1px solid var(--edge);padding-top:20px}
+.label{font-size:13px;font-weight:600;color:var(--amber);margin:12px 0 3px}.auditgrid p,.listeners li,.narration{font-size:15px;overflow-wrap:anywhere}.listeners{list-style:none;padding:0;margin:3px 0}
+.listeners li{padding:7px 0;border-bottom:1px solid var(--edge)}.narration{margin:15px 0 4px;color:var(--ink)}.ballots{margin-top:15px;font-size:14px;color:var(--muted)}
+[hidden]{display:none!important}@media(max-width:760px){header,main{width:calc(100% - 26px)}main{padding-top:24px}.grid,.auditgrid{grid-template-columns:1fr}.card{padding:18px}.thread{max-height:200px}.tools{gap:7px}.tools .count{margin-left:0}.meta{font-size:11px}}
+</style>
+<header><div class="brand">Night Ledger</div><div class="meta">Village hall / Meeting replay</div></header>
+<main>
+ <h1>Village hall meeting</h1>
+ <div class="grid">
+  <section>
+   <article class="card stage" aria-live="polite">
+    <div class="stagehead"><span class="tag" id="phase">Public floor</span><span class="time" id="remaining"></span></div>
+    <div class="person"><span class="avatar" id="avatar"></span><div><strong id="speaker"></strong><div class="address" id="recipient"></div></div></div>
+    <p class="quote" id="line"></p><p class="ref" id="reference" hidden></p><p class="cue" id="cue" hidden></p>
+    <div class="progress"><div id="progress"></div></div>
+    <div class="tools"><button id="back">Back</button><button class="primary" id="play">Play</button><button id="next">Next</button><span class="time count" id="count"></span></div>
+   </article>
+   <details class="card publicnotes" id="record"><summary>Public record before this meeting</summary><ul class="facts" id="facts"></ul></details>
+  </section>
+  <aside class="card"><div class="cardhead"><h2>Heard in the hall</h2><span class="time" id="roundlabel"></span></div><ul class="thread" id="thread"></ul></aside>
+ </div>
+ <section class="card auditbox" id="auditbox" hidden>
+  <div class="audithead"><div><div class="tag">Ballot recorded</div><h2 id="verdict"></h2></div><button id="inspect">Inspect the exchange</button></div>
+  <div id="inspector" hidden><p class="narration" id="summary"></p><div class="tools"><label for="reviewturn">Inspect a remark</label><select id="reviewturn"></select></div>
+   <div class="auditgrid"><div><h3 id="reviewtitle"></h3><p id="reviewquote" class="muted"></p><div id="speakerinfo"></div></div><div><h3>Listeners at that moment</h3><ul class="listeners" id="listeners"></ul></div></div>
+   <details class="ballots"><summary>Opening intentions and votes cast</summary><ul id="ballots"></ul></details>
+  </div>
+ </section>
+</main>
+<script type="application/json" id="recorded">__RECORDED_MEETING__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("recorded").textContent);
+const round=data.round, turns=round.turns, names=data.names, prior=data.prior||round.prior||[];
+const $=id=>document.getElementById(id), set=(id,value)=>$(id).textContent=value;
+const person=id=>id==null?"abstain":String(names[id]??("#"+id));
+const named=(x)=>Array.isArray(x)?x.map(person).join(", "):person(x);
+const publicLine=t=>t.text||"The speaker holds the floor in silence.";
+const fmt=s=>String(s??"").replaceAll("_"," ");
+const elem=(tag,value,className)=>{const n=document.createElement(tag);n.textContent=value??"";if(className)n.className=className;return n;};
+const colors=["#e69565","#96bc78","#c493d3","#64bac8","#e5b555","#e47c96","#7296e0","#aebc6c"];
+let pos=-1, timer=null, inspected=false, selected=0;
+const atBallot=()=>pos===turns.length;
+function priorFact(e){
+ if(typeof e==="string")return e;
+ if(e.text)return (e.actor!=null?person(e.actor)+" · ":"")+e.text;
+ if(e.type==="votes")return "Round "+e.day+" ballot · "+Object.entries(e.votes||{}).map(([s,t])=>person(s)+" → "+person(t)).join(", ");
+ if(e.type==="death")return person(e.seat)+" was eliminated. Revealed role was "+fmt(e.role)+".";
+ if(e.type==="dawn")return e.victim==null?"Everyone survived the night.":person(e.victim)+" was eliminated overnight.";
+ return "";
+}
+function reference(q){
+ if(q.ref==null)return "";
+ const source=[...prior,...turns.slice(0,Math.max(0,pos)+1).map(x=>x.public)].find(x=>String(x.uid)===String(q.ref));
+ return source?"Reply to "+person(source.actor)+" · “"+publicLine(source)+"”":"Refers to earlier remark "+q.ref;
+}
+function renderThread(){
+ const list=$("thread");list.replaceChildren();
+ if(pos<0){list.append(elem("li","The first speaker is about to take the floor.","empty"));return;}
+ for(const [i,t] of turns.slice(0,Math.min(pos+1,turns.length)).entries()){
+  const p=t.public,b=elem("button","","turn"+(pos===i?" current":""));b.type="button";
+  b.append(elem("span",person(p.actor)+(p.to==null?" → room":" → "+person(p.to))),elem("span",publicLine(p),"line"));
+  b.onclick=()=>go(i);const li=elem("li");li.append(b);list.append(li);
+ }
+ list.scrollTop=list.scrollHeight;
+}
+function render(){
+ const end=atBallot(), start=pos<0, p=!end&&!start?turns[pos].public:null;
+ set("phase",end?"Public ballot":start?"Before the discussion":"Public floor");set("roundlabel","Round "+round.day);
+ set("speaker",end?"The hall votes":start?"The meeting opens":person(p.actor));
+ set("recipient",end?Object.keys(round.ballots).length+" ballots cast":start?"Listen before viewing the ballot":p.to==null?"Speaking to the room":"Speaking to "+person(p.to));
+ set("avatar",p?person(p.actor).slice(0,1):"•");$("avatar").style.background=p?colors[Number(p.actor)%8]:"var(--amber)";
+ set("remaining",p&&p.minutes_left!=null?p.minutes_left+" min remain":"");
+ set("line",end?(round.eliminated==null?"The vote ends without a majority.":person(round.eliminated)+" is voted out."):start?"The floor is open. Whose account will you believe?":publicLine(p));
+ let r=p?reference(p):"";set("reference",r);$("reference").hidden=!r;
+ const cue=[];if(p&&p.latency!=null)cue.push("Response delay "+p.latency+" "+(p.latency===1?"beat":"beats"));
+ if(p&&Number.isFinite(p.specificity))cue.push("Specificity "+Math.round(p.specificity*100)+"%");
+ set("cue",cue.join("   ·   "));$("cue").hidden=cue.length===0;
+ set("count",end?"Ballot":start?"Opening":(pos+1)+" / "+turns.length);
+ $("progress").style.width=((pos+1)/(turns.length+1)*100)+"%";
+ $("back").disabled=start;$("next").disabled=end;set("next",pos===turns.length-1?"See ballot":"Next");
+ set("play",timer?"Pause":end?"Replay":"Play");$("auditbox").hidden=!end;
+ if(!end){inspected=false;$("inspector").hidden=true;$("summary").textContent="";$("speakerinfo").replaceChildren();$("listeners").replaceChildren();$("ballots").replaceChildren();$("reviewturn").replaceChildren();set("reviewtitle","");set("reviewquote","");}
+ else{set("verdict",round.eliminated==null?"No majority":person(round.eliminated)+" was voted out");$("inspector").hidden=!inspected;set("inspect",inspected?"Close inspection":"Inspect the exchange");}
+ renderThread();
+}
+function stop(){if(timer)clearTimeout(timer);timer=null;}
+function go(i){stop();pos=Math.max(-1,Math.min(turns.length,i));render();}
+function auto(){
+ if(atBallot()){stop();render();return;}
+ pos++;render();if(atBallot()){stop();render();return;}
+ const words=publicLine(turns[pos].public).split(/\s+/).length;
+ timer=setTimeout(auto,Math.min(10000,Math.max(2600,1100+words*240)));set("play","Pause");
+}
+function play(){if(timer){stop();render();return;}if(atBallot())go(-1);auto();}
+function describe(value,key){
+ if(value==null)return "";
+ if(Array.isArray(value)){
+  if(["team","partners","known_mafia"].includes(key))return value.map(person).join(", ");
+  if(key==="checks")return value.map(v=>Array.isArray(v)?person(v[0])+" "+v[1]:describe(v)).join(", ");
+  return value.map(v=>describe(v)).join(", ");
+ }
+ if(typeof value==="object")return Object.entries(value).filter(([,v])=>v!=null).map(([k,v])=>fmt(k)+" · "+describe(v,k)).join(" / ");
+ return fmt(value);
+}
+function review(){
+ if(!atBallot()||!inspected)return;
+ const row=turns[selected], p=row.public, priv=row.private||{}, body=$("speakerinfo");
+ set("reviewtitle",person(p.actor)+"'s remark");set("reviewquote","“"+publicLine(p)+"”");body.replaceChildren();
+ function field(label,value){if(value){body.append(elem("p",label,"label"),elem("p",value));}}
+ field("Private aim",describe(priv.intent));
+ if(priv.listener!=null||priv.objective!=null){
+  const aim=priv.objective;
+  const goal=aim&&aim.target!=null?(aim.direction>0?"increase suspicion of ":"reduce suspicion of ")+person(aim.target):describe(aim);
+  field("Intended listener",(priv.listener!=null?person(priv.listener)+" · ":"")+goal);
+ }
+ field("Speaker's knowledge",describe(priv.knowledge));
+ if(priv.lie===true)field("Speaker's account","The speaker knowingly made a false claim.");
+ if(Number.isFinite(priv.role_comfort)&&Number.isFinite(priv.pressure))field("How it felt",
+  "Comfort in this role "+Math.round(priv.role_comfort*100)+"%  ·  Pressure on this turn "+Math.round(priv.pressure*100)+"%");
+ const indexed=new Map(turns.map(t=>[t.public.uid,t.public]));
+ let root=p, seen=new Set();
+ while(indexed.has(root.ref)&&!seen.has(root.uid)){seen.add(root.uid);root=indexed.get(root.ref);}
+ const comparison=(round.without_exchange||{})[root.uid];
+ if(comparison){
+  const changes=Object.entries(round.ballots).filter(([who,target])=>comparison.votes[who]!==target);
+  const pairs=changes.map(([who,target])=>person(who)+" would vote "+person(comparison.votes[who])+" (cast "+person(target)+")");
+  const outcome=comparison.eliminated==null?"no elimination":person(comparison.eliminated)+" eliminated";
+  field("Replaying without this exchange",pairs.length?pairs.join(". ")+". Result · "+outcome+".":"All final ballots held.");
+ }
+ const list=$("listeners");list.replaceChildren();
+ const ordered=[...(row.listeners||[])].sort((a,b)=>Number(b.before!==b.after)-Number(a.before!==a.after));
+ for(const l of ordered){
+  let change=l.before!==l.after?person(l.before)+" → "+person(l.after):"Stayed with "+person(l.after);
+  const li=elem("li");li.append(elem("strong",person(l.listener)+" · "+change));if(l.reason)li.append(elem("p",l.reason,"muted"));list.append(li);
+ }
+ if(!ordered.length)list.append(elem("li","No listener recorded a response to this remark.","muted"));
+}
+function inspect(){
+ if(!atBallot())return;inspected=!inspected;render();if(!inspected)return;
+ const focus=data.focus||{};set("summary",focus.summary||"");const picker=$("reviewturn");picker.replaceChildren();
+ for(const [i,t] of turns.entries()){const o=elem("option",(i+1)+" · "+person(t.public.actor)+" · "+fmt(t.public.move));o.value=i;picker.append(o);}
+ const wanted=focus.response_uid??focus.question_uid??focus.claim_uid;selected=Math.max(0,turns.findIndex(t=>String(t.public.uid)===String(wanted)));picker.value=selected;
+ const b=$("ballots");b.replaceChildren();for(const [id,vote] of Object.entries(round.ballots)){b.append(elem("li",person(id)+" · "+person((round.opening||{})[id])+" → "+person(vote)));}
+ review();
+}
+$("reviewturn").onchange=e=>{selected=Number(e.target.value);review();};$("play").onclick=play;$("next").onclick=()=>go(pos+1);$("back").onclick=()=>go(pos-1);$("inspect").onclick=inspect;
+document.addEventListener("keydown",e=>{if(e.target.matches("button,select,summary"))return;if(e.key===" "){e.preventDefault();play();}if(e.key==="ArrowRight")go(pos+1);if(e.key==="ArrowLeft")go(pos-1);});
+const facts=prior.map(priorFact).filter(Boolean);$("record").hidden=!facts.length;for(const fact of facts)$("facts").append(elem("li",fact));
+render();
+</script>
+</html>

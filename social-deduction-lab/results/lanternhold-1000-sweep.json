@@ -1,0 +1,6483 @@
+{
+  "world": 17,
+  "checkpointDigest": "6cb7c511930b0aa3cbbd5b9dc526a8ac5051260b69e876cc606ddfcc4dba4165",
+  "transcriptDigest": "423ec930a679f8712fe7d663fe5e5e17b6fde687a7a3938bd033b097ac4d9991",
+  "pilot": {
+    "games": 24,
+    "meanScore": 2.9514,
+    "counts": {
+      "press": 61,
+      "ask": 42,
+      "recall": 33,
+      "aside": 59,
+      "answer": 25,
+      "offer": 24,
+      "continuityErrors": 0,
+      "hasAside": 24,
+      "hasNotebook": 16,
+      "notebookLines": 27,
+      "endingCitesNotebook": 3,
+      "compromiseAvailable": 17,
+      "peerSensitive": 19,
+      "peerSensitiveCompromises": 5,
+      "pivotalNotebook": 3,
+      "citesOwnerArgument": 11,
+      "disclose": 44
+    },
+    "differentLines": 67,
+    "lineCountsByKind": {
+      "press": 8,
+      "ask": 13,
+      "recall": 16,
+      "aside": 8,
+      "answer": 8,
+      "offer": 6,
+      "disclose": 8
+    },
+    "differentActorMoveSequences": 24,
+    "differentEpilogues": 7,
+    "endings": {
+      "1": {
+        "keep": 10,
+        "risk": 0,
+        "third": 2
+      },
+      "2": {
+        "keep": 1,
+        "risk": 7,
+        "third": 4
+      }
+    },
+    "sponsors": {
+      "1": {
+        "Inez": 2
+      },
+      "2": {
+        "Theo": 1,
+        "Mira": 1,
+        "Rowan": 2
+      }
+    },
+    "dmCues": {
+      "question": 20,
+      "clock": 10,
+      "decision": 12,
+      "cost": 6
+    },
+    "cueUptake": {
+      "question": 9,
+      "decision": 4,
+      "cost": 5
+    }
+  },
+  "full": {
+    "games": 1000,
+    "meanScore": 3.8593,
+    "counts": {
+      "press": 1914,
+      "ask": 2787,
+      "recall": 1506,
+      "aside": 1096,
+      "answer": 2219,
+      "offer": 905,
+      "continuityErrors": 0,
+      "hasAside": 696,
+      "hasNotebook": 749,
+      "notebookLines": 1106,
+      "endingCitesNotebook": 252,
+      "compromiseAvailable": 557,
+      "peerSensitive": 617,
+      "peerSensitiveCompromises": 354,
+      "pivotalNotebook": 252,
+      "citesOwnerArgument": 308,
+      "disclose": 1573
+    },
+    "differentLines": 101,
+    "lineCountsByKind": {
+      "press": 8,
+      "ask": 14,
+      "recall": 45,
+      "aside": 8,
+      "answer": 8,
+      "offer": 6,
+      "disclose": 12
+    },
+    "differentActorMoveSequences": 1000,
+    "differentEpilogues": 10,
+    "endings": {
+      "1": {
+        "keep": 355,
+        "risk": 26,
+        "third": 119
+      },
+      "2": {
+        "keep": 25,
+        "risk": 228,
+        "third": 247
+      }
+    },
+    "sponsors": {
+      "1": {
+        "Inez": 67,
+        "Theo": 36,
+        "Mira": 16
+      },
+      "2": {
+        "Theo": 36,
+        "Mira": 19,
+        "Rowan": 192
+      }
+    },
+    "dmCues": {
+      "question": 1065,
+      "clock": 414,
+      "decision": 336,
+      "cost": 185
+    },
+    "cueUptake": {
+      "question": 814,
+      "decision": 236,
+      "cost": 91
+    }
+  },
+  "bands": [
+    {
+      "games": 200,
+      "meanScore": 3.5733,
+      "counts": {
+        "press": 368,
+        "ask": 451,
+        "recall": 344,
+        "aside": 401,
+        "answer": 334,
+        "offer": 181,
+        "continuityErrors": 0,
+        "hasAside": 186,
+        "hasNotebook": 150,
+        "notebookLines": 220,
+        "endingCitesNotebook": 44,
+        "compromiseAvailable": 104,
+        "peerSensitive": 122,
+        "peerSensitiveCompromises": 59,
+        "pivotalNotebook": 44,
+        "citesOwnerArgument": 46,
+        "disclose": 321
+      },
+      "differentLines": 97,
+      "lineCountsByKind": {
+        "press": 8,
+        "ask": 14,
+        "recall": 41,
+        "aside": 8,
+        "answer": 8,
+        "offer": 6,
+        "disclose": 12
+      },
+      "differentActorMoveSequences": 200,
+      "differentEpilogues": 10,
+      "endings": {
+        "1": {
+          "keep": 81,
+          "risk": 3,
+          "third": 16
+        },
+        "2": {
+          "keep": 7,
+          "risk": 48,
+          "third": 45
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Inez": 10,
+          "Theo": 2,
+          "Mira": 4
+        },
+        "2": {
+          "Theo": 7,
+          "Mira": 9,
+          "Rowan": 29
+        }
+      },
+      "dmCues": {
+        "question": 185,
+        "clock": 115,
+        "decision": 55,
+        "cost": 45
+      },
+      "cueUptake": {
+        "question": 127,
+        "decision": 36,
+        "cost": 22
+      }
+    },
+    {
+      "games": 200,
+      "meanScore": 3.8908,
+      "counts": {
+        "press": 369,
+        "disclose": 307,
+        "ask": 548,
+        "answer": 440,
+        "aside": 212,
+        "recall": 349,
+        "continuityErrors": 0,
+        "hasAside": 142,
+        "hasNotebook": 154,
+        "notebookLines": 229,
+        "endingCitesNotebook": 45,
+        "compromiseAvailable": 103,
+        "peerSensitive": 113,
+        "peerSensitiveCompromises": 62,
+        "pivotalNotebook": 45,
+        "citesOwnerArgument": 61,
+        "offer": 175
+      },
+      "differentLines": 92,
+      "lineCountsByKind": {
+        "press": 8,
+        "disclose": 11,
+        "ask": 14,
+        "answer": 8,
+        "aside": 8,
+        "recall": 37,
+        "offer": 6
+      },
+      "differentActorMoveSequences": 200,
+      "differentEpilogues": 10,
+      "endings": {
+        "1": {
+          "keep": 75,
+          "risk": 5,
+          "third": 20
+        },
+        "2": {
+          "keep": 5,
+          "risk": 51,
+          "third": 44
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Mira": 2,
+          "Inez": 10,
+          "Theo": 8
+        },
+        "2": {
+          "Rowan": 35,
+          "Theo": 7,
+          "Mira": 2
+        }
+      },
+      "dmCues": {
+        "question": 224,
+        "clock": 80,
+        "decision": 66,
+        "cost": 30
+      },
+      "cueUptake": {
+        "question": 161,
+        "decision": 44,
+        "cost": 11
+      }
+    },
+    {
+      "games": 200,
+      "meanScore": 3.9317,
+      "counts": {
+        "disclose": 299,
+        "aside": 177,
+        "offer": 191,
+        "press": 407,
+        "ask": 568,
+        "answer": 461,
+        "recall": 297,
+        "continuityErrors": 0,
+        "hasAside": 137,
+        "hasNotebook": 146,
+        "notebookLines": 203,
+        "endingCitesNotebook": 45,
+        "compromiseAvailable": 122,
+        "peerSensitive": 132,
+        "peerSensitiveCompromises": 73,
+        "pivotalNotebook": 45,
+        "citesOwnerArgument": 69
+      },
+      "differentLines": 92,
+      "lineCountsByKind": {
+        "disclose": 12,
+        "aside": 8,
+        "offer": 6,
+        "press": 8,
+        "ask": 14,
+        "answer": 8,
+        "recall": 36
+      },
+      "differentActorMoveSequences": 200,
+      "differentEpilogues": 10,
+      "endings": {
+        "1": {
+          "keep": 68,
+          "risk": 4,
+          "third": 28
+        },
+        "2": {
+          "keep": 5,
+          "risk": 48,
+          "third": 47
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Theo": 12,
+          "Inez": 15,
+          "Mira": 1
+        },
+        "2": {
+          "Mira": 3,
+          "Rowan": 39,
+          "Theo": 5
+        }
+      },
+      "dmCues": {
+        "clock": 80,
+        "decision": 73,
+        "question": 211,
+        "cost": 36
+      },
+      "cueUptake": {
+        "decision": 47,
+        "question": 164,
+        "cost": 18
+      }
+    },
+    {
+      "games": 200,
+      "meanScore": 3.945,
+      "counts": {
+        "disclose": 331,
+        "press": 393,
+        "ask": 596,
+        "aside": 162,
+        "answer": 484,
+        "offer": 180,
+        "continuityErrors": 0,
+        "hasAside": 126,
+        "hasNotebook": 150,
+        "notebookLines": 232,
+        "endingCitesNotebook": 54,
+        "compromiseAvailable": 113,
+        "peerSensitive": 122,
+        "peerSensitiveCompromises": 71,
+        "pivotalNotebook": 54,
+        "citesOwnerArgument": 69,
+        "recall": 254
+      },
+      "differentLines": 97,
+      "lineCountsByKind": {
+        "disclose": 12,
+        "press": 8,
+        "ask": 14,
+        "aside": 8,
+        "answer": 8,
+        "offer": 6,
+        "recall": 41
+      },
+      "differentActorMoveSequences": 200,
+      "differentEpilogues": 10,
+      "endings": {
+        "1": {
+          "keep": 75,
+          "risk": 5,
+          "third": 20
+        },
+        "2": {
+          "keep": 6,
+          "risk": 40,
+          "third": 54
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Inez": 10,
+          "Mira": 6,
+          "Theo": 4
+        },
+        "2": {
+          "Rowan": 41,
+          "Theo": 9,
+          "Mira": 4
+        }
+      },
+      "dmCues": {
+        "question": 220,
+        "decision": 67,
+        "clock": 76,
+        "cost": 37
+      },
+      "cueUptake": {
+        "question": 180,
+        "decision": 49,
+        "cost": 21
+      }
+    },
+    {
+      "games": 200,
+      "meanScore": 3.9558,
+      "counts": {
+        "press": 377,
+        "ask": 624,
+        "answer": 500,
+        "disclose": 315,
+        "recall": 262,
+        "continuityErrors": 0,
+        "hasAside": 105,
+        "hasNotebook": 149,
+        "notebookLines": 222,
+        "endingCitesNotebook": 64,
+        "compromiseAvailable": 115,
+        "peerSensitive": 128,
+        "peerSensitiveCompromises": 89,
+        "pivotalNotebook": 64,
+        "citesOwnerArgument": 63,
+        "aside": 144,
+        "offer": 178
+      },
+      "differentLines": 90,
+      "lineCountsByKind": {
+        "press": 8,
+        "ask": 14,
+        "answer": 8,
+        "disclose": 12,
+        "recall": 34,
+        "aside": 8,
+        "offer": 6
+      },
+      "differentActorMoveSequences": 200,
+      "differentEpilogues": 10,
+      "endings": {
+        "1": {
+          "keep": 56,
+          "risk": 9,
+          "third": 35
+        },
+        "2": {
+          "keep": 2,
+          "risk": 41,
+          "third": 57
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Inez": 22,
+          "Theo": 10,
+          "Mira": 3
+        },
+        "2": {
+          "Rowan": 48,
+          "Theo": 8,
+          "Mira": 1
+        }
+      },
+      "dmCues": {
+        "question": 225,
+        "cost": 37,
+        "clock": 63,
+        "decision": 75
+      },
+      "cueUptake": {
+        "question": 182,
+        "cost": 19,
+        "decision": 60
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "games": 500,
+      "meanScore": 3.8463,
+      "counts": {
+        "press": 987,
+        "ask": 1414,
+        "recall": 795,
+        "aside": 523,
+        "answer": 1127,
+        "offer": 356,
+        "continuityErrors": 0,
+        "hasAside": 331,
+        "hasNotebook": 309,
+        "notebookLines": 477,
+        "endingCitesNotebook": 38,
+        "compromiseAvailable": 230,
+        "peerSensitive": 264,
+        "peerSensitiveCompromises": 117,
+        "pivotalNotebook": 38,
+        "citesOwnerArgument": 126,
+        "disclose": 798
+      },
+      "differentLines": 59,
+      "lineCountsByKind": {
+        "press": 4,
+        "ask": 9,
+        "recall": 27,
+        "aside": 4,
+        "answer": 4,
+        "offer": 3,
+        "disclose": 8
+      },
+      "differentActorMoveSequences": 500,
+      "differentEpilogues": 5,
+      "endings": {
+        "1": {
+          "keep": 355,
+          "risk": 26,
+          "third": 119
+        },
+        "2": {
+          "keep": 0,
+          "risk": 0,
+          "third": 0
+        }
+      },
+      "sponsors": {
+        "1": {
+          "Inez": 67,
+          "Theo": 36,
+          "Mira": 16
+        },
+        "2": {}
+      },
+      "dmCues": {
+        "question": 569,
+        "clock": 194,
+        "cost": 114,
+        "decision": 123
+      },
+      "cueUptake": {
+        "question": 414,
+        "cost": 47,
+        "decision": 66
+      }
+    },
+    {
+      "games": 500,
+      "meanScore": 3.8723,
+      "counts": {
+        "press": 927,
+        "offer": 549,
+        "disclose": 775,
+        "ask": 1373,
+        "recall": 711,
+        "aside": 573,
+        "continuityErrors": 0,
+        "hasAside": 365,
+        "hasNotebook": 440,
+        "notebookLines": 629,
+        "endingCitesNotebook": 214,
+        "compromiseAvailable": 327,
+        "peerSensitive": 353,
+        "peerSensitiveCompromises": 237,
+        "pivotalNotebook": 214,
+        "citesOwnerArgument": 182,
+        "answer": 1092
+      },
+      "differentLines": 58,
+      "lineCountsByKind": {
+        "press": 4,
+        "offer": 3,
+        "disclose": 8,
+        "ask": 9,
+        "recall": 26,
+        "aside": 4,
+        "answer": 4
+      },
+      "differentActorMoveSequences": 500,
+      "differentEpilogues": 5,
+      "endings": {
+        "1": {
+          "keep": 0,
+          "risk": 0,
+          "third": 0
+        },
+        "2": {
+          "keep": 25,
+          "risk": 228,
+          "third": 247
+        }
+      },
+      "sponsors": {
+        "1": {},
+        "2": {
+          "Theo": 36,
+          "Mira": 19,
+          "Rowan": 192
+        }
+      },
+      "dmCues": {
+        "clock": 220,
+        "decision": 213,
+        "cost": 71,
+        "question": 496
+      },
+      "cueUptake": {
+        "decision": 170,
+        "cost": 44,
+        "question": 400
+      }
+    }
+  ],
+  "voiceAndProvenance": {
+    "allSeatsKnowAllFactsAfter": 46,
+    "facts": {
+      "lanternhold-v1-17/fact/charter": {
+        "spoken": 273,
+        "borrowed": 247,
+        "borrowedInEnding": 0
+      },
+      "lanternhold-v1-17/fact/map-margin": {
+        "spoken": 373,
+        "borrowed": 329,
+        "borrowedInEnding": 214
+      },
+      "lanternhold-v1-17/fact/cistern": {
+        "spoken": 284,
+        "borrowed": 236,
+        "borrowedInEnding": 0
+      },
+      "lanternhold-v1-17/fact/postern": {
+        "spoken": 393,
+        "borrowed": 129,
+        "borrowedInEnding": 38
+      },
+      "lanternhold-v1-17/fact/gate-light": {
+        "spoken": 124,
+        "borrowed": 101,
+        "borrowedInEnding": 0
+      },
+      "lanternhold-v1-17/fact/map-forge": {
+        "spoken": 126,
+        "borrowed": 64,
+        "borrowedInEnding": 0
+      }
+    },
+    "questions": {
+      "specificAsked": 999,
+      "genericAsked": 1788,
+      "specificAnswered": 980,
+      "genericAnswered": 1239
+    },
+    "knownMarginQuestion": "Inez, did the first guide leave you any instructions for the empty margin?",
+    "knownMarginResponses": {
+      "The carriers followed my chalk signs up the pass. They expect me to bring them back.": 215
+    },
+    "distinctLinesByRehearsal200": 97,
+    "lastNewLineAt": 696
+  },
+  "speakerPriority": [
+    {
+      "rehearsals": 0,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        }
+      ]
+    },
+    {
+      "rehearsals": 8,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 24,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 0,
+          "ordinaryAnswers": 0,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 60,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        }
+      ]
+    },
+    {
+      "rehearsals": 120,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 1,
+          "ordinaryAnswers": 1,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 240,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 500,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 750,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": false,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": false,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        }
+      ]
+    },
+    {
+      "rehearsals": 1000,
+      "pairs": [
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 9,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 12,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 20,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 21,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 27,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Thirteenth Lantern",
+          "seed": 31,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "keep",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 0,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 1,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 2,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 3,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 4,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 5,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 6,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 7,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 8,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 9,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 10,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 11,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 12,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 13,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 14,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 15,
+          "questionCue": true,
+          "prioritizedAnswers": 4,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 16,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 17,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 18,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 19,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 20,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 21,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "keep",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 22,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 23,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 24,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 25,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 26,
+          "questionCue": true,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 27,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 28,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 29,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 4,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": false
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 30,
+          "questionCue": true,
+          "prioritizedAnswers": 2,
+          "ordinaryAnswers": 2,
+          "prioritizedEnding": "third",
+          "ordinaryEnding": "third",
+          "samePlayerEvents": true
+        },
+        {
+          "chapter": "The Road Under the Silver",
+          "seed": 31,
+          "questionCue": false,
+          "prioritizedAnswers": 3,
+          "ordinaryAnswers": 3,
+          "prioritizedEnding": "risk",
+          "ordinaryEnding": "risk",
+          "samePlayerEvents": true
+        }
+      ]
+    }
+  ]
+}

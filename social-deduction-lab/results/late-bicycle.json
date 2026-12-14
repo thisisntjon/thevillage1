@@ -1,0 +1,110 @@
+{
+  "generated_villages": 128,
+  "seed_namespace": "Night Ledger / late bicycle / evaluation v1",
+  "village_days": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "prize": 40,
+  "invite": 1140,
+  "observations_per_village": 1,
+  "acceptance_rule": "The lender assigns the blocked-bridge explanation at least 0.5 credibility.",
+  "branches": {
+    "reported": {
+      "lenders": 128,
+      "accepted_explanation": 37,
+      "lent_again": 62,
+      "accepted_but_kept": 18,
+      "mean_credibility": 0.4755,
+      "mean_blame": 0.3827,
+      "mean_updated_trust": 0.5404
+    },
+    "witnessed": {
+      "lenders": 128,
+      "accepted_explanation": 128,
+      "lent_again": 84,
+      "accepted_but_kept": 44,
+      "mean_credibility": 0.8733,
+      "mean_blame": 0.0927,
+      "mean_updated_trust": 0.6399
+    }
+  },
+  "paired_choices": {
+    "both_lend": 62,
+    "both_keep": 44,
+    "lend_only_if_witnessed": 22,
+    "lend_only_if_reported": 0
+  },
+  "paired_blame": {
+    "lower_blame_if_witnessed": 128,
+    "same_blame": 0,
+    "higher_blame_if_witnessed": 0,
+    "lower_blame_but_same_choice": 106
+  },
+  "different_incident_or_request": 0,
+  "hidden_cause_control": {
+    "tested": 128,
+    "differing_events": 0,
+    "differing_assessments": 0,
+    "differing_decisions": 0
+  },
+  "visible_clear_bridge_control": {
+    "tested": 128,
+    "different_credibility": 128,
+    "different_lending_choice": 39
+  },
+  "examples": {
+    "accepted_but_kept": {
+      "seed": "47435097264362499302904406023",
+      "day": 2,
+      "lender": "Flora",
+      "borrower": "Bryn",
+      "promised_minute": 483,
+      "returned_minute": 519,
+      "work_minutes_missed": 29,
+      "branches": {
+        "witnessed": {
+          "accepted": true,
+          "credibility": 0.8905210410797422,
+          "blame": 0.08727662605122954,
+          "lend": false,
+          "reason": "Even a punctual return comes 5 minutes after I need to set off. Walking would add 8 minutes to my trip. Keeping the bicycle protects my trip."
+        },
+        "reported": {
+          "accepted": true,
+          "credibility": 0.514793787973429,
+          "blame": 0.3868063922275824,
+          "lend": false,
+          "reason": "Even a punctual return comes 5 minutes after I need to set off. Walking would add 8 minutes to my trip. Keeping the bicycle protects my trip."
+        }
+      }
+    },
+    "changed_choice": {
+      "seed": "60622049336655390528379195076",
+      "day": 2,
+      "lender": "Tess",
+      "borrower": "Eden",
+      "promised_minute": 439,
+      "returned_minute": 472,
+      "work_minutes_missed": 27,
+      "branches": {
+        "witnessed": {
+          "accepted": true,
+          "credibility": 0.8809324462488746,
+          "blame": 0.07201205650868066,
+          "lend": true,
+          "reason": "I have 23 minutes to spare after the promised handoff. Yesterday they were 33 minutes late. Riding saves them 8 minutes. That favor is worth the cost to me."
+        },
+        "reported": {
+          "accepted": false,
+          "credibility": 0.4911029408605475,
+          "blame": 0.30778094136754086,
+          "lend": false,
+          "reason": "I have 23 minutes to spare after the promised handoff. Yesterday they were 33 minutes late. Walking would add 6 minutes to my trip. Keeping the bicycle protects my trip."
+        }
+      }
+    }
+  }
+}

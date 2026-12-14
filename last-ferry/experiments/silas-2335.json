@@ -1,0 +1,291 @@
+{
+  "formatVersion": 1,
+  "scenario": "bracken-quay/v1",
+  "variant": 71,
+  "rulesHash": "da5576c70ab5f322aa8a538e37449874e456905aabb85faaa06ff58294403889",
+  "prefixHash": "cfebb440a60e299f016a0ce4196f0ccd37c0b75afe52a89338a200cb509f0b85",
+  "stateHash": "24746a78ea31489c7e3812b64ab6e48aab198492ccb4ebd7260f3aba7e42051a",
+  "nextActorId": "silas",
+  "state": {
+    "seed": "3",
+    "beat": 7,
+    "maxBeats": 12,
+    "clock": "23:35",
+    "ended": false,
+    "remainingNudges": 1,
+    "seats": 3,
+    "cast": [
+      {
+        "id": "mara",
+        "name": "Mara Voss",
+        "role": "Town doctor",
+        "goal": "Reach the fever ward with its last box of medicine.",
+        "loyalty": "June kept the ward's pump running through last winter.",
+        "location": "Ferry deck",
+        "seat": true,
+        "memory": [
+          "The ward used its last dose this afternoon. The empty bottle is in my pocket.",
+          "June rolls a brass pin across her knuckles. “Heard the east-bank pump skip twice today. People are still sleeping down there.”",
+          "Eli takes the narrow gap beside the stern, cap tucked under one arm.",
+          "Mara steps aboard, one palm flat on the wet rail.",
+          "A nurse across the water raises the ward's red distress lamp. Everyone can see it.",
+          "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+          "June tests the plank with her heel and climbs onto the deck.",
+          "Eli comes down the plank and points Silas toward the empty place. “One place, hand delivered. Best address I've had all week.”",
+          "Mara lays a clean handkerchief over the cold railing and waits beside it."
+        ],
+        "heard": [
+          "june",
+          "silas"
+        ],
+        "spoke": false,
+        "committed": false,
+        "pauses": 1,
+        "traits": {
+          "empathy": 70,
+          "anxiety": 29,
+          "resolve": 81,
+          "humor": 29
+        }
+      },
+      {
+        "id": "eli",
+        "name": "Eli Reed",
+        "role": "Courier",
+        "goal": "Get a witness's signed statement to the morning hearing.",
+        "loyalty": "Silas once vouched for him when a delivery went missing.",
+        "location": "Bracken Quay",
+        "seat": false,
+        "memory": [
+          "The witness is leaving on the dawn train. This envelope is the only signed copy.",
+          "June rolls a brass pin across her knuckles. “Heard the east-bank pump skip twice today. People are still sleeping down there.”",
+          "Eli takes the narrow gap beside the stern, cap tucked under one arm.",
+          "Mara steps aboard, one palm flat on the wet rail.",
+          "A nurse across the water raises the ward's red distress lamp. Everyone can see it.",
+          "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+          "June tests the plank with her heel and climbs onto the deck.",
+          "Eli comes down the plank and points Silas toward the empty place. “One place, hand delivered. Best address I've had all week.”",
+          "Mara lays a clean handkerchief over the cold railing and waits beside it."
+        ],
+        "heard": [
+          "june",
+          "silas"
+        ],
+        "spoke": false,
+        "committed": true,
+        "pauses": 0,
+        "traits": {
+          "empathy": 54,
+          "anxiety": 5,
+          "resolve": 39,
+          "humor": 67
+        }
+      },
+      {
+        "id": "june",
+        "name": "June Vale",
+        "role": "Ferry mechanic",
+        "goal": "Bring a replacement pin to the failing pump on the east bank.",
+        "loyalty": "Mara sat beside her father through a long night at the ward.",
+        "location": "Ferry deck",
+        "seat": true,
+        "memory": [
+          "I heard the east-bank pump slip twice today. The cottages below it are still occupied.",
+          "June rolls a brass pin across her knuckles. “Heard the east-bank pump skip twice today. People are still sleeping down there.”",
+          "Eli takes the narrow gap beside the stern, cap tucked under one arm.",
+          "Mara steps aboard, one palm flat on the wet rail.",
+          "A nurse across the water raises the ward's red distress lamp. Everyone can see it.",
+          "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+          "June tests the plank with her heel and climbs onto the deck.",
+          "Eli comes down the plank and points Silas toward the empty place. “One place, hand delivered. Best address I've had all week.”",
+          "Mara lays a clean handkerchief over the cold railing and waits beside it."
+        ],
+        "heard": [
+          "silas"
+        ],
+        "spoke": true,
+        "committed": false,
+        "pauses": 0,
+        "traits": {
+          "empathy": 78,
+          "anxiety": 60,
+          "resolve": 89,
+          "humor": 51
+        }
+      },
+      {
+        "id": "silas",
+        "name": "Silas Ward",
+        "role": "Harbor clerk",
+        "goal": "Unlock the east-bank relief store before the breakfast queue forms.",
+        "loyalty": "Eli carried his father's letters for a year without charging a penny.",
+        "location": "Bracken Quay",
+        "seat": false,
+        "memory": [
+          "The spare relief-store key snapped this morning. Mine is the only one that turns.",
+          "June rolls a brass pin across her knuckles. “Heard the east-bank pump skip twice today. People are still sleeping down there.”",
+          "Eli takes the narrow gap beside the stern, cap tucked under one arm.",
+          "Mara steps aboard, one palm flat on the wet rail.",
+          "A nurse across the water raises the ward's red distress lamp. Everyone can see it.",
+          "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+          "June tests the plank with her heel and climbs onto the deck.",
+          "Eli comes down the plank and points Silas toward the empty place. “One place, hand delivered. Best address I've had all week.”",
+          "Mara lays a clean handkerchief over the cold railing and waits beside it."
+        ],
+        "heard": [
+          "june"
+        ],
+        "spoke": true,
+        "committed": false,
+        "pauses": 0,
+        "traits": {
+          "empathy": 94,
+          "anxiety": 96,
+          "resolve": 48,
+          "humor": 78
+        }
+      }
+    ],
+    "order": [
+      "june",
+      "eli",
+      "mara",
+      "silas"
+    ],
+    "ending": null,
+    "usedNudges": [
+      "lamp"
+    ],
+    "reservations": {
+      "silas": "eli"
+    },
+    "lookout": null,
+    "parcels": {
+      "mara": "mara",
+      "eli": "eli",
+      "june": "june",
+      "silas": "silas"
+    },
+    "log": [
+      {
+        "beat": 0,
+        "clock": "23:00",
+        "actor": "Skipper",
+        "kind": "opening",
+        "text": "The skipper drops the gangplank at Bracken Quay. Four travelers stand under the boarding lamp. Three passenger places remain. At midnight, the last ferry casts off."
+      },
+      {
+        "beat": 1,
+        "clock": "23:05",
+        "actor": "June Vale",
+        "text": "June rolls a brass pin across her knuckles. “Heard the east-bank pump skip twice today. People are still sleeping down there.”",
+        "kind": "speak",
+        "actorId": "june",
+        "actionId": "speak",
+        "spoken": true,
+        "dialogue": "Heard the east-bank pump skip twice today. People are still sleeping down there.",
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 2,
+        "clock": "23:10",
+        "actor": "Eli Reed",
+        "text": "Eli takes the narrow gap beside the stern, cap tucked under one arm.",
+        "kind": "board",
+        "actorId": "eli",
+        "actionId": "board",
+        "spoken": false,
+        "dialogue": null,
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 3,
+        "clock": "23:15",
+        "actor": "Mara Voss",
+        "text": "Mara steps aboard, one palm flat on the wet rail.",
+        "kind": "board",
+        "actorId": "mara",
+        "actionId": "board",
+        "spoken": false,
+        "dialogue": null,
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 3,
+        "clock": "23:15",
+        "actor": "Dungeon master",
+        "text": "A nurse across the water raises the ward's red distress lamp. Everyone can see it.",
+        "kind": "nudge"
+      },
+      {
+        "beat": 4,
+        "clock": "23:20",
+        "actor": "Silas Ward",
+        "text": "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+        "kind": "speak",
+        "actorId": "silas",
+        "actionId": "speak",
+        "spoken": true,
+        "dialogue": "These used to make a pair. Unless the good one crosses, the flour stays locked up.",
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 5,
+        "clock": "23:25",
+        "actor": "June Vale",
+        "text": "June tests the plank with her heel and climbs onto the deck.",
+        "kind": "board",
+        "actorId": "june",
+        "actionId": "board",
+        "spoken": false,
+        "dialogue": null,
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 6,
+        "clock": "23:30",
+        "actor": "Eli Reed",
+        "text": "Eli comes down the plank and points Silas toward the empty place. “One place, hand delivered. Best address I've had all week.”",
+        "kind": "offer",
+        "actorId": "eli",
+        "actionId": "offer-silas",
+        "spoken": true,
+        "dialogue": "One place, hand delivered. Best address I've had all week.",
+        "humor": true,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      },
+      {
+        "beat": 7,
+        "clock": "23:35",
+        "actor": "Mara Voss",
+        "text": "Mara lays a clean handkerchief over the cold railing and waits beside it.",
+        "kind": "wait",
+        "actorId": "mara",
+        "actionId": "wait",
+        "spoken": false,
+        "dialogue": null,
+        "humor": false,
+        "humorTopic": null,
+        "callback": false,
+        "callbackToBeat": null
+      }
+    ]
+  }
+}

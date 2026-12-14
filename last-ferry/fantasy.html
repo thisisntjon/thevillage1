@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Fantasy rehearsal hall</title>
+  <link rel="stylesheet" href="fantasy.css">
+  <link rel="stylesheet" href="blind-ballot-widget.css">
+  <link rel="stylesheet" href="evidence-strip.css">
+  <link rel="stylesheet" href="lanternhold-visuals.css">
+  <script src="fantasy-stage.js" defer></script>
+  <script type="module" src="blind-ballot-widget.js"></script>
+  <script type="module" src="evidence-strip.js"></script>
+  <script type="module" src="lanternhold-visuals.js"></script>
+</head>
+<body data-runtime="static" data-manifest="static-data/manifest.json">
+  <a class="skip" href="#brief">Skip to the director’s book</a>
+  <header class="mast wrap">
+    <a class="wordmark" href="fantasy.html"><span class="mark" aria-hidden="true">✦</span> Rehearsal Hall</a>
+    <nav aria-label="Production controls">
+      <a href="index.html">Ferry sandbox</a>
+      <a href="emotions-100.html">100 crossings</a>
+      <button id="settings" class="outline" type="button">Production setup</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow hero-label" id="world-heading">Fantasy rehearsal</p>
+        <h1 id="title">Preparing the stage…</h1>
+        <p id="question" class="question"></p>
+        <div class="hero-actions">
+          <button type="button" id="start" class="gold" disabled>Begin performance</button>
+          <button type="button" id="rehearse" class="glass" disabled>Switch cast</button>
+          <a href="#silver-map" class="hero-link">Silver-map readthrough</a>
+        </div>
+      </div>
+      <div class="hero-meta"><span id="take-tag"></span><span id="practice-tag"></span></div>
+    </section>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+    <div id="connection" class="error" hidden>
+      <p id="error-text"></p>
+      <button type="button" class="outline" id="retry">Try again</button>
+    </div>
+    <div id="production" hidden>
+      <section id="silver-map-visual" class="card reading lh-top-stage" aria-labelledby="silver-map-visual-title">
+        <div class="card-heading"><h2 id="silver-map-visual-title">Illustrated council table: Fresh (0) vs Rehearsed (1,000)</h2>
+          <a href="#silver-map">Jump to blind ballot</a>
+        </div>
+        <div data-silver-map-stage></div>
+      </section>
+      <div class="columns">
+        <div class="principal">
+          <section class="card book" aria-labelledby="brief">
+            <div class="card-heading"><h2 id="brief" tabindex="-1">The director’s book</h2></div>
+            <p id="summary" class="summary"></p>
+            <p id="world-rule" class="world-rule"></p>
+            <div id="acts" class="acts"></div>
+            <details class="ending-plan"><summary>Read the DM’s intended ending</summary>
+              <h3 id="target-title"></h3><p id="target-text"></p>
+            </details>
+          </section>
+          <section class="card stage" id="stage" aria-labelledby="performance">
+            <div class="card-heading"><h2 id="performance" tabindex="-1">On stage</h2>
+              <label id="cast-mode" hidden>Cast <select id="cast-view">
+                <option value="after">Rehearsed</option><option value="before">Fresh</option>
+              </select></label>
+            </div>
+            <div class="stage-body">
+              <div class="stage-caption"><span id="act-label"></span><span id="beat-count"></span></div>
+              <progress id="progress" class="progress" value="0" max="1" aria-label="Performance progress"></progress>
+              <div aria-live="polite" aria-atomic="true">
+                <p id="speaker" class="speaker"></p>
+                <p id="line" class="line"></p>
+              </div>
+              <div id="references" class="references"></div>
+              <div class="stage-controls">
+                <button type="button" id="play" class="primary">Play</button>
+                <button type="button" id="step" class="outline">Next beat →</button>
+                <button type="button" id="rewind" class="text-btn">Replay take</button>
+                <a id="nudge-replay" hidden href="#stage">Replay with the leaf invitation</a>
+              </div>
+              <details id="transcript" hidden><summary id="transcript-label">Played beats</summary><ol id="played"></ol></details>
+              <div id="outcome" class="outcome" hidden></div>
+            </div>
+          </section>
+        </div>
+        <aside class="sidebar">
+          <section class="card" aria-labelledby="cast-title">
+            <div class="card-heading"><h2 id="cast-title">The company</h2></div>
+            <div id="cast"></div>
+          </section>
+          <section class="card chronicle" aria-labelledby="chronicle-title">
+            <div class="card-heading"><h2 id="chronicle-title">World chronicle</h2></div>
+            <ol id="history"></ol>
+          </section>
+        </aside>
+      </div>
+      <section id="silver-map" class="card reading" aria-labelledby="reading-title">
+        <div class="card-heading"><h2 id="reading-title">Shared blind-ballot.v1 reader comparison</h2></div>
+        <div class="reading-intro">
+          <p>Judge replies or full performances with all sources, rehearsal counts, and scores stripped, then unblind the SHA-256 receipts.</p>
+          <div class="stage-controls">
+            <button id="read-blind" class="primary" type="button">Open modal readthrough</button>
+            <a id="answer-production" href="fantasy.html?world=17&amp;take=14&amp;chapter=2&amp;rehearsals=0&amp;answers=source-v1">Play with source-aware answers</a>
+          </div>
+        </div>
+        <div data-blind-ballot-tabs="Silver-Map 4-Reply Readthrough::static-data/silver-map-blind-ballot.json|Fresh (0) vs Rehearsed (1,000) Take 3::static-data/fresh-vs-rehearsed-blind-ballot.json"></div>
+      </section>
+      <section id="learning" class="card learning" aria-labelledby="learning-title">
+        <div class="card-heading"><h2 id="learning-title">Rehearsal notes and 1,000-rehearsal curve</h2>
+          <a id="thousand-cast" href="fantasy.html?world=17&amp;take=3&amp;rehearsals=1000&amp;chapter=2">Open the 1,000-rehearsal cast</a>
+        </div>
+        <div data-rehearsal-curve="static-data/lanternhold-curve.json"></div>
+        <div id="comparison"></div>
+      </section>
+      <section id="book-studio" class="card reading" aria-labelledby="booth-title">
+        <div class="card-heading"><h2 id="booth-title">Book Studio cutaway: The Room on Track Two</h2>
+          <a href="static-data/book-studio-sample.json">Inspect branch fixture</a>
+        </div>
+        <div data-booth-cutaway="static-data/book-studio-sample.json"></div>
+      </section>
+      <section id="evidence" class="card learning" aria-labelledby="evidence-title" hidden>
+        <div class="card-heading"><h2 id="evidence-title">Measured limits and ablations</h2>
+          <a href="static-data/study_summary.json">Inspect JSON receipt</a>
+        </div>
+        <div class="evidence-body">
+          <div data-evidence-strip="static-data/study_summary.json"></div>
+          <div id="evidence-body"></div>
+        </div>
+      </section>
+    </div>
+    <noscript><p>Enable JavaScript to rehearse or perform a take.</p></noscript>
+  </main>
+  <dialog id="setup" aria-labelledby="setup-heading">
+    <div class="dialog-head"><h2 id="setup-heading">Production setup</h2><button type="button" id="close" aria-label="Close production setup">×</button></div>
+    <form id="form">
+      <label id="fixture-setting" hidden>Featured static production<select id="fixture-input" name="fixture"></select></label>
+      <p id="fixture-desc" class="form-note" hidden></p>
+      <div id="live-fields" class="live-fields">
+        <label>World seed<input id="world-input" name="world" type="number" required min="0" max="2147483647"></label>
+        <label>Take seed<input id="take-input" name="take" type="number" required min="0" max="2147483647"></label>
+        <label>Chapter<select id="chapter-input" name="chapter"><option value="1">1</option><option value="2">2</option></select></label>
+        <label>Rehearsals<input id="rehearsals-input" name="rehearsals" type="number" required min="0" max="1000"></label>
+        <label id="answer-setting" hidden>Silver-map replies<select id="answers-input" name="answers">
+          <option value="">Archived rules</option><option value="source-v1">Source-aware answers</option>
+        </select></label>
+        <label id="nudge-setting" hidden>Director’s cue<select id="nudge-input" name="nudge">
+          <option value="">Usual direction</option><option value="leaf-v1">Invite the keeper to read the leaf</option>
+        </select></label>
+        <p class="form-note">Keep the world and take seeds to compare the same performance at different rehearsal counts.</p>
+      </div>
+      <div class="form-controls"><button type="button" id="random" class="outline">New world seed</button><button type="submit" class="primary">Set the scene</button></div>
+    </form>
+  </dialog>
+  <dialog id="reading" aria-labelledby="blind-title">
+    <div class="dialog-head"><h2 id="blind-title">The silver-map readthrough</h2><button type="button" id="close-reading" aria-label="Close readthrough">×</button></div>
+    <p id="reading-question" class="reading-question"></p>
+    <div id="reply-cards" class="reply-cards"></div>
+    <form id="reader-ballot" hidden>
+      <label>Which reply answers the question best?<select id="reader-relevance" required></select></label>
+      <label>Which reply sounds most like the speaker?<select id="reader-voice" required></select></label>
+      <div class="form-controls"><button type="submit" class="primary">Save my reading on this device</button></div>
+    </form>
+    <p id="reading-status" class="message" role="status"></p>
+    <div class="reading-actions">
+      <button type="button" id="reveal-reading" class="outline" hidden>Reveal scenes and sources</button>
+      <button type="button" id="download-reading" class="text-btn" hidden>Download my reading</button>
+    </div>
+  </dialog>
+</body></html>

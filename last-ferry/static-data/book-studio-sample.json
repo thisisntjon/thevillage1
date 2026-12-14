@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-11",
+  "title": "The Room on Track Two",
+  "source_file": "social-deduction-lab/examples/book-studio/book.json",
+  "source_sha256": "8b8b79acc4ca2043eeed2326dc1088bb62c3bbcbffaa1c96c6f46aa3c06eda67",
+  "public_sample_note": "Fictional public example proving witnessed fact transfer and epistemic isolation.",
+  "branches": [
+    {
+      "branch_id": "silent_print_branch",
+      "scene1_seed": 0,
+      "scene2_seed": 0,
+      "reel_after_scene1": "silent",
+      "jo_knows_three_taps": false,
+      "kit_knows_three_taps": true,
+      "takes": [
+        {
+          "scene": "last-friday",
+          "title": "The last Friday show",
+          "seed": 0,
+          "events": [
+            {
+              "id": "last-friday@0:e1",
+              "kind": "frame",
+              "actor": null,
+              "text": "Two copies of Mill Gates lie on the felt bench under the Caravel's projection window. One tin has a blue stripe. On the other, someone long ago pencilled PICTURE ONLY.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@0:e2",
+              "kind": "frame",
+              "actor": null,
+              "text": "Downstairs, the row of tip-up seats nearest the screen clatters into place.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@0:e3",
+              "kind": "cue",
+              "actor": null,
+              "text": "The foyer bell gives one short ring. The house is seated.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@0:e4",
+              "kind": "act",
+              "actor": "bess",
+              "text": "Bess rolls a brass thimble along the felt. “Three taps on that blue reel. That's our Nell counting the girls in to sing.”",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@0:e5",
+              "kind": "act",
+              "actor": "kit",
+              "text": "Kit threads the picture-only print. “Tomorrow I can still take the blue one round and ask.”",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": [
+                "last-friday@0:e3"
+              ]
+            }
+          ]
+        },
+        {
+          "scene": "at-the-splice",
+          "title": "At the splice",
+          "seed": 0,
+          "events": [
+            {
+              "id": "at-the-splice@0:e1",
+              "kind": "frame",
+              "actor": null,
+              "text": "Bess has gone downstairs. Jo puts her box of torn tickets on the stool beside Kit. A white scratch swims up the mill gate on screen.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            },
+            {
+              "id": "at-the-splice@0:e2",
+              "kind": "frame",
+              "actor": null,
+              "text": "The splice strikes the roller. Someone in the front row takes off a hat.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            },
+            {
+              "id": "at-the-splice@0:e3",
+              "kind": "act",
+              "actor": "kit",
+              "text": "Women file through the gate in silence. Kit rests a hand on the blue tin. The horn makes no sound at all.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": [
+                "last-friday@0:e5"
+              ]
+            },
+            {
+              "id": "at-the-splice@0:e4",
+              "kind": "act",
+              "actor": "jo",
+              "text": "Jo counts heads through the projection glass, moving the torn tickets from one fist to the other.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch_id": "sound_print_branch",
+      "scene1_seed": 4,
+      "scene2_seed": 0,
+      "reel_after_scene1": "sound",
+      "jo_knows_three_taps": false,
+      "kit_knows_three_taps": true,
+      "takes": [
+        {
+          "scene": "last-friday",
+          "title": "The last Friday show",
+          "seed": 4,
+          "events": [
+            {
+              "id": "last-friday@4:e1",
+              "kind": "frame",
+              "actor": null,
+              "text": "Two copies of Mill Gates lie on the felt bench under the Caravel's projection window. One tin has a blue stripe. On the other, someone long ago pencilled PICTURE ONLY.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@4:e2",
+              "kind": "frame",
+              "actor": null,
+              "text": "Downstairs, the row of tip-up seats nearest the screen clatters into place.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@4:e3",
+              "kind": "cue",
+              "actor": null,
+              "text": "The foyer bell gives one short ring. The house is seated.",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            },
+            {
+              "id": "last-friday@4:e4",
+              "kind": "act",
+              "actor": "kit",
+              "text": "Kit fits the blue-stripe reel to the sound head. “They came to hear that room again.”",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": [
+                "last-friday@4:e3"
+              ]
+            },
+            {
+              "id": "last-friday@4:e5",
+              "kind": "act",
+              "actor": "bess",
+              "text": "Bess rolls a brass thimble along the felt. “Three taps on that blue reel. That's our Nell counting the girls in to sing.”",
+              "witnesses": [
+                "kit",
+                "bess"
+              ],
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scene": "at-the-splice",
+          "title": "At the splice",
+          "seed": 0,
+          "events": [
+            {
+              "id": "at-the-splice@0:e1",
+              "kind": "frame",
+              "actor": null,
+              "text": "Bess has gone downstairs. Jo puts her box of torn tickets on the stool beside Kit. A white scratch swims up the mill gate on screen.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            },
+            {
+              "id": "at-the-splice@0:e2",
+              "kind": "frame",
+              "actor": null,
+              "text": "The splice strikes the roller. Someone in the front row takes off a hat.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            },
+            {
+              "id": "at-the-splice@0:e3",
+              "kind": "act",
+              "actor": "kit",
+              "text": "Three taps come through the horn. Kit takes his hand off the fader. By the fourth beat the room on the film is singing.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": [
+                "last-friday@4:e4",
+                "last-friday@4:e5"
+              ]
+            },
+            {
+              "id": "at-the-splice@0:e4",
+              "kind": "act",
+              "actor": "jo",
+              "text": "Jo counts heads through the projection glass, moving the torn tickets from one fist to the other.",
+              "witnesses": [
+                "kit",
+                "jo"
+              ],
+              "refs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

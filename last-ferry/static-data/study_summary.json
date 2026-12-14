@@ -1,0 +1,100 @@
+{
+  "schema_version": "study-summary.v1",
+  "project_id": "lanternhold",
+  "date": "2026-12-11",
+  "measurement_conditions": "All archived measurements use deterministic local policies and seeded authored moves with zero LLM calls and zero human reader preference ballots.",
+  "negative_findings": {
+    "unique_line_ceiling": {
+      "headline": "1,000 rehearsals (12,000 choices) produced 1,000 action sequences from only 101 unique lines",
+      "rehearsals": 1000,
+      "unique_actor_move_sequences": 1000,
+      "unique_spoken_lines": 101,
+      "lines_seen_by_rehearsal_200": 97,
+      "last_new_line_at_rehearsal": 696,
+      "distinct_answer_lines_used_across_2219_replies": 8,
+      "total_answer_moves": 2219
+    },
+    "false_credit_motive_reply": {
+      "headline": "Inez earned legacy answer credit 215 times replying about chalk signs after already learning the map clause",
+      "question": "Inez, did the first guide leave you any instructions for the empty margin?",
+      "irrelevant_motive_reply_count": 215
+    },
+    "leaf_v1_null_result": {
+      "headline": "DM leaf-v1 invitation changed 0 answers, 0 actor lines, and 0 endings across 64 matched pairs",
+      "matched_pairs": 64,
+      "invitations_offered": 13,
+      "invitations_fresh": 2,
+      "invitations_rehearsed": 11,
+      "invitations_accepted": 0,
+      "invitations_passed": 13,
+      "total_dialogue_answer_or_ending_changes": 0
+    },
+    "held_out_ferry_collapse": {
+      "headline": "1,000-rehearsal cast collapsed to 32/32 identical tied-up endings on held-out ferry despite 3.97/4 craft",
+      "takes": 32,
+      "fresh_mean_craft_score": 2.2813,
+      "fresh_endings": {
+        "keep": 17,
+        "risk": 1,
+        "third": 14
+      },
+      "rehearsed_mean_craft_score": 3.9688,
+      "rehearsed_endings": {
+        "keep": 32
+      }
+    },
+    "dm_speaker_priority_weak_lever": {
+      "headline": "DM speaking-order priority shifted event order in 298/576 runs but changed endings only twice",
+      "paired_comparisons": 576,
+      "event_sequence_changes": 298,
+      "ending_changes": 2,
+      "prioritized_answers": 1119,
+      "ordinary_order_answers": 1138
+    },
+    "human_preference_gap": {
+      "headline": "0 human reader preference ballots collected to date; automated craft scores do not establish reader quality",
+      "ballots_collected": 0
+    }
+  },
+  "positive_ablations": {
+    "night_ledger_memory_ablation": {
+      "headline": "Removing a cited hall exchange from the acting resident's memory changed 134/173 decisions vs. 0 when clearing peers' memories",
+      "breakfast_decisions": 1127,
+      "decisions_citing_hall_memory": 173,
+      "actor_memory_ablation_changes": 134,
+      "peer_memory_ablation_changes": 0
+    },
+    "borrowed_lore_causal_impact": {
+      "headline": "749/1,000 rehearsals used source-traced borrowed lore; removing one borrowed fact flipped 252 endings",
+      "rehearsals_using_borrowed_lore": 749,
+      "borrowed_lines_all_source_traced": 1106,
+      "continuity_errors": 0,
+      "endings_flipped_by_removing_one_borrowed_fact": 252,
+      "silver_map_two_road_compromises_craft_only": 1,
+      "silver_map_two_road_compromises_with_notebooks": 13,
+      "silver_map_takes_evaluated": 32
+    },
+    "ferry_personality_and_checkpoint_fork": {
+      "headline": "100 personality-slider casts produced 91 transcripts and 41 endings; Silas checkpoint forked cleanly across 6 fresh-process replays",
+      "variants_tested": 100,
+      "distinct_transcripts": 91,
+      "distinct_action_sequences": 58,
+      "distinct_endings": 41,
+      "silas_checkpoint_id": "silas-2335",
+      "silas_verified_fresh_process_replays": 6,
+      "silas_arms": [
+        "silence",
+        "watch",
+        "fog"
+      ]
+    }
+  },
+  "source_receipts": {
+    "social-deduction-lab/results/lanternhold-1000-sweep.json": "4b13a81cdf0c07ec77d2cd1692df1fa4704466aba7b330bdff3bd1239312fc10",
+    "social-deduction-lab/results/lanternhold-1000-study.json": "fa9041bf9263ef94fbe4a801c3bb2ccb7b4c314eb30197964a760dca96885987",
+    "social-deduction-lab/results/lanternhold-leaf-nudge.json": "a8cac0fb7c3c88644390a18c9c9135af823ca04deee39bafb80edc13bf7606d8",
+    "social-deduction-lab/results/social-memory.json": "6b8c89feaba7bb605b15ffbf3a83b4f36506e68c16be2017fc5b46e94872d970",
+    "last-ferry/experiments/emotions-100.json": "1a80d7201ea9ab3e0cc33da20154994817b984a88029b77f4c27d04eca98b4fa",
+    "last-ferry/experiments/silas-2335.json": "0a1c5752ecd986a634933a923968603bebed4de2f59765e7e56dfc60b8a49536"
+  }
+}

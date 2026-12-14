@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://simoneresearch.com/schemas/blind-ballot.v1.json",
+  "title": "Shared Contract: Blinded A/B Ballot JSON (blind-ballot.v1)",
+  "description": "Locked Wave 2 Pillar 3 contract shared by the-village and lanternhold for one CSP-clean Astro browser ballot component.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "ballot_id",
+    "date",
+    "prompt_question",
+    "context_summary",
+    "choices"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "blind-ballot.v1"
+    },
+    "project_id": {
+      "enum": [
+        "the-village",
+        "lanternhold"
+      ]
+    },
+    "ballot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "prompt_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "choices": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "blind_label",
+          "headline",
+          "transcript",
+          "reveal"
+        ],
+        "properties": {
+          "blind_label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "headline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "transcript": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "speaker",
+                "line",
+                "citation_id"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string"
+                },
+                "line": {
+                  "type": "string"
+                },
+                "citation_id": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "reveal": {
+            "type": "object",
+            "required": [
+              "arm_name",
+              "sha256",
+              "causal_summary",
+              "metrics"
+            ],
+            "properties": {
+              "arm_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "causal_summary": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metrics": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

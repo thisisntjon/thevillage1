@@ -1,0 +1,382 @@
+{
+  "pairs": 60,
+  "days": 4,
+  "fit_histories": 180,
+  "test_histories": 120,
+  "prize_4_vs_12_at_1700": {
+    "left": {
+      "evenings": 240,
+      "games": 2,
+      "cancellations": 238,
+      "acceptances": 1152,
+      "missed_suppers": 78,
+      "purchases": 101,
+      "coins_spent_on_goals": 2424,
+      "winners": {
+        "mafia": 1,
+        "town": 1
+      }
+    },
+    "right": {
+      "evenings": 240,
+      "games": 45,
+      "cancellations": 195,
+      "acceptances": 1586,
+      "missed_suppers": 243,
+      "purchases": 180,
+      "coins_spent_on_goals": 4507,
+      "winners": {
+        "mafia": 38,
+        "town": 7
+      }
+    },
+    "first_evening_no_to_yes": [
+      26,
+      5,
+      10,
+      22,
+      4,
+      28,
+      19,
+      11
+    ],
+    "first_evening_yes_to_no": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "example": {
+      "seed": 8106442801725710642,
+      "npc_id": 0,
+      "left": {
+        "accepted": false,
+        "reason": "The trip and waiting would cost too much time",
+        "started": false,
+        "winner": null,
+        "cash_before": 6,
+        "cash_after": 6,
+        "purchases": []
+      },
+      "right": {
+        "accepted": true,
+        "reason": "The prize is worth the time",
+        "started": true,
+        "winner": "town",
+        "cash_before": 6,
+        "cash_after": 6,
+        "purchases": []
+      }
+    }
+  },
+  "time_1700_vs_1900_at_8": {
+    "left": {
+      "evenings": 240,
+      "games": 29,
+      "cancellations": 211,
+      "acceptances": 1505,
+      "missed_suppers": 202,
+      "purchases": 150,
+      "coins_spent_on_goals": 3690,
+      "winners": {
+        "town": 7,
+        "mafia": 22
+      }
+    },
+    "right": {
+      "evenings": 240,
+      "games": 104,
+      "cancellations": 136,
+      "acceptances": 1729,
+      "missed_suppers": 85,
+      "purchases": 204,
+      "coins_spent_on_goals": 5083,
+      "winners": {
+        "mafia": 92,
+        "town": 12
+      }
+    },
+    "first_evening_no_to_yes": [
+      4,
+      5,
+      5,
+      7,
+      6,
+      8,
+      10,
+      7
+    ],
+    "first_evening_yes_to_no": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "example": {
+      "seed": 11209683617764166552,
+      "npc_id": 1,
+      "left": {
+        "accepted": false,
+        "reason": "Cannot reach the hall before the deadline",
+        "started": false,
+        "winner": null,
+        "cash_before": 11,
+        "cash_after": 13,
+        "purchases": []
+      },
+      "right": {
+        "accepted": true,
+        "reason": "I feel like playing tonight",
+        "started": true,
+        "winner": "town",
+        "cash_before": 11,
+        "cash_after": 11,
+        "purchases": []
+      }
+    }
+  },
+  "default_conditions": {
+    "evenings": 240,
+    "games": 29,
+    "cancellations": 211,
+    "acceptances": 1505,
+    "missed_suppers": 202,
+    "purchases": 150,
+    "coins_spent_on_goals": 3690,
+    "winners": {
+      "town": 7,
+      "mafia": 22
+    }
+  },
+  "forecast_test_villages": {
+    "evenings": 480,
+    "games": 116,
+    "cancellations": 364,
+    "acceptances": 3026,
+    "missed_suppers": 282,
+    "purchases": 338,
+    "coins_spent_on_goals": 8381,
+    "winners": {
+      "mafia": 99,
+      "town": 16,
+      "draw": 1
+    }
+  },
+  "forecasts": {
+    "invitation / starts": {
+      "fit_n": 720,
+      "test_n": 480,
+      "test_counts": {
+        "False": 364,
+        "True": 116
+      },
+      "modal_prediction": "False",
+      "modal_accuracy": 0.7583333333333333,
+      "forecast_accuracy": 0.8479166666666667,
+      "forecast_brier": 0.22805890318777902,
+      "prior_brier": 0.36822916666666666
+    },
+    "invitation / evening result": {
+      "fit_n": 720,
+      "test_n": 480,
+      "test_counts": {
+        "no game": 364,
+        "mafia": 99,
+        "town": 16,
+        "draw": 1
+      },
+      "modal_prediction": "no game",
+      "modal_accuracy": 0.7583333333333333,
+      "forecast_accuracy": 0.8291666666666667,
+      "forecast_brier": 0.274098177393217,
+      "prior_brier": 0.38253279320987654
+    },
+    "invitation / individual attends": {
+      "fit_n": 5760,
+      "test_n": 3840,
+      "test_counts": {
+        "False": 825,
+        "True": 3015
+      },
+      "modal_prediction": "True",
+      "modal_accuracy": 0.78515625,
+      "forecast_accuracy": 0.8705729166666667,
+      "forecast_brier": 0.18187267856168493,
+      "prior_brier": 0.33739969135802467,
+      "all_eight_correct": 0.425,
+      "modal_all_eight_correct": 0.24166666666666667
+    },
+    "invitation / winner if started": {
+      "fit_n": 153,
+      "test_n": 116,
+      "test_counts": {
+        "mafia": 99,
+        "town": 16,
+        "draw": 1
+      },
+      "modal_prediction": "mafia",
+      "modal_accuracy": 0.853448275862069,
+      "forecast_accuracy": 0.853448275862069,
+      "forecast_brier": 0.2870829919106202,
+      "prior_brier": 0.25704010099269214
+    },
+    "invitation / first vote target if started": {
+      "fit_n": 153,
+      "test_n": 116,
+      "test_counts": {
+        "no elimination": 91,
+        "5": 5,
+        "4": 4,
+        "0": 2,
+        "3": 2,
+        "7": 3,
+        "2": 3,
+        "1": 2,
+        "6": 4
+      },
+      "modal_prediction": "no elimination",
+      "modal_accuracy": 0.7844827586206896,
+      "forecast_accuracy": 0.7844827586206896,
+      "forecast_brier": 0.43404639700820163,
+      "prior_brier": 0.38013672902111034
+    },
+    "first dawn / vote target": {
+      "fit_n": 153,
+      "test_n": 116,
+      "test_counts": {
+        "no elimination": 91,
+        "5": 5,
+        "4": 4,
+        "0": 2,
+        "3": 2,
+        "7": 3,
+        "2": 3,
+        "1": 2,
+        "6": 4
+      },
+      "modal_prediction": "no elimination",
+      "modal_accuracy": 0.7844827586206896,
+      "forecast_accuracy": 0.7758620689655172,
+      "forecast_brier": 0.4269543998502034,
+      "prior_brier": 0.38013672902111034
+    },
+    "first dawn / winner": {
+      "fit_n": 153,
+      "test_n": 116,
+      "test_counts": {
+        "mafia": 99,
+        "town": 16,
+        "draw": 1
+      },
+      "modal_prediction": "mafia",
+      "modal_accuracy": 0.853448275862069,
+      "forecast_accuracy": 0.8362068965517241,
+      "forecast_brier": 0.2664246026400862,
+      "prior_brier": 0.25704010099269214
+    },
+    "before vote / vote target": {
+      "fit_n": 553,
+      "test_n": 416,
+      "test_counts": {
+        "no elimination": 281,
+        "4": 19,
+        "6": 22,
+        "5": 18,
+        "2": 16,
+        "1": 21,
+        "7": 16,
+        "0": 11,
+        "3": 12
+      },
+      "modal_prediction": "no elimination",
+      "modal_accuracy": 0.6754807692307693,
+      "forecast_accuracy": 0.6514423076923077,
+      "forecast_brier": 0.5283544295984098,
+      "prior_brier": 0.5312806956931639
+    },
+    "before vote / winner": {
+      "fit_n": 553,
+      "test_n": 416,
+      "test_counts": {
+        "mafia": 346,
+        "town": 64,
+        "draw": 6
+      },
+      "modal_prediction": "mafia",
+      "modal_accuracy": 0.8317307692307693,
+      "forecast_accuracy": 0.8317307692307693,
+      "forecast_brier": 0.3111705825668776,
+      "prior_brier": 0.29067772820491017
+    }
+  },
+  "identity_when_vote_eliminates": {
+    "first dawn": {
+      "elimination_ballots": 25,
+      "forecast_accuracy": 0.2,
+      "eligible_modal_accuracy": 0.12
+    },
+    "before vote": {
+      "elimination_ballots": 135,
+      "forecast_accuracy": 0.725925925925926,
+      "eligible_modal_accuracy": 0.23703703703703705
+    }
+  },
+  "personal_welfare": [
+    {
+      "npc_id": 0,
+      "mean_gain": 0.0,
+      "better": 0,
+      "worse": 0
+    },
+    {
+      "npc_id": 1,
+      "mean_gain": 2.7109931679670334,
+      "better": 21,
+      "worse": 6
+    },
+    {
+      "npc_id": 2,
+      "mean_gain": 0.01673438404955112,
+      "better": 9,
+      "worse": 6
+    },
+    {
+      "npc_id": 3,
+      "mean_gain": 0.03047830012292933,
+      "better": 10,
+      "worse": 0
+    },
+    {
+      "npc_id": 4,
+      "mean_gain": 0.002045410906227459,
+      "better": 2,
+      "worse": 4
+    },
+    {
+      "npc_id": 5,
+      "mean_gain": -0.030223634181647856,
+      "better": 18,
+      "worse": 8
+    },
+    {
+      "npc_id": 6,
+      "mean_gain": 0.039902294081745726,
+      "better": 4,
+      "worse": 1
+    },
+    {
+      "npc_id": 7,
+      "mean_gain": -0.19252398715095556,
+      "better": 2,
+      "worse": 7
+    }
+  ]
+}

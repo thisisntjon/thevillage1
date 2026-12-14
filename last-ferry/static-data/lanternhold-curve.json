@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "source_study_sha256": "fa9041bf9263ef94fbe4a801c3bb2ccb7b4c314eb30197964a760dca96885987",
+  "source_sweep_sha256": "4b13a81cdf0c07ec77d2cd1692df1fa4704466aba7b330bdff3bd1239312fc10",
+  "unique_lines_total": 101,
+  "unique_lines_by_200": 97,
+  "last_new_line_at": 696,
+  "all_seats_know_all_facts_after": 46,
+  "milestones": [
+    {
+      "rehearsals": 0,
+      "mean_score": 1.83,
+      "answered_questions": 13,
+      "asides": 123,
+      "notebook_takes": 0,
+      "silver_compromises": 5
+    },
+    {
+      "rehearsals": 8,
+      "mean_score": 2.55,
+      "answered_questions": 48,
+      "asides": 171,
+      "notebook_takes": 44,
+      "silver_compromises": 11
+    },
+    {
+      "rehearsals": 24,
+      "mean_score": 3.57,
+      "answered_questions": 92,
+      "asides": 184,
+      "notebook_takes": 44,
+      "silver_compromises": 10
+    },
+    {
+      "rehearsals": 60,
+      "mean_score": 3.86,
+      "answered_questions": 127,
+      "asides": 160,
+      "notebook_takes": 37,
+      "silver_compromises": 16
+    },
+    {
+      "rehearsals": 120,
+      "mean_score": 3.83,
+      "answered_questions": 145,
+      "asides": 120,
+      "notebook_takes": 45,
+      "silver_compromises": 11
+    },
+    {
+      "rehearsals": 240,
+      "mean_score": 4.0,
+      "answered_questions": 156,
+      "asides": 42,
+      "notebook_takes": 38,
+      "silver_compromises": 9
+    },
+    {
+      "rehearsals": 500,
+      "mean_score": 4.0,
+      "answered_questions": 172,
+      "asides": 24,
+      "notebook_takes": 38,
+      "silver_compromises": 12
+    },
+    {
+      "rehearsals": 750,
+      "mean_score": 4.0,
+      "answered_questions": 182,
+      "asides": 13,
+      "notebook_takes": 39,
+      "silver_compromises": 15
+    },
+    {
+      "rehearsals": 1000,
+      "mean_score": 4.0,
+      "answered_questions": 184,
+      "asides": 10,
+      "notebook_takes": 36,
+      "silver_compromises": 13
+    }
+  ]
+}

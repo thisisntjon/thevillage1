@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Night Ledger · Four villagers’ dilemma</title>
+<style>
+:root{--ground:#141f1e;--surface:#1c2c29;--raised:#233731;--line:#3a5147;--ink:#f1ead9;--dim:#b8c7bd;--mint:#b4dba6;--gold:#e4c38d;--coral:#edab97;--serif:Georgia,"Times New Roman",serif;--sans:Inter,"Segoe UI",system-ui,sans-serif;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.5 var(--sans)}
+a{color:var(--mint);text-underline-offset:4px}header{border-bottom:1px solid var(--line)}.wrap{max-width:1280px;margin:auto;padding-inline:clamp(16px,4vw,52px)}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:65px}
+.brand{display:flex;align-items:center;gap:14px;font:25px var(--serif);letter-spacing:-.04em}.moon{width:19px;height:19px;margin-left:5px;border-radius:50%;box-shadow:-6px 3px 0 var(--gold);transform:translateY(-2px)}
+main{padding-block:28px 50px}.intro{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px}.intro p{max-width:76ch}
+h1,h2,h3,h4,p,blockquote,dl,dd{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(32px,4vw,49px);margin-bottom:8px}h2{font-size:clamp(23px,2.5vw,30px)}h3{font-size:22px}h4{font-size:15px}
+.muted,.intro p,.sub{color:var(--dim)}.sub{font-size:14px}.numbers{font:14px var(--mono)}.notice{color:var(--gold);margin-block:8px}.notice:empty{margin:0}
+.summary{margin-block:22px;display:grid;grid-template-columns:1fr 1fr 2fr;border-block:1px solid var(--line);padding:15px 0;gap:12px 24px}
+.stat strong{display:block;color:var(--mint);font:36px var(--serif)}.stat span,.breakdown small{color:var(--dim);font-size:13px}.breakdown{align-content:center}.bar{display:flex;width:100%;height:9px;border-radius:5px;overflow:hidden;background:var(--surface);margin:6px 0}
+.coop{background:var(--mint)}.split{background:var(--gold)}.skip{background:var(--coral)}.key{display:flex;flex-wrap:wrap;gap:4px 14px}.key span{display:inline-flex;align-items:center;gap:5px;font-size:13px}.dot{width:9px;height:9px;border-radius:2px}
+button,select,input{font:inherit;color:inherit}button,select,input[type=search]{border:1px solid var(--line);background:var(--surface);border-radius:6px;min-height:35px;padding:5px 9px}button,select,summary{cursor:pointer}button:disabled,fieldset:disabled input{opacity:.55;cursor:default}
+button:hover:enabled,select:hover:enabled{border-color:var(--mint)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.primary{color:#203325;background:var(--mint);border-color:var(--mint);font-weight:650}
+select{max-width:100%}summary{color:var(--mint);padding:7px 0;font-weight:600}details p{margin-block:3px 7px}.section{margin-top:24px}.section-head,.row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.controls{display:flex;align-items:end;gap:7px 10px;flex-wrap:wrap}.field{display:grid;gap:3px;color:var(--dim);font-size:13px;font-weight:600}.field select,.field input{color:var(--ink);font-weight:400}.selector{max-width:100%;flex:1 1 330px}.selector select{width:100%}
+.workspace{display:grid;grid-template-columns:minmax(290px,.92fr) minmax(340px,1.25fr);gap:18px;margin-top:13px}.card{border:1px solid var(--line);border-radius:9px;background:var(--surface);padding:clamp(12px,2vw,20px);min-width:0}
+fieldset{border:0;padding:0;margin:0;min-width:0}.sliders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.person{border-top:2px solid var(--line);padding-top:8px}.person h3{font-size:21px;margin-bottom:6px}
+.slider{display:grid;grid-template-columns:1fr auto;align-items:center;font-size:12px;color:var(--dim);gap:0 8px}.slider output{font:13px var(--mono);color:var(--ink)}input[type=range]{grid-column:1/-1;width:100%;height:20px;margin:0 0 3px;accent-color:var(--mint)}
+.slider-actions{margin-top:12px}.slider-actions .sub{width:100%}.replay-top{display:grid;gap:10px}.replay-top select{width:100%}.stage{margin:17px 0 6px;font-size:15px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.worker{padding:11px;border:1px solid var(--line);border-radius:6px;overflow-wrap:anywhere}.move{font:23px var(--serif);color:var(--mint)}.defect{color:var(--coral)}.sealed{color:var(--dim)}.amount{font:14px var(--mono);margin:5px 0 9px}.worker details{margin-top:7px;font-size:13px}
+.worker summary{font-size:13px;font-weight:500}.worker blockquote{border-left:2px solid var(--gold);padding-left:8px;color:var(--gold);font:16px/1.35 var(--serif)}.rounds{accent-color:var(--mint);width:100%;margin:7px 0 14px}.study,.rules{border-bottom:1px solid var(--line);margin-block:8px}
+.catalog{margin-top:14px}.catalog h2{margin-bottom:10px}.table-shell{max-height:410px;overflow:auto;border:1px solid var(--line);border-radius:6px;margin-top:10px}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}thead th{position:sticky;top:0;background:var(--raised);z-index:1}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr[aria-current=true]{background:var(--raised)}.choose{border:0;background:none;text-align:left;padding:0;min-height:26px;color:var(--mint);text-decoration:underline;text-underline-offset:3px}.foot{margin-top:12px}.rules ul{padding-left:20px;margin:0 0 10px}
+@media(max-width:830px){.workspace{grid-template-columns:1fr}.replay{order:-1}.summary{grid-template-columns:1fr 1fr}.breakdown{grid-column:1/-1}}
+@media(max-width:520px){.mast{min-height:54px}.brand{font-size:22px}main{padding-block-start:18px}.summary{margin-block:13px;gap:8px}.stat strong{font-size:29px}.worker{padding:8px}.sliders{gap:10px}.table-shell th,.table-shell td{padding:5px}.hide-small{display:none}.controls{gap:5px}.card{padding:11px}.selector{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast"><div class="brand"><span class="moon" aria-hidden="true"></span>Night Ledger</div><a id="back" href="/">Back to village</a></div></header>
+<main class="wrap">
+  <div class="intro"><div><h1>Four villagers’ dilemma</h1><p>Mira, Rowan, Inez and Theo work four batches with each possible partner. Each can clean or skip. Compare the same six pairings across 100 personality arrangements.</p></div><div><a href="/dilemma/training">Watch trained villagers</a><br><a href="#catalog">Browse all arrangements ↓</a></div></div>
+  <p class="notice" id="error" role="status">Loading the results…</p>
+  <div id="lab" hidden>
+    <div class="summary" aria-label="Results across all preset arrangements">
+      <div class="stat"><strong id="histories"></strong><span>different choice histories</span></div>
+      <div class="stat"><strong id="tallies"></strong><span>different outcome tallies</span></div>
+      <div class="breakdown"><small id="sample"></small><div class="bar" aria-hidden="true"><span class="coop"></span><span class="split"></span><span class="skip"></span></div><div class="key" id="key"></div></div>
+    </div>
+    <details class="rules"><summary>How the experiment works</summary>
+      <p>Both workers clean for 3 coins each. If only one cleans, the cleaner earns 0 and the skipper earns 5. If both skip, each earns 1. Choices stay sealed until both workers commit.</p>
+      <p>Each pair starts from the same afternoon in the original village. Workers remember that partner’s behavior and keep their earnings through four batches. Starting needs, relationships, work conditions and payoffs stay fixed across arrangements.</p>
+      <p>A choice history records who cleaned or skipped in each of the 24 pair-rounds. An outcome tally counts how many of those rounds ended with both cleaning, one cleaning, or both skipping.</p>
+      <p id="single-edits"></p>
+    </details>
+    <section class="section" aria-label="Selected arrangement">
+      <div class="controls"><label class="field selector" for="arrangement">Arrangement<select id="arrangement"></select></label></div>
+      <div class="workspace">
+        <section class="card"><h2>Personality sliders</h2><p class="sub" id="family"></p>
+          <fieldset id="editor"><legend hidden>Four villagers’ personality sliders</legend><div class="sliders" id="sliders"></div></fieldset>
+          <div class="controls slider-actions"><button class="primary" id="apply" disabled>Run edited sliders</button><button id="reset" disabled>Restore preset</button><p class="sub" id="slider-status" role="status"></p></div>
+        </section>
+        <section class="card replay" aria-label="Pair replay">
+          <div class="replay-top"><div class="section-head"><h2>Watch a pairing</h2><span class="numbers" id="clock"></span></div>
+            <label class="field" for="pair">Villagers<select id="pair"></select></label>
+            <div class="controls"><button id="prev" aria-label="Previous replay step">‹ Previous</button><button class="primary" id="play">Play</button><button id="next">Reveal choices ›</button></div>
+          </div>
+          <p class="stage" id="stage" aria-live="polite"></p><input class="rounds" type="range" min="0" max="7" value="0" id="seek" aria-label="Replay position">
+          <div class="pair" id="workers"></div>
+          <details class="study" id="current-result"><summary>Result across all six pairings</summary><div id="score"></div></details>
+        </section>
+      </div>
+    </section>
+    <section class="catalog section" id="catalog"><h2>All 100 arrangements</h2>
+      <div class="controls"><label class="field" for="filter">Find an arrangement<input id="filter" type="search" placeholder="Name or number"></label><label class="field" for="family-filter">Family<select id="family-filter"><option value="">All families</option></select></label><label class="field" for="sort">Order<select id="sort"><option value="id">Arrangement number</option><option value="both_clean">Most mutual cleaning</option><option value="split">Most split decisions</option><option value="both_skip">Most mutual skipping</option></select></label></div>
+      <label><input type="checkbox" id="distinct"> Show one example per distinct choice history</label>
+      <p class="sub foot" id="found" aria-live="polite"></p>
+      <div class="table-shell" tabindex="0" aria-label="Scrollable arrangement results"><table>
+        <thead><tr><th>Arrangement</th><th class="hide-small">Family</th><th class="num">Both clean</th><th class="num">Split</th><th class="num">Both skip</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;};
+const keys=["both_clean","split","both_skip"], labels=["Both clean","Split","Both skip"], colors=["coop","split","skip"];
+const state={catalog:null,selected:null,run:null,profiles:null,applied:null,pairIndex:0,step:0,timer:null,request:0,loading:false};
+const fmt=n=>n.toLocaleString();
+const pretty=trait=>trait[0].toUpperCase()+trait.slice(1);
+function pair(){return state.run.pairs[state.pairIndex];}
+function lastStep(){return pair().rounds.length*2-1;}
+function time(minute){return String(Math.floor(minute/60)%24).padStart(2,"0")+":"+String(minute%60).padStart(2,"0");}
+function sameSettings(a,b){return state.catalog.people.every(p=>state.catalog.traits.every(t=>a[p.id][t]===b[p.id][t]));}
+function pause(){clearTimeout(state.timer);state.timer=null;by("play").textContent="Play";}
+function dirty(){return state.profiles&&state.applied&&!sameSettings(state.profiles,state.applied);}
+function updateButtons(){
+  const changes=dirty(),blocked=state.loading||!state.run||changes;
+  by("apply").disabled=state.loading||!changes;by("reset").disabled=state.loading||!state.selected||sameSettings(state.profiles,state.selected.profiles);
+  by("prev").disabled=blocked||state.step===0;by("next").disabled=blocked||state.step>=lastStep();
+  by("play").disabled=blocked;by("pair").disabled=blocked;by("seek").disabled=blocked;by("editor").disabled=state.loading;
+}
+function status(text){by("slider-status").textContent=text;}
+function renderSummary(){
+  const s=state.catalog.summary;
+  by("histories").textContent=fmt(s.distinct_histories);by("tallies").textContent=fmt(s.distinct_tallies);
+  by("sample").textContent=fmt(s.pair_rounds)+" pair-rounds across "+s.arrangement_count+" presets";
+  const bar=document.querySelectorAll(".bar span"),key=by("key");key.replaceChildren();
+  keys.forEach((k,i)=>{
+    bar[i].style.width=(100*s[k]/s.pair_rounds)+"%";
+    const item=el("span");item.append(el("i",undefined,"dot "+colors[i]),labels[i]+" "+fmt(s[k]));key.append(item);
+  });
+  if(s.trait_contrasts){
+    const changes=state.catalog.traits.flatMap(trait=>{
+      const m=s.trait_contrasts[trait];return m&&m.comparisons?[trait+" "+m.changed_histories+"/"+m.comparisons]:[];
+    });
+    if(changes.length)by("single-edits").textContent="Moving one villager’s slider changed the choice history in these matched comparisons · "+changes.join(" · ")+".";
+    if(s.shared_trait_contrasts){
+      const shared=state.catalog.traits.map(trait=>{const m=s.shared_trait_contrasts[trait];return trait+" "+m.changed_histories+"/"+m.comparisons;});
+      by("single-edits").append(el("br"),"Moving the same slider for all four in the shared-slider presets · "+shared.join(" · ")+".");
+    }
+  }
+}
+function renderEditor(){
+  by("family").textContent=state.selected.family;
+  const cards=state.catalog.people.map(person=>{
+    const card=el("div",undefined,"person");card.append(el("h3",person.name));
+    for(const trait of state.catalog.traits){
+      const line=el("label",undefined,"slider"),id="v-"+person.id+"-"+trait,input=el("input"),value=el("output");
+      input.type="range";input.min=0;input.max=100;input.step=1;input.id=id;input.value=state.profiles[person.id][trait];input.setAttribute("aria-label",person.name+" "+trait);
+      value.setAttribute("for",id);value.textContent=input.value;
+      input.oninput=()=>{pause();state.profiles[person.id][trait]=Number(input.value);value.textContent=input.value;
+        status(dirty()?"Sliders edited. Run them to update all six pairings.":runLabel());updateButtons();};
+      line.append(el("span",pretty(trait)),value,input);card.append(line);
+    }return card;
+  });by("sliders").replaceChildren(...cards);
+}
+function runLabel(){return state.applied&&sameSettings(state.applied,state.selected.profiles)?"Showing the preset.":"Showing your edited run. The catalogue keeps its preset results.";}
+function chooseArrangement(id,scroll=false){
+  const row=state.catalog.arrangements.find(r=>r.id===id);if(!row)return;
+  state.selected=row;state.profiles=structuredClone(row.profiles);by("arrangement").value=String(id);
+  const url=new URL(location.href);url.searchParams.set("arrangement",String(id));history.replaceState(null,"",url);
+  renderEditor();renderRows();loadReplay(false);
+  if(scroll)by("arrangement").scrollIntoView({block:"start",behavior:"smooth"});
+}
+async function loadReplay(custom){
+  pause();const request=++state.request;
+  const body={arrangement:state.selected.id}, settings=structuredClone(state.profiles);
+  if(custom)body.profiles=settings;
+  state.loading=true;state.run=null;state.applied=null;state.step=0;by("current-result").open=false;
+  by("workers").replaceChildren();by("score").replaceChildren();by("stage").textContent="Running the four batches…";by("clock").textContent="";
+  by("error").textContent="";status("");updateButtons();
+  try{
+    const response=await fetch("/api/dilemma",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+    const result=await response.json();if(request!==state.request)return;
+    if(!response.ok)throw new Error(result.error||"Could not run the arrangement.");
+    state.run=result;state.applied=settings;
+    by("pair").replaceChildren(...result.pairs.map((p,i)=>new Option(p.workers.map(id=>state.catalog.people.find(w=>w.id===id).name).join(" & "),String(i))));
+    by("pair").value=String(state.pairIndex);renderScore(result.outcome);renderStep();status(runLabel());
+  }catch(e){if(request===state.request){by("error").textContent=e.message;by("stage").textContent="Replay unavailable.";}}
+  finally{if(request===state.request){state.loading=false;updateButtons();}}
+}
+function renderScore(result){
+  const content=by("score"),totals=keys.map((k,i)=>labels[i]+" "+result[k]).join(" · ");
+  const table=el("table"),head=el("tr");
+  for(const title of ["Villager","Times cleaned","Coins earned"])head.append(el("th",title));
+  const thead=el("thead"),body=el("tbody");thead.append(head);
+  for(const p of result.by_worker){const row=el("tr");row.append(el("td",state.catalog.people.find(x=>x.id===p.id).name),el("td",p.cleans),el("td",p.coins));body.append(row);}
+  table.append(thead,body);content.replaceChildren(el("p",totals,"sub"),table);
+  const source=state.selected.outcome.moves;
+  if(!sameSettings(state.applied,state.selected.profiles)&&source){
+    let count=0,first=null;
+    for(const [i,p] of state.run.pairs.entries())for(const [round,batch] of p.rounds.entries()){
+      for(const [seat,d] of batch.decisions.entries()){
+        const former=source[i][round][seat]==="C"?"clean":"skip";
+        if(d.action===former)continue;
+        count++;if(!first||round<first.round)first={i,round,decision:d};
+      }
+    }
+    const report=el("p",count+" of 48 individual choices changed from preset "+state.selected.id+".","sub");content.append(report);
+    if(first){
+      const link=el("button","Watch "+first.decision.name+"’s first changed choice","choose");
+      link.onclick=()=>{state.pairIndex=first.i;by("pair").value=String(first.i);stepTo(first.round*2+1);};
+      content.append(link);
+    }
+  }
+}
+function workerCard(d,revealed){
+  const card=el("div",undefined,"worker");
+  card.append(el("h3",d.name));
+  if(!revealed){card.append(el("p","Choice sealed","move sealed"));return card;}
+  card.append(el("p",d.action==="clean"?"Cleaned":"Skipped","move"+(d.action==="skip"?" defect":"")),
+              el("p","+"+d.payoff+" coins · "+d.wallet_before+" → "+d.wallet_after,"amount"));
+  if(d.quip)card.append(el("blockquote","“"+d.quip+"”"));
+  const detail=el("details");detail.append(el("summary","Why "+d.name+" chose this"),el("p",d.reason));
+  if(d.heard_quip)detail.append(el("p",d.name+" on "+d.heard_quip.speaker_name+"’s joke: “"+d.heard_quip.reason+"”","muted"));
+  card.append(detail);return card;
+}
+function renderStep(){
+  if(!state.run)return;
+  const r=pair().rounds[Math.floor(state.step/2)],revealed=state.step%2===1;
+  by("clock").textContent=time(revealed?r.end_minute:r.minute);by("stage").textContent="Batch "+r.number+" of "+pair().rounds.length+(revealed?" · Choices revealed":" · Choices sealed");
+  by("workers").replaceChildren(...r.decisions.map(d=>workerCard(d,revealed)));
+  by("seek").max=lastStep();by("seek").value=state.step;by("seek").setAttribute("aria-valuetext",by("stage").textContent);
+  by("next").textContent=revealed?"Next batch ›":"Reveal choices ›";
+  by("play").textContent=state.timer?"Pause":state.step===lastStep()?"Replay":"Play";updateButtons();
+}
+function stepTo(step){pause();state.step=step;renderStep();}
+function play(){
+  if(!state.run||dirty())return;
+  if(state.timer){pause();renderStep();return;}
+  if(state.step>=lastStep())state.step=0;
+  const tick=()=>{state.step++;if(state.step>=lastStep())pause();else state.timer=setTimeout(tick,state.step%2?4800:1600);renderStep();};
+  state.timer=setTimeout(tick,state.step%2?4800:1200);renderStep();
+}
+function renderRows(){
+  const text=by("filter").value.toLowerCase().trim(), family=by("family-filter").value, sort=by("sort").value;
+  let rows=state.catalog.arrangements.filter(r=>(!family||r.family===family)&&
+    (!text||String(r.id)===text||r.name.toLowerCase().includes(text)));
+  if(sort!=="id")rows.sort((a,b)=>b.outcome[sort]-a.outcome[sort]||a.id-b.id);
+  const matched=rows.length;
+  if(by("distinct").checked){
+    const seen=new Set();
+    rows=rows.filter(r=>{if(seen.has(r.history_group))return false;seen.add(r.history_group);return true;});
+  }
+  by("found").textContent=(by("distinct").checked?rows.length+" histories among "+matched+" matching arrangements":
+    matched+" of "+state.catalog.arrangements.length+" arrangements")+" · counts per 24 pair-rounds";
+  by("rows").replaceChildren(...rows.map(r=>{
+    const row=el("tr"),name=el("td"),link=el("button",r.id+". "+r.name,"choose");link.type="button";link.onclick=()=>chooseArrangement(r.id,true);name.append(link);
+    if(state.selected?.id===r.id)row.setAttribute("aria-current","true");
+    row.append(name,el("td",r.family,"hide-small"));for(const key of keys)row.append(el("td",r.outcome[key],"num"));return row;
+  }));
+}
+by("arrangement").onchange=()=>chooseArrangement(Number(by("arrangement").value));
+by("apply").onclick=()=>loadReplay(true);by("reset").onclick=()=>chooseArrangement(state.selected.id);
+by("pair").onchange=()=>{state.pairIndex=Number(by("pair").value);stepTo(0);};
+by("prev").onclick=()=>stepTo(Math.max(0,state.step-1));by("next").onclick=()=>stepTo(Math.min(lastStep(),state.step+1));
+by("play").onclick=play;by("seek").oninput=()=>stepTo(Number(by("seek").value));
+by("filter").oninput=renderRows;by("sort").onchange=renderRows;by("family-filter").onchange=renderRows;by("distinct").onchange=renderRows;
+async function openLab(){
+  try{
+    const res=await fetch("/api/dilemma");if(!res.ok)throw new Error("Could not open the dilemma results.");
+    state.catalog=await res.json();renderSummary();
+    for(const r of state.catalog.arrangements)by("arrangement").add(new Option(r.id+". "+r.name,String(r.id)));
+    for(const family of new Set(state.catalog.arrangements.map(r=>r.family)))by("family-filter").add(new Option(family,family));
+    const q=Number(new URL(location.href).searchParams.get("arrangement"));by("lab").hidden=false;by("error").textContent="";
+    chooseArrangement(state.catalog.arrangements.some(r=>r.id===q)?q:1);
+  }catch(e){by("error").textContent=e.message;}
+}
+if(document.referrer){const prev=new URL(document.referrer);if(prev.origin===location.origin&&prev.pathname==="/")by("back").href=prev.href;}
+openLab();
+</script>
+</body>
+</html>

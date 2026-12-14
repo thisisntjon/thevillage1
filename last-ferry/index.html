@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>The Last Ferry · Bracken Quay</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quay-stage.css">
+  <link rel="stylesheet" href="trials.css">
+  <script src="engine.js" defer></script>
+  <script src="variants.js" defer></script>
+  <script src="quay-stage.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="trials.js" defer></script>
+</head>
+<body data-runtime="static">
+  <a class="skip" href="#chronicle">Skip to scene log</a>
+  <header class="masthead wrap">
+    <div class="brand">
+      <span class="beacon" aria-hidden="true"><i></i></span>
+      <span>Bracken Quay</span>
+      <span class="brand-sub">Story sandbox</span>
+    </div>
+    <nav aria-label="Episodes">
+      <button class="plain-button" id="history-button">Run history <span class="count" id="history-count">0</span></button>
+      <button class="outline-button" id="new-button"><span aria-hidden="true">＋</span> New episode</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="episode-title">
+      <div class="hero-copy">
+        <p class="locator"><span class="signal" aria-hidden="true"></span><span id="episode-label">Midnight crossing</span></p>
+        <h1 id="episode-title">The Last <em>Ferry</em></h1>
+        <p class="premise">Four travelers. Three seats. One last crossing before the harbor closes at midnight.</p>
+        <div class="playback">
+          <button class="play-button" id="play-button"><span class="play-mark" aria-hidden="true">▶</span><span id="play-label">Play episode</span></button>
+          <button class="step-button" id="step-button"><span id="step-label">Step</span> <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div class="conditions" aria-label="Harbor conditions">
+        <div><span class="condition-label">Harbor clock</span><strong id="clock">-</strong></div>
+        <div><span class="condition-label">Seats claimed</span><strong class="seat-value"><span id="seats">-</span><span class="seat-marks" aria-hidden="true" id="seat-marks"></span></strong></div>
+      </div>
+    </section>
+    <section id="quay-stage" class="quay-stage" aria-labelledby="quay-stage-title"></section>
+    <div class="workspace">
+      <div class="story-column">
+        <section class="panel chronicle" aria-labelledby="chronicle" aria-busy="false">
+          <header class="panel-head">
+            <h2 id="chronicle" tabindex="-1">Scene log</h2>
+            <span class="scene-index" id="scene-index"></span>
+          </header>
+          <ol class="scene-list" id="scene-list" aria-label="Events in chronological order"></ol>
+          <span class="sr-only" role="status" id="scene-announcement"></span>
+          <div class="ending" id="ending" hidden>
+            <p class="minor-label">At midnight</p>
+            <p id="ending-text"></p>
+          </div>
+          <div class="log-footer">
+            <span class="seed" id="seed"></span>
+            <button class="text-button" id="replay-button"><span aria-hidden="true">↻</span> <span id="replay-label">Replay seed</span></button>
+          </div>
+        </section>
+        <section class="panel director" aria-labelledby="director-title">
+          <header class="panel-head">
+            <h2 id="director-title">Dungeon master</h2>
+            <label class="switch-label"><input type="checkbox" id="auto-toggle"><span class="switch" aria-hidden="true"></span>Auto-nudge</label>
+          </header>
+          <div class="director-body">
+            <p class="director-note"><strong id="nudge-remaining">2 nudges left.</strong> <span id="nudge-hint">Change the circumstances and watch who responds.</span></p>
+            <div class="nudge-list" id="nudge-list"></div>
+          </div>
+        </section>
+      </div>
+      <aside class="panel passengers" aria-labelledby="passengers-title">
+        <header class="panel-head"><h2 id="passengers-title">The travelers</h2><span class="panel-meta">4 passengers</span></header>
+        <ul class="cast-list" id="cast-list"></ul>
+        <p class="roster-note">Select a traveler to see their loyalties and memories.</p>
+        <div class="agent-mode"><i aria-hidden="true"></i><span id="model-mode">Local agents</span></div>
+      </aside>
+    </div>
+    <p class="status-message" id="message" role="status" aria-live="polite"></p>
+    <section id="story-trials" aria-label="Story trials"></section>
+    <p class="study-link"><a href="emotions-100.html">Explore the 100 emotion and humor variants</a></p>
+    <p class="study-link"><a href="fantasy.html">Enter the Lanternhold fantasy rehearsal hall</a></p>
+    <noscript><p>Enable JavaScript to play the episode.</p></noscript>
+  </main>
+  <dialog id="details-dialog" aria-labelledby="detail-title">
+    <div class="dialog-head"><div><p class="minor-label" id="detail-label"></p><h2 id="detail-title"></h2></div><button class="close-button" data-close aria-label="Close traveler details">×</button></div>
+    <div id="detail-content"></div>
+  </dialog>
+  <dialog id="history-dialog" class="history-dialog" aria-labelledby="history-title">
+    <div class="dialog-head"><div><p class="minor-label">Completed episodes</p><h2 id="history-title">Run history</h2></div><button class="close-button" data-close aria-label="Close run history">×</button></div>
+    <div id="history-content"></div>
+  </dialog>
+</body>
+</html>

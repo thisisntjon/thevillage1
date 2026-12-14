@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "title": "The Room on Track Two",
+  "cast": [
+    {
+      "id": "kit",
+      "name": "Kit Venn",
+      "motive": "Give the mill workers a place in the Caravel's last programme without taking another decision out of their hands.",
+      "priorities": {"let-it-play": 2, "hold-it-back": 2, "tend-the-machine": 2},
+      "knows": []
+    },
+    {
+      "id": "bess",
+      "name": "Bess Arlen",
+      "motive": "Make sure somebody will recognize her sister's part when the mill reel is shown.",
+      "priorities": {"name-a-voice": 3},
+      "knows": ["three-taps"]
+    },
+    {
+      "id": "jo",
+      "name": "Jo Marr",
+      "motive": "Count the people who came back for the last Friday show.",
+      "priorities": {"mind-the-house": 1, "name-a-voice": 4},
+      "knows": []
+    }
+  ],
+  "locations": [
+    {"id": "booth", "name": "The Caravel projection booth", "conditions": {"house": "seating", "reel": "on-the-bench"}}
+  ],
+  "facts": [
+    {"id": "three-taps", "text": "The three taps on the mill soundtrack are Nell's thimble counting the girls in to sing."}
+  ],
+  "scenes": [
+    {
+      "id": "last-friday",
+      "title": "The last Friday show",
+      "location": "booth",
+      "cast": ["kit", "bess"],
+      "opening": "Two copies of Mill Gates lie on the felt bench under the Caravel's projection window. One tin has a blue stripe. On the other, someone long ago pencilled PICTURE ONLY.",
+      "question": "Which version will Kit put on for the mill workers who have come back tonight?",
+      "beats": [
+        {
+          "pressure": "Downstairs, the row of tip-up seats nearest the screen clatters into place.",
+          "cue": {"requires": {"house": "seating"}, "text": "The foyer bell gives one short ring. The house is seated.", "set": {"house": "ready"}}
+        }
+      ],
+      "actions": [
+        {"id": "thread-sound", "actor": "kit", "tag": "let-it-play", "text": "Kit fits the blue-stripe reel to the sound head. “They came to hear that room again.”", "requires": {"house": "ready", "reel": "on-the-bench"}, "set": {"reel": "sound"}},
+        {"id": "thread-silent", "actor": "kit", "tag": "hold-it-back", "text": "Kit threads the picture-only print. “Tomorrow I can still take the blue one round and ask.”", "requires": {"house": "ready", "reel": "on-the-bench"}, "set": {"reel": "silent"}},
+        {"id": "tell-kit", "actor": "bess", "tag": "name-a-voice", "text": "Bess rolls a brass thimble along the felt. “Three taps on that blue reel. That's our Nell counting the girls in to sing.”", "knows": ["three-taps"], "share": ["three-taps"]}
+      ]
+    },
+    {
+      "id": "at-the-splice",
+      "title": "At the splice",
+      "location": "booth",
+      "cast": ["kit", "jo"],
+      "opening": "Bess has gone downstairs. Jo puts her box of torn tickets on the stool beside Kit. A white scratch swims up the mill gate on screen.",
+      "question": "What reaches the front row when the gate on film opens?",
+      "beats": [
+        {"pressure": "The splice strikes the roller. Someone in the front row takes off a hat."}
+      ],
+      "actions": [
+        {"id": "let-the-song-through", "actor": "kit", "tag": "tend-the-machine", "text": "Three taps come through the horn. Kit takes his hand off the fader. By the fourth beat the room on the film is singing.", "requires": {"reel": "sound"}, "knows": ["three-taps"]},
+        {"id": "let-the-silence-stand", "actor": "kit", "tag": "tend-the-machine", "text": "Women file through the gate in silence. Kit rests a hand on the blue tin. The horn makes no sound at all.", "requires": {"reel": "silent"}},
+        {"id": "count-the-house", "actor": "jo", "tag": "mind-the-house", "text": "Jo counts heads through the projection glass, moving the torn tickets from one fist to the other."},
+        {"id": "put-nell-in-the-programme", "actor": "jo", "tag": "name-a-voice", "text": "Jo turns the programme over and writes Nell's name beside the film title.", "knows": ["three-taps"]}
+      ]
+    }
+  ]
+}

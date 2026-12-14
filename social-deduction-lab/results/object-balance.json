@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "target_median_composure_step": 3.0,
+  "selection_rule": "Pass custody and response bounds. Require a median gift step of 1.5\u20134.5 and p95 at most 6. Choose the median nearest 3, breaking ties toward smaller gain.",
+  "control": "Zero numerical gift response. The physical food, voluntary choices and memories remain active.",
+  "offers": [
+    {
+      "prize": 12,
+      "invitation_minute": 1080
+    },
+    {
+      "prize": 40,
+      "invitation_minute": 1140
+    }
+  ],
+  "days_per_history": 6,
+  "long_history_days": 28,
+  "training": {
+    "0.0": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1123,
+      "gifts": 1069,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1069,
+        "high_hunger_keep": 22,
+        "lower_hunger_keep": 32
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 186,
+      "gifts_received_by_seat": [
+        138,
+        134,
+        110,
+        136,
+        148,
+        144,
+        78,
+        181
+      ],
+      "median_composure_step": 0.0,
+      "p95_composure_step": 0.0,
+      "median_trust_step": 0.0,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 97,
+        "town": 12,
+        "mafia": 29,
+        "draw": 6
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "0.5": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1123,
+      "gifts": 1071,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1071,
+        "high_hunger_keep": 22,
+        "lower_hunger_keep": 30
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 187,
+      "gifts_received_by_seat": [
+        134,
+        139,
+        116,
+        131,
+        153,
+        135,
+        80,
+        183
+      ],
+      "median_composure_step": 1.3734,
+      "p95_composure_step": 1.5853,
+      "median_trust_step": 0.01963,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 98,
+        "town": 11,
+        "mafia": 28,
+        "draw": 7
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "1.0": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1123,
+      "gifts": 1069,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1069,
+        "high_hunger_keep": 24,
+        "lower_hunger_keep": 30
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 186,
+      "gifts_received_by_seat": [
+        131,
+        143,
+        117,
+        135,
+        153,
+        140,
+        77,
+        173
+      ],
+      "median_composure_step": 2.6828,
+      "p95_composure_step": 3.159,
+      "median_trust_step": 0.03659,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 98,
+        "town": 11,
+        "mafia": 28,
+        "draw": 7
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "1.5": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1123,
+      "gifts": 1071,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1071,
+        "high_hunger_keep": 23,
+        "lower_hunger_keep": 29
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 190,
+      "gifts_received_by_seat": [
+        133,
+        136,
+        129,
+        139,
+        156,
+        135,
+        78,
+        165
+      ],
+      "median_composure_step": 3.9914,
+      "p95_composure_step": 4.7192,
+      "median_trust_step": 0.05076,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 98,
+        "town": 10,
+        "mafia": 29,
+        "draw": 7
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "2.0": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1123,
+      "gifts": 1072,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1072,
+        "high_hunger_keep": 22,
+        "lower_hunger_keep": 29
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 190,
+      "gifts_received_by_seat": [
+        142,
+        134,
+        131,
+        136,
+        150,
+        141,
+        76,
+        162
+      ],
+      "median_composure_step": 5.2617,
+      "p95_composure_step": 6.2771,
+      "median_trust_step": 0.06406,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 98,
+        "town": 11,
+        "mafia": 26,
+        "draw": 9
+      },
+      "violations": 0,
+      "first_violations": []
+    }
+  },
+  "selected_gain": 1.0,
+  "passed": true,
+  "holdout": {
+    "control": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1126,
+      "gifts": 1076,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1076,
+        "high_hunger_keep": 24,
+        "lower_hunger_keep": 26
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 182,
+      "gifts_received_by_seat": [
+        145,
+        137,
+        119,
+        135,
+        143,
+        142,
+        114,
+        141
+      ],
+      "median_composure_step": 0.0,
+      "p95_composure_step": 0.0,
+      "median_trust_step": 0.0,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 86,
+        "mafia": 31,
+        "draw": 16,
+        "town": 11
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "selected": {
+      "villages": 24,
+      "evenings": 144,
+      "rolls": 1126,
+      "gifts": 1077,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 1077,
+        "high_hunger_keep": 22,
+        "lower_hunger_keep": 27
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 156,
+      "gifts_received_by_seat": [
+        154,
+        125,
+        123,
+        132,
+        151,
+        132,
+        119,
+        141
+      ],
+      "median_composure_step": 2.733,
+      "p95_composure_step": 3.1943,
+      "median_trust_step": 0.03534,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 86,
+        "mafia": 31,
+        "draw": 16,
+        "town": 11
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "matched_changes": {
+      "matching_breakfast_seats": 1126,
+      "different_roll_choices_at_those_seats": 149,
+      "breakfast_seats_present_in_only_one_path": 0,
+      "evenings_with_different_invitation_answers": 9,
+      "evenings_with_different_outcome_including_no_game": 9
+    }
+  },
+  "long_holdout": {
+    "control": {
+      "villages": 4,
+      "evenings": 112,
+      "rolls": 878,
+      "gifts": 866,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 866,
+        "lower_hunger_keep": 9,
+        "high_hunger_keep": 3
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control."
+      ],
+      "bicycle_departures": 560,
+      "gifts_received_by_seat": [
+        136,
+        101,
+        107,
+        87,
+        108,
+        124,
+        97,
+        106
+      ],
+      "median_composure_step": 0.0,
+      "p95_composure_step": 0.0,
+      "median_trust_step": 0.0,
+      "gift_receipts_at_trust_0.95_or_above": 0,
+      "outcomes": {
+        "no_game": 73,
+        "mafia": 21,
+        "town": 13,
+        "draw": 5
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "selected": {
+      "villages": 4,
+      "evenings": 112,
+      "rolls": 878,
+      "gifts": 864,
+      "choices_by_hunger_threshold_66": {
+        "lower_hunger_share": 864,
+        "lower_hunger_keep": 8,
+        "high_hunger_keep": 6
+      },
+      "behavior_flags": [
+        "Over 9 in 10 portions were shared. Inspect the appetite groups and zero-response control.",
+        "At least 1 in 10 gifts ended with practical trust at 0.95 or above."
+      ],
+      "bicycle_departures": 557,
+      "gifts_received_by_seat": [
+        124,
+        126,
+        102,
+        100,
+        106,
+        106,
+        88,
+        112
+      ],
+      "median_composure_step": 3.1651,
+      "p95_composure_step": 3.4402,
+      "median_trust_step": 0.01983,
+      "gift_receipts_at_trust_0.95_or_above": 171,
+      "outcomes": {
+        "no_game": 73,
+        "mafia": 18,
+        "town": 16,
+        "draw": 5
+      },
+      "violations": 0,
+      "first_violations": []
+    },
+    "matched_changes": {
+      "matching_breakfast_seats": 878,
+      "different_roll_choices_at_those_seats": 324,
+      "breakfast_seats_present_in_only_one_path": 0,
+      "evenings_with_different_invitation_answers": 17,
+      "evenings_with_different_outcome_including_no_game": 22
+    }
+  }
+}

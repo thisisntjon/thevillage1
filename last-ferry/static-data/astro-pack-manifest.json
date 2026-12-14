@@ -1,0 +1,270 @@
+{
+  "schema_version": "astro-pack-manifest.v1",
+  "project_id": "lanternhold",
+  "target_route": "/sim/lanternhold/",
+  "date": "2026-12-11",
+  "csp_policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'",
+  "excluded_patterns": [
+    "server.py",
+    "test_*.py",
+    "*.cjs",
+    "experiments/"
+  ],
+  "file_count": 42,
+  "total_bytes": 833857,
+  "total_gzip_bytes": 157356,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 5603,
+      "gzip_bytes": 1764,
+      "sha256": "7963750412671d204a2baeffe5a457cad6ad43f67091fa5430018e4f4d409c71"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 14403,
+      "gzip_bytes": 4148,
+      "sha256": "169f84318345c0749131b19cdc998aa6ae2a45848479552833c4f02e81f6cc3c"
+    },
+    {
+      "path": "quay-stage.css",
+      "bytes": 9648,
+      "gzip_bytes": 2545,
+      "sha256": "caf171a9d8adda60c3a4f1bf3ae9597583273d63a52c1922659e5c5f41c7092a"
+    },
+    {
+      "path": "trials.css",
+      "bytes": 1950,
+      "gzip_bytes": 691,
+      "sha256": "48a8af6866c81e2066b0c8a6219d4216ff3e6d3ce3fce6e693ac2c6940795881"
+    },
+    {
+      "path": "engine.js",
+      "bytes": 23905,
+      "gzip_bytes": 8088,
+      "sha256": "da5576c70ab5f322aa8a538e37449874e456905aabb85faaa06ff58294403889"
+    },
+    {
+      "path": "variants.js",
+      "bytes": 2636,
+      "gzip_bytes": 1159,
+      "sha256": "d5ca7fddc921c28ed4bae8375b236cc97fdde66af302c10b935f2666ecd0e4f9"
+    },
+    {
+      "path": "quay-stage.js",
+      "bytes": 45082,
+      "gzip_bytes": 11776,
+      "sha256": "693d7cd6d425055d007b83cf1c5ee7bdadb42bf6d25037e419340ff7878204ab"
+    },
+    {
+      "path": "app.js",
+      "bytes": 17800,
+      "gzip_bytes": 5429,
+      "sha256": "2c7764976cacdcd50f94fd2365cf184f748d968b77c7dc8a9bb6152498886f1e"
+    },
+    {
+      "path": "trials.js",
+      "bytes": 4637,
+      "gzip_bytes": 1764,
+      "sha256": "82e0a2a3ba7094429f6fe2d8efdd12643c991bc2d48b71c8775ded19184239cb"
+    },
+    {
+      "path": "ferry-loader.js",
+      "bytes": 2544,
+      "gzip_bytes": 1014,
+      "sha256": "92898e976f657558f2fb33d1ac4138d4b52b4d94ab95c07e33265e53cbbf1c89"
+    },
+    {
+      "path": "harbor-hero.svg",
+      "bytes": 10137,
+      "gzip_bytes": 2629,
+      "sha256": "07328b7c1154f7c9842a50a0e6774383a646a9affe51f59ca77d957c03516093"
+    },
+    {
+      "path": "fantasy.html",
+      "bytes": 10330,
+      "gzip_bytes": 2915,
+      "sha256": "575860027a2a9a5b4052ce6fbad733669809812630c20e29f7b37d00a3937227"
+    },
+    {
+      "path": "fantasy.css",
+      "bytes": 11865,
+      "gzip_bytes": 3759,
+      "sha256": "81c651c081ce9ba1156332a798dbf4316c8064a3e1bf6ceef9c797d049991c96"
+    },
+    {
+      "path": "lanternhold-visuals.css",
+      "bytes": 4401,
+      "gzip_bytes": 1562,
+      "sha256": "94cd9200e3fce76a330f3dea7ed701db71279ae5675fece60ef75ca9514bb9c2"
+    },
+    {
+      "path": "blind-ballot-widget.css",
+      "bytes": 6680,
+      "gzip_bytes": 1696,
+      "sha256": "956d4ee06d05c3a6f595b299c2ad0b6a8beeefe1e053974f4d17cc8f6c7f6f36"
+    },
+    {
+      "path": "evidence-strip.css",
+      "bytes": 1494,
+      "gzip_bytes": 703,
+      "sha256": "b6bf8c042039e92d75168cb5a24c17a3d1364c8cad99def19c98375de11aebdb"
+    },
+    {
+      "path": "fantasy-stage.js",
+      "bytes": 36258,
+      "gzip_bytes": 9704,
+      "sha256": "c30abc07166ea26340e2856433b9bf233d3815d83403efdade38965d62da4c98"
+    },
+    {
+      "path": "lanternhold-visuals.js",
+      "bytes": 26498,
+      "gzip_bytes": 7664,
+      "sha256": "aa885a3ebf40242c34c19c253b170a6e18cbd4f6aecab99dcf2d4e5e51978ac7"
+    },
+    {
+      "path": "blind-ballot-widget.js",
+      "bytes": 21345,
+      "gzip_bytes": 7074,
+      "sha256": "33f1c760536979f32ca1dd6cf43b06bc05bed855dc7ffcbeee0d8d80c3e6bddd"
+    },
+    {
+      "path": "evidence-strip.js",
+      "bytes": 6412,
+      "gzip_bytes": 2286,
+      "sha256": "6cdb9a47cdf729bee6265fddf2176ceb7d3725ef25352c0082f2cdea3d700250"
+    },
+    {
+      "path": "lanternhold-hero.svg",
+      "bytes": 5971,
+      "gzip_bytes": 1771,
+      "sha256": "02b3ee0918913bbcf5e07e7d957508431df00271d41f05489c5c2400138088e7"
+    },
+    {
+      "path": "emotions-100.html",
+      "bytes": 6271,
+      "gzip_bytes": 2557,
+      "sha256": "ce1fa094f5a6aa2e66f2fedcc4d0132fd26e1ff557c5fcf0a02e3d4715d2a881"
+    },
+    {
+      "path": "emotions-100.css",
+      "bytes": 8403,
+      "gzip_bytes": 2689,
+      "sha256": "2d23a49d960cff97b320780c2f483aa7b1e9271e01cf2c35254f06aff6c9426e"
+    },
+    {
+      "path": "emotions-100.js",
+      "bytes": 14157,
+      "gzip_bytes": 4820,
+      "sha256": "bf574ff2eed7328370452b8f8bfe3d6c8455a10f91a9a42b7bbb2930f1a2ca24"
+    },
+    {
+      "path": "static-data/blind-ballot-schema.json",
+      "bytes": 2743,
+      "gzip_bytes": 703,
+      "sha256": "194cb99a94d4e9856b91b27ff3317937957819202be1bf229ecfa60003722d1d"
+    },
+    {
+      "path": "static-data/book-studio-sample.json",
+      "bytes": 8397,
+      "gzip_bytes": 1324,
+      "sha256": "cb321a17ba3aa5a71daf2be6078d55ae08eb0e448958058def1599b0d75930ac"
+    },
+    {
+      "path": "static-data/emotions-100-view.json",
+      "bytes": 252668,
+      "gzip_bytes": 13043,
+      "sha256": "07155e11a0473fd6a44be85f590cb0b39fa7c6eb63e3af6a7eef3b1d13836216"
+    },
+    {
+      "path": "static-data/fresh-vs-rehearsed-blind-ballot.json",
+      "bytes": 10012,
+      "gzip_bytes": 2547,
+      "sha256": "baaa980579a0b3c457d18fa08666426ebb0b29b08a948347dddb6c7ac6414e3b"
+    },
+    {
+      "path": "static-data/lanternhold-curve.json",
+      "bytes": 1934,
+      "gzip_bytes": 491,
+      "sha256": "b053f8ad49ae50bdc673f6abeee35df6b83e5da075a814ef03dd8ea929f0b2f6"
+    },
+    {
+      "path": "static-data/manifest.json",
+      "bytes": 7736,
+      "gzip_bytes": 2192,
+      "sha256": "ccdbcc2d9ccff8a2873952b26bb0a2f81c84ec5fa0825affc6a1abf6771ae4d3"
+    },
+    {
+      "path": "static-data/productions/w17-c1-t21-r1000.json",
+      "bytes": 29163,
+      "gzip_bytes": 4539,
+      "sha256": "cdad4d0d0c827cbc8ef6ad0487a0618a2fbd7a9bdf61a6a42d18dd077c02958f"
+    },
+    {
+      "path": "static-data/productions/w17-c1-t27-r1000.json",
+      "bytes": 28022,
+      "gzip_bytes": 4543,
+      "sha256": "1b895dc7c596d21c33443ae4d155258218e8a757e0fc6a15531fe46267b89acd"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t0-r0-source-v1-leaf-v1.json",
+      "bytes": 21072,
+      "gzip_bytes": 4179,
+      "sha256": "07c577d9e21618c60c9b26fa50f9c4e3f02dcbee660b80349354411b5fea4743"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t0-r0-source-v1.json",
+      "bytes": 20564,
+      "gzip_bytes": 4084,
+      "sha256": "e491353343888c3f4aff738a561e6e259816374bbf8d05e891a0c8991e028bc3"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t14-r0-source-v1.json",
+      "bytes": 21539,
+      "gzip_bytes": 4147,
+      "sha256": "168efeae312fa6215456e6a6d1339ba9816f940c39c8db9e963b63f003bd54ac"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t3-r1000-source-v1.json",
+      "bytes": 27212,
+      "gzip_bytes": 4744,
+      "sha256": "93bdc501f6a6c61758ba8afff73e3e180d3034175da767eef7e67ffd39c74173"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t3-r1000.json",
+      "bytes": 28164,
+      "gzip_bytes": 4861,
+      "sha256": "a1bda820d24d24fc8be2bbfc2670710a66bf167a8cc5bbc94885c4482bad3135"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t5-r1000-source-v1-leaf-v1.json",
+      "bytes": 28418,
+      "gzip_bytes": 5092,
+      "sha256": "f4500b6e6921894f6e7bdb182c2a290e2721e33c45e9a82806640ccab8b981a2"
+    },
+    {
+      "path": "static-data/productions/w17-c2-t5-r1000-source-v1.json",
+      "bytes": 28149,
+      "gzip_bytes": 4984,
+      "sha256": "de9d7a777c23df45aeed6251a12d3d0180e92eb0fdab0f3e2302771d7f85e833"
+    },
+    {
+      "path": "static-data/silas-fork-snapshot.json",
+      "bytes": 8252,
+      "gzip_bytes": 2050,
+      "sha256": "7cb84c7683ef73b6d3ceee4e14870e2c6e6a5ccf8e3057a15d370cd45f319fb5"
+    },
+    {
+      "path": "static-data/silver-map-blind-ballot.json",
+      "bytes": 6827,
+      "gzip_bytes": 1657,
+      "sha256": "591e185dec215ca77ef3a8a597302e683614ebf7cddb750e3aff01ef765f10ca"
+    },
+    {
+      "path": "static-data/study_summary.json",
+      "bytes": 4555,
+      "gzip_bytes": 1969,
+      "sha256": "45e6aec567970be75db78d7c04fb7e671ec1143526e66eb5caa5245e68782244"
+    }
+  ]
+}

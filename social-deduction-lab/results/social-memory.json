@@ -1,0 +1,42 @@
+{
+  "generated_villages": 24,
+  "days": 6,
+  "counts": {
+    "breakfast_decisions": 1127,
+    "decisions_citing_hall_memory": 173,
+    "different_choice_without_that_memory": 134,
+    "different_choice_without_others_private_memories": 0
+  },
+  "examples": [
+    {
+      "seed": "11172026044268457921531543170",
+      "prize": 40,
+      "invite": 1140,
+      "day": 3,
+      "villager": "Rhea",
+      "remembered": "I remember Pax keeping a promise.",
+      "original": "share with Pax",
+      "without_this_memory": "share with Greta"
+    },
+    {
+      "seed": "27495080536713661984721642539",
+      "prize": 40,
+      "invite": 1140,
+      "day": 5,
+      "villager": "Elva",
+      "remembered": "I remember Ansel defending me.",
+      "original": "share with Ansel",
+      "without_this_memory": "share with Yara"
+    },
+    {
+      "seed": "20966427168206173921572054470",
+      "prize": 40,
+      "invite": 1140,
+      "day": 2,
+      "villager": "Kira",
+      "remembered": "I remember Pax defending me.",
+      "original": "share with Pax",
+      "without_this_memory": "share with Ida"
+    }
+  ]
+}

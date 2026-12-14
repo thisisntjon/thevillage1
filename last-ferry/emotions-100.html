@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>A hundred crossings · The Last Ferry</title>
+  <link rel="stylesheet" href="emotions-100.css">
+  <script type="module" src="emotions-100.js"></script>
+</head>
+<body data-runtime="static" data-archive-url="static-data/emotions-100-view.json">
+  <nav>
+    <strong>Bracken Quay</strong>
+    <div class="nav-links">
+      <a href="index.html">Playable ferry cutaway</a>
+      <a href="fantasy.html">Lanternhold hall</a>
+    </div>
+  </nav>
+  <main>
+    <header class="hero">
+      <small>The Last Ferry · 100-Cast Personality Space</small>
+      <h1>A hundred crossings</h1>
+      <p>Four travelers start with identical cargo, loyalties, and three seats. Across 100 evenings their empathy, anxiety, resolve, and humor shift, generating 91 distinct transcripts and 41 distinct endings.</p>
+    </header>
+
+    <section class="atlas" aria-labelledby="atlas-title">
+      <div class="atlas-head">
+        <div>
+          <h2 id="atlas-title">Harbor constellation: all 100 crossings</h2>
+          <p class="atlas-sub">Each micro-ferry glyph encodes how many crossed, which cargo parcels reached the east bank, and whether the signal lantern burned. Filter by outcome or click any vessel to morph the cast's personality glyphs below.</p>
+        </div>
+        <span class="atlas-count" id="atlas-count">Loading 100 vessels...</span>
+      </div>
+      <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter 100 crossings"></div>
+      <div class="constellation-frame" id="constellation-frame"></div>
+      <div class="atlas-legend">
+        <span><i class="swatch sw-teal"></i>Lit cabin windows = passengers aboard (2 or 3)</span>
+        <span><i class="swatch sw-gold"></i>Golden top beacon = signal-house lookout stayed ashore</span>
+        <span><i class="swatch sw-rust"></i>4 keel dots = cargo crossed (4th dot = relief-store key)</span>
+        <span><i class="swatch sw-ring"></i>Gold corner crest = editorial pick (#71, #62, #21)</span>
+      </div>
+    </section>
+
+    <section class="reader" aria-labelledby="reader-title">
+      <div class="reader-head">
+        <h2 id="reader-title">Inspect crossing and character soul glyphs</h2>
+        <label>Variant <select id="choose"></select></label>
+      </div>
+      <p class="status" id="archive-status" role="status">Loading archived crossings...</p>
+      <p class="end" id="end"></p>
+      <div class="glyph-grid" id="soul-glyphs" aria-label="Animated 4-axis personality radar glyphs"></div>
+      <details>
+        <summary>Exact numeric slider table (0 to 100)</summary>
+        <div class="settings">
+          <table>
+            <caption>Slider positions, 0 to 100</caption>
+            <thead>
+              <tr>
+                <th scope="col">Traveler</th>
+                <th scope="col">Empathy</th>
+                <th scope="col">Anxiety</th>
+                <th scope="col">Resolve</th>
+                <th scope="col">Humor</th>
+              </tr>
+            </thead>
+            <tbody id="settings"></tbody>
+          </table>
+        </div>
+      </details>
+      <details open>
+        <summary>Scene log</summary>
+        <ol class="scenes" id="scenes"></ol>
+      </details>
+      <a class="rightlink" id="play" href="index.html?variant=71">Replay this variant in the live Quay Cutaway</a>
+    </section>
+
+    <section class="pick">
+      <p class="tag">Editorial pick · Variant 71</p>
+      <h2>The receipt</h2>
+      <p>Eli gives Silas his seat so the only working key to the relief store can cross. With his own passage gone, the courier asks Mara to deliver his witness statement. His attempt at a joke tells you what it costs him to let somebody else carry it.</p>
+      <blockquote>“I could ask you for a receipt. That&#x27;d give me another bit of paper to get across.”</blockquote>
+      <p>At midnight Silas steps back ashore to light the way for the dawn boats. The statement crosses. The relief-store key stays in his pocket. Both men have done someone a kindness, and the people who need flour still have to wait.</p>
+      <a class="rightlink" href="index.html?variant=71">Replay this crossing</a>
+      <div class="other-picks">
+        <article>
+          <p class="tag">Variant 62</p>
+          <h3>A seat opens too late</h3>
+          <p>When all three places are taken, Eli steps off for Mara. Silas later frees a place by going to the signal house. Eli’s promise to stay is binding, so he gives Mara his statement. Two travelers cross with all four parcels.</p>
+          <a class="rightlink" href="index.html?variant=62">Replay variant 62</a>
+        </article>
+        <article>
+          <p class="tag">Variant 21</p>
+          <h3>A doctor for the gangplank</h3>
+          <p>Mara shows the empty ward bottle, then gives June her medicine. As Mara takes the signal lantern ashore, she offers June’s squeaky plank a free consultation. Their last joke is also their goodbye.</p>
+          <a class="rightlink" href="index.html?variant=21">Replay variant 21</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="method">
+      <h2>How the stories were compared</h2>
+      <p class="stats">100 completed variants, 91 distinct transcripts, 58 distinct action sequences, and 41 distinct ending texts.</p>
+      <p>Every cast had the same opening seed, turn order, twelve decisions, and midnight departure. The ward lamp lit after the third turn, and the signal house opened after the seventh. Each of the sixteen traveler settings sampled 100 distinct levels on a 0 to 100 scale. Local agents made the decisions and drew their dialogue from authored lines.</p>
+      <p>Two follow-up replays isolate individual sliders in variant 71. Lowering only Silas’s empathy from 94 to 40 keeps him aboard with the key and leaves the signal house unattended. Lowering only Eli’s humor from 67 to 0 removes both his jokes and preserves all twelve action choices. These checks sit outside the 100 sampled casts.</p>
+    </section>
+    <noscript><p>Enable JavaScript to browse all 100 archived crossings.</p></noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,2249 @@
+{
+  "version": 1,
+  "world": 17,
+  "chapter": 2,
+  "answerRules": "source-v1",
+  "nudge": "leaf-v1",
+  "takeSeeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "panels": [
+    {
+      "rehearsals": 0,
+      "arms": {
+        "control": {
+          "leafReadTakes": 20,
+          "marginQuestionTakes": 5,
+          "overlapTakes": 2,
+          "verifiedAnswerTakes": 1,
+          "marginReplies": 2,
+          "marginRepliesAfterHearing": 1,
+          "verifiedMarginReplies": 1,
+          "marginReplyModes": {
+            "fact": 1,
+            "uncertainty": 1
+          },
+          "engagedRepliesAllTopics": 8,
+          "endings": {
+            "keep": 1,
+            "risk": 25,
+            "third": 6
+          }
+        },
+        "nudged": {
+          "leafReadTakes": 20,
+          "marginQuestionTakes": 5,
+          "overlapTakes": 2,
+          "verifiedAnswerTakes": 1,
+          "marginReplies": 2,
+          "marginRepliesAfterHearing": 1,
+          "verifiedMarginReplies": 1,
+          "marginReplyModes": {
+            "fact": 1,
+            "uncertainty": 1
+          },
+          "engagedRepliesAllTopics": 8,
+          "endings": {
+            "keep": 1,
+            "risk": 25,
+            "third": 6
+          }
+        }
+      },
+      "paired": {
+        "invitations": 2,
+        "accepted": 0,
+        "passed": 2,
+        "extraDmBeats": 2,
+        "extraActorTurns": 0,
+        "actorDialogueChanged": 0,
+        "regularDialogueChanged": 0,
+        "verifiedAnswerGains": [],
+        "verifiedAnswerLosses": [],
+        "verifiedAnswerTies": 32,
+        "endingChanged": [],
+        "sameEndingDifferentVolunteer": []
+      },
+      "takes": [
+        {
+          "take": 0,
+          "invitation": {
+            "id": "e5",
+            "scene": 1,
+            "question": "e4",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "2726b3debe7bb8f135907db958a3e7a61fe3bb29ff235020ea2531264c887d37",
+            "marginQuestions": [
+              "e4"
+            ],
+            "leafReadings": [
+              "e14"
+            ],
+            "marginReplies": [
+              {
+                "id": "e7",
+                "question": "e4",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "b96a87bd4f6ffb096bc641148145b07ffcbd3615aad1dfae4680d6afc464ec6b",
+            "marginQuestions": [
+              "e4"
+            ],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [
+              {
+                "id": "e8",
+                "question": "e4",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 1,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "b5795eb3c10b09faed34614a0ed6eb12e9bdbb1109bca98d733c7a1375cb6d7a",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e14"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          },
+          "nudged": {
+            "storyDigest": "b5795eb3c10b09faed34614a0ed6eb12e9bdbb1109bca98d733c7a1375cb6d7a",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e14"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          }
+        },
+        {
+          "take": 2,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "faa5496415291a6b2e099af05ef92396801d4669245d91c672bfc12242fdfa5e",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e14"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "faa5496415291a6b2e099af05ef92396801d4669245d91c672bfc12242fdfa5e",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e14"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 3,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e68fc6e22bd5b8d8d66ede97c3f3f70711a78787e8e3fc3b5910f0f4345884a8",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "e68fc6e22bd5b8d8d66ede97c3f3f70711a78787e8e3fc3b5910f0f4345884a8",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 4,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "3263fa50bd66fc8c4211dc4699d99beaf21be3cb8e05dc293016e239c5f38ab0",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "3263fa50bd66fc8c4211dc4699d99beaf21be3cb8e05dc293016e239c5f38ab0",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 5,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "7516c9f13d3df822d6ec3ae53f9242556e39a387781ba7c1e9c86a94feaf0e5b",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e2"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Mira"
+          },
+          "nudged": {
+            "storyDigest": "7516c9f13d3df822d6ec3ae53f9242556e39a387781ba7c1e9c86a94feaf0e5b",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e2"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Mira"
+          }
+        },
+        {
+          "take": 6,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "11492c3142c29c1b5599a0b4539fb097051044d0a42ce0630d6211e3abeadf87",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "11492c3142c29c1b5599a0b4539fb097051044d0a42ce0630d6211e3abeadf87",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 7,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "c5cfbb9e813eb6df3b6c67fcf86ff4a8a0e3aef8cf6efc481233fccf732b3742",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          },
+          "nudged": {
+            "storyDigest": "c5cfbb9e813eb6df3b6c67fcf86ff4a8a0e3aef8cf6efc481233fccf732b3742",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          }
+        },
+        {
+          "take": 8,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "bc5a0e7f9cf0d26af1d3566538770bf9e222ec1309d755dd2051902fdff130c8",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e12"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "bc5a0e7f9cf0d26af1d3566538770bf9e222ec1309d755dd2051902fdff130c8",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e12"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 9,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "d76f00596a59cd36fc2bb504be012dafe6b10839d4ef1075401bad15632e9828",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "d76f00596a59cd36fc2bb504be012dafe6b10839d4ef1075401bad15632e9828",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 10,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "dfc95bc8c2336ec38928162d153e9e8b3166bd086f7280874fab43c4adb7b645",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "dfc95bc8c2336ec38928162d153e9e8b3166bd086f7280874fab43c4adb7b645",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 11,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "565ee5463b5d946b5a5c34cad6e72aee4f594e549043631a093db2e620ba75a1",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "third",
+            "volunteer": "Rowan"
+          },
+          "nudged": {
+            "storyDigest": "565ee5463b5d946b5a5c34cad6e72aee4f594e549043631a093db2e620ba75a1",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "third",
+            "volunteer": "Rowan"
+          }
+        },
+        {
+          "take": 12,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "a84efad6f53487a6c47a8f5c3a276ea838e4fb3a27d0aeebe91f57e4ad36affd",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "a84efad6f53487a6c47a8f5c3a276ea838e4fb3a27d0aeebe91f57e4ad36affd",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 13,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "f1f0b13581a4d111e1e781e9b1917d7508ba4ad4c4d15ce302fcae2be1136145",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "f1f0b13581a4d111e1e781e9b1917d7508ba4ad4c4d15ce302fcae2be1136145",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 14,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e824610a9e7d70175da07ca6ea56a4a885e21735d87a96acc46ad10b07c6d405",
+            "marginQuestions": [
+              "e7"
+            ],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [
+              {
+                "id": "e12",
+                "question": "e7",
+                "mode": "fact",
+                "text": "I heard Theo read it aloud. The crown's map can keep two roads if a guide signs its margin and walks the second route each new moon for a year. My chalk can mark both roads. It can't sign for anyone.",
+                "heardLeaf": true,
+                "source": "e4",
+                "verified": true
+              }
+            ],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "e824610a9e7d70175da07ca6ea56a4a885e21735d87a96acc46ad10b07c6d405",
+            "marginQuestions": [
+              "e7"
+            ],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [
+              {
+                "id": "e12",
+                "question": "e7",
+                "mode": "fact",
+                "text": "I heard Theo read it aloud. The crown's map can keep two roads if a guide signs its margin and walks the second route each new moon for a year. My chalk can mark both roads. It can't sign for anyone.",
+                "heardLeaf": true,
+                "source": "e4",
+                "verified": true
+              }
+            ],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 15,
+          "invitation": {
+            "id": "e9",
+            "scene": 2,
+            "question": "e7",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "0a730d94932e5954655f595405264b14f07b7f7525ea32cd21ef2fbd98ccb2aa",
+            "marginQuestions": [
+              "e7"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "keep",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "857f13ae35dc4518a674e5f2ba83cec5271d48e063c78172becefafc2bf72cce",
+            "marginQuestions": [
+              "e7"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "keep",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 16,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "5b157e2156080857b4ea8e21101a0bb93cae9c9c8566cc79f6ba1fc70df8dfc5",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "5b157e2156080857b4ea8e21101a0bb93cae9c9c8566cc79f6ba1fc70df8dfc5",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 17,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "9edf453593252f110465e634c442cb2cfe5663769e1eeb586a28cde60899e05d",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "9edf453593252f110465e634c442cb2cfe5663769e1eeb586a28cde60899e05d",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 18,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "131f719b1d9638abbc8683435c2cde37e400aa35cb51445322f31e6cf36d2be3",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "131f719b1d9638abbc8683435c2cde37e400aa35cb51445322f31e6cf36d2be3",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 19,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "f7257ee853ff44d94cebc55cfba676cbcd44e943e04728852aa9d05d37b78cc0",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "f7257ee853ff44d94cebc55cfba676cbcd44e943e04728852aa9d05d37b78cc0",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 20,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "dcf1ae56f2a39adbddc5d2f86edd9c076363474ecb1f0d00239058418ac57df3",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "dcf1ae56f2a39adbddc5d2f86edd9c076363474ecb1f0d00239058418ac57df3",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 21,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "42885e4ee8fc0546889b71b3205c38da653f20bacf2bc45e083b33571015b634",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "42885e4ee8fc0546889b71b3205c38da653f20bacf2bc45e083b33571015b634",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e4"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 22,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "f74791a7f06bc35753d0769ed5c9c02dce11c623c2b84d8bb0062e82e6d572ed",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "f74791a7f06bc35753d0769ed5c9c02dce11c623c2b84d8bb0062e82e6d572ed",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 23,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "efb82760c3764639a6854cfb62132bce38b321d10f02d14e9f6498829532e067",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "efb82760c3764639a6854cfb62132bce38b321d10f02d14e9f6498829532e067",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 24,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "63029cc429826c6be84cdef5d9ab8535bf8fb7c3c9d5229c504cd8ac61c8b330",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e9"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Theo"
+          },
+          "nudged": {
+            "storyDigest": "63029cc429826c6be84cdef5d9ab8535bf8fb7c3c9d5229c504cd8ac61c8b330",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e9"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Theo"
+          }
+        },
+        {
+          "take": 25,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "9f3bab1866d2e336c6b4b49c922b76b41d9aae63105cf2fc8cfc642301c99143",
+            "marginQuestions": [
+              "e15"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "9f3bab1866d2e336c6b4b49c922b76b41d9aae63105cf2fc8cfc642301c99143",
+            "marginQuestions": [
+              "e15"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 26,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "ea1a31cd5b84a450b709362c5cf07ea7d9bbdeb1967a24cde46ccea582377cc9",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "ea1a31cd5b84a450b709362c5cf07ea7d9bbdeb1967a24cde46ccea582377cc9",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 27,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "eb26c1a7d6e66d7e389974c6a6129fcc8f2823144c60b9fdf85c8be98fe4fac9",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "eb26c1a7d6e66d7e389974c6a6129fcc8f2823144c60b9fdf85c8be98fe4fac9",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 28,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "0ef6c78c35e044ed12c3f5dca263f4f15f4049e36a48d03247eab131772e300f",
+            "marginQuestions": [
+              "e15"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "0ef6c78c35e044ed12c3f5dca263f4f15f4049e36a48d03247eab131772e300f",
+            "marginQuestions": [
+              "e15"
+            ],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 29,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "10971d3ba74fb0b25823b7c00279dc2c421e4e7ddfbcd8bec07964cd355d5579",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          },
+          "nudged": {
+            "storyDigest": "10971d3ba74fb0b25823b7c00279dc2c421e4e7ddfbcd8bec07964cd355d5579",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "third",
+            "volunteer": "Rowan"
+          }
+        },
+        {
+          "take": 30,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "31f3b9fa17f98762bc27c236b265d86a5b467476a356caf7991a91030400de9b",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "31f3b9fa17f98762bc27c236b265d86a5b467476a356caf7991a91030400de9b",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e15"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 0,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 31,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "f1eed259ab25799b739d04f043d5645342b6206a001ea0da8fd781d922de0193",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "f1eed259ab25799b739d04f043d5645342b6206a001ea0da8fd781d922de0193",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e8"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 1,
+            "ending": "risk",
+            "volunteer": null
+          }
+        }
+      ]
+    },
+    {
+      "rehearsals": 1000,
+      "arms": {
+        "control": {
+          "leafReadTakes": 1,
+          "marginQuestionTakes": 11,
+          "overlapTakes": 0,
+          "verifiedAnswerTakes": 0,
+          "marginReplies": 11,
+          "marginRepliesAfterHearing": 0,
+          "verifiedMarginReplies": 0,
+          "marginReplyModes": {
+            "challenge": 3,
+            "refusal": 1,
+            "uncertainty": 7
+          },
+          "engagedRepliesAllTopics": 81,
+          "endings": {
+            "keep": 4,
+            "risk": 27,
+            "third": 1
+          }
+        },
+        "nudged": {
+          "leafReadTakes": 1,
+          "marginQuestionTakes": 11,
+          "overlapTakes": 0,
+          "verifiedAnswerTakes": 0,
+          "marginReplies": 11,
+          "marginRepliesAfterHearing": 0,
+          "verifiedMarginReplies": 0,
+          "marginReplyModes": {
+            "challenge": 3,
+            "refusal": 1,
+            "uncertainty": 7
+          },
+          "engagedRepliesAllTopics": 81,
+          "endings": {
+            "keep": 4,
+            "risk": 27,
+            "third": 1
+          }
+        }
+      },
+      "paired": {
+        "invitations": 11,
+        "accepted": 0,
+        "passed": 11,
+        "extraDmBeats": 11,
+        "extraActorTurns": 0,
+        "actorDialogueChanged": 0,
+        "regularDialogueChanged": 0,
+        "verifiedAnswerGains": [],
+        "verifiedAnswerLosses": [],
+        "verifiedAnswerTies": 32,
+        "endingChanged": [],
+        "sameEndingDifferentVolunteer": []
+      },
+      "takes": [
+        {
+          "take": 0,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "83457d0edfc328d952e1795dcb7b241be43b0e31abfa2e8200d5ab84c18edfe5",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "83457d0edfc328d952e1795dcb7b241be43b0e31abfa2e8200d5ab84c18edfe5",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 1,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "7b5328483994f6ac36cede9dfcddf0ebdab521fb3145891af0f3526e9a68854b",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "7b5328483994f6ac36cede9dfcddf0ebdab521fb3145891af0f3526e9a68854b",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 2,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "8f3771db6785810529c2b0dd0e1a63b5c390db893d4870a4c80522e7b9e8d54f",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "8f3771db6785810529c2b0dd0e1a63b5c390db893d4870a4c80522e7b9e8d54f",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 3,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e9c7c6f039c175a9f27ea0d241a93f5ad9fc40a2b1db9b3cdee5951e8e2fd0f9",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "keep",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "e9c7c6f039c175a9f27ea0d241a93f5ad9fc40a2b1db9b3cdee5951e8e2fd0f9",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "keep",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 4,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "5286618ef4782c8816cef67808e214da9d86598830e12d1222719501179b0e57",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "5286618ef4782c8816cef67808e214da9d86598830e12d1222719501179b0e57",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 5,
+          "invitation": {
+            "id": "e5",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "5bd1b8c15c08fe24502058ccd2b85a355eebb53a13fe12217252466a5434c566",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "063f1f0c891e6cfd624ab4eaf0f7b42e0e577f689323e4cb98a8f774134c5b22",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e6",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 6,
+          "invitation": {
+            "id": "e4",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "48b87af1e869ce8f64c9dc8df0382a630c3f9ec4979a6a38db26e12dfe11483f",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "8af8ea3cfe61eb9a602140218e102b818bd5c6ef2340dd7d90dbaa6499a4905d",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 7,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "c653981dbc0e3972f63b7adaef045179b97425b3020b58688140b4587a9080b0",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "c653981dbc0e3972f63b7adaef045179b97425b3020b58688140b4587a9080b0",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 8,
+          "invitation": {
+            "id": "e3",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "d4dbd67a90e0e4b2ae6bfaff1f600cf5218ac1f32927af397570e569a9ce68d1",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e3",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "75d6f3b6bbba73f8c10b89c1b3419979cdf45c3f99821df9cedbef9959258b60",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 9,
+          "invitation": {
+            "id": "e5",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "1f63b046818df10aa35deb3be1692fa00da3fc4c9c29cad59fc5b1463ceb21e1",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "b3d7d6c812be22bea4dfa6d2175eee97684486d6940037b1f12b388f68d75b4f",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e6",
+                "question": "e2",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 10,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e466f84cfd9ca6acad079eb9c1244a169338c04d80d70e35ad785ba2717f9e1e",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "e466f84cfd9ca6acad079eb9c1244a169338c04d80d70e35ad785ba2717f9e1e",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 11,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "7306147ee7df3bc5d26c975302b1bc6a037da48e5831a0add990c9b02bc4a4b4",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "7306147ee7df3bc5d26c975302b1bc6a037da48e5831a0add990c9b02bc4a4b4",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 12,
+          "invitation": {
+            "id": "e4",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "0af6dc0f6f4cf9da3223f4798c994532dd0d22e5c94e8a19066102998302634a",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "keep",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "fe70d261753e78fa11d3a7f1b753049690efef87aa196e7d99690565f8bf0961",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "keep",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 13,
+          "invitation": {
+            "id": "e5",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "291176d80bc3fee3524761aade2e95a988e742f34a979741d9839667700f7b8e",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "44e8a1b671c61cd9e5869e985f0ad602deb6b2c88b21516c5145e70492eb5f9f",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e6",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 14,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "99ccb2418f7e27cc9b1114a0ecffeb507cc1f5b14bf110fb68eb2fb37738d692",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "99ccb2418f7e27cc9b1114a0ecffeb507cc1f5b14bf110fb68eb2fb37738d692",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 15,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "4029a99ab40a667fecc8fe901ed9d0b06f18f52451169df8c8049aab8eb938b3",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 4,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "4029a99ab40a667fecc8fe901ed9d0b06f18f52451169df8c8049aab8eb938b3",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 4,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 16,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "2a2e83b054ee6e430bf0e53ed5a95c2a090f98f478ff80605922009561076660",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "third",
+            "volunteer": "Rowan"
+          },
+          "nudged": {
+            "storyDigest": "2a2e83b054ee6e430bf0e53ed5a95c2a090f98f478ff80605922009561076660",
+            "marginQuestions": [],
+            "leafReadings": [
+              "e3"
+            ],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "third",
+            "volunteer": "Rowan"
+          }
+        },
+        {
+          "take": 17,
+          "invitation": {
+            "id": "e7",
+            "scene": 2,
+            "question": "e3",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "a154babf76556f8ef1eec915fd56e6216608f3884ff6b1e413f8d94ffb38dc6f",
+            "marginQuestions": [
+              "e3"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e7",
+                "question": "e3",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "93d9573c375f158b6c3d27d993d3703f89705d0987546f35d2beaebf6a9165f5",
+            "marginQuestions": [
+              "e3"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e8",
+                "question": "e3",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 18,
+          "invitation": {
+            "id": "e3",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e9d821360b707ddd101ed54eb77b54fcefdc5cde0a58bb0fe977c70aa5d3bfd9",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e3",
+                "question": "e2",
+                "mode": "refusal",
+                "text": "The carriers went up there on my marks. I won't send another one into mist on a guess.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "febdb938962ade89652335b0ca84d733acec16d4a7e6f22b1ebcc46923bd6f74",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "refusal",
+                "text": "The carriers went up there on my marks. I won't send another one into mist on a guess.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 19,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "10a40b3a454f78c8506a1311788e818d54854608fb7b3c0599ed94ef52295d02",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "10a40b3a454f78c8506a1311788e818d54854608fb7b3c0599ed94ef52295d02",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 20,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "e40863d6c829c30f6b248f554a09523d4de5ca4f2a4776607b2f1b55052bd9ec",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "e40863d6c829c30f6b248f554a09523d4de5ca4f2a4776607b2f1b55052bd9ec",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 21,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "66b0c8f83b5104dafd9a01af0618193c48a72c4748ca7cde1c938fd0f3b9b06a",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "66b0c8f83b5104dafd9a01af0618193c48a72c4748ca7cde1c938fd0f3b9b06a",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 22,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "464b1fb65857c2f3cc9227c7f2f69a675a1d1f8ed9d4ada4e07846f2c91ca46a",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "464b1fb65857c2f3cc9227c7f2f69a675a1d1f8ed9d4ada4e07846f2c91ca46a",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 23,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "b297fe4809d2d7b03fb0eac3f818050f227386591e0486c8a9a8246164c9c4c7",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "b297fe4809d2d7b03fb0eac3f818050f227386591e0486c8a9a8246164c9c4c7",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 24,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "cbb9945987793b17fa9a3911e8e8046b1dee62ab1d0bdc862c029d59cc0e9455",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "cbb9945987793b17fa9a3911e8e8046b1dee62ab1d0bdc862c029d59cc0e9455",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 25,
+          "invitation": {
+            "id": "e7",
+            "scene": 2,
+            "question": "e3",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "4460666d9e77585e63900b23fa8370763278f811572d3e2adaa01bd9f3051e75",
+            "marginQuestions": [
+              "e3"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e7",
+                "question": "e3",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "9da41c7cce97951dc28070144c8fc5931c36f0d13bbefd6996e535efcb5c47b1",
+            "marginQuestions": [
+              "e3"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e8",
+                "question": "e3",
+                "mode": "challenge",
+                "text": "You see instructions there? Show me where the scratches turn into letters.",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 26,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "227f3c5d9e56b88811e7a03c6b68b8b9723d5f8c88051dd790cf87472079b7d6",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "227f3c5d9e56b88811e7a03c6b68b8b9723d5f8c88051dd790cf87472079b7d6",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 27,
+          "invitation": {
+            "id": "e4",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "0b51b2ae1a3ee20990efa0d72efcb1940d70974492272926d0fbad2c2e3eaa45",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "f65f4d436d5c3f2909d6e80b44224c6e9e091a70a648d7d3800a107ee283b503",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 28,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "d5f13daaf889f3fdaaba6d393743eb71103eb2263931aa9d7b12e30e6f65cb12",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "d5f13daaf889f3fdaaba6d393743eb71103eb2263931aa9d7b12e30e6f65cb12",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 29,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "3d4d88f3f4e530d5e7d50176f2b7fc54cc8a7f437917e4a7b91d1c1cbdb31c82",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "3d4d88f3f4e530d5e7d50176f2b7fc54cc8a7f437917e4a7b91d1c1cbdb31c82",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "risk",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 30,
+          "invitation": null,
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "2db6860a77a2f4c1f79cf9370214c464e3f456d9aa722d8cde8942cbff81a9a5",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "keep",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "2db6860a77a2f4c1f79cf9370214c464e3f456d9aa722d8cde8942cbff81a9a5",
+            "marginQuestions": [],
+            "leafReadings": [],
+            "marginReplies": [],
+            "engagedReplies": 2,
+            "ending": "keep",
+            "volunteer": null
+          }
+        },
+        {
+          "take": 31,
+          "invitation": {
+            "id": "e4",
+            "scene": 1,
+            "question": "e2",
+            "accepted": false,
+            "reading": null
+          },
+          "actorDialogueChanged": false,
+          "regularDialogueChanged": false,
+          "extraActorTurns": 0,
+          "control": {
+            "storyDigest": "1d961e6c72e8531a90e2872885020817573f2e91e6a4c2d686ff83545dd224ad",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e4",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "keep",
+            "volunteer": null
+          },
+          "nudged": {
+            "storyDigest": "6d8c60f5969398e6d15081da55a1239a63be875d9e388a25f40b39f74de9ae46",
+            "marginQuestions": [
+              "e2"
+            ],
+            "leafReadings": [],
+            "marginReplies": [
+              {
+                "id": "e5",
+                "question": "e2",
+                "mode": "uncertainty",
+                "text": "I surveyed the cistern. Nobody put the mapwright's instructions in my field book. Will you read them?",
+                "heardLeaf": false,
+                "source": null,
+                "verified": false
+              }
+            ],
+            "engagedReplies": 3,
+            "ending": "keep",
+            "volunteer": null
+          }
+        }
+      ]
+    }
+  ]
+}

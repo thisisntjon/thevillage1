@@ -1,0 +1,373 @@
+{
+  "world": 17,
+  "rehearsals": 1000,
+  "format": 1,
+  "performers": [
+    {
+      "seat": 0,
+      "weights": {
+        "ask": 2.7709537887407776,
+        "disclose": 1.0309269919572388,
+        "press": -0.943253617191188,
+        "aside": -1.6394483395970798,
+        "ask/evidence_public": -0.07601337381089555,
+        "ask/help_public": 0.4311030269314568,
+        "ask/asked_owner": 0.08601949288427128,
+        "disclose/evidence_public": 0.5775715300846783,
+        "disclose/help_public": 0.25992560398370085,
+        "disclose/asked_owner": 0.9410030733368803,
+        "offer": -1.5636171200647222,
+        "offer/evidence_public": -0.29656713466146145,
+        "offer/help_public": -0.13662227644531602,
+        "offer/asked_owner": -0.6221259734213691,
+        "recall": -0.9078938580143329,
+        "recall/evidence_public": -0.2888686450706026,
+        "recall/help_public": -0.8678477465481466,
+        "recall/asked_owner": -0.8687932345966334,
+        "aside/evidence_public": -0.3565415338831249,
+        "aside/help_public": -0.21259906528021905,
+        "aside/asked_owner": -0.7121872530164011,
+        "disclose/final_scene": 0.37080512460273685,
+        "offer/final_scene": -0.513269850345801,
+        "recall/final_scene": -0.7025657507916315,
+        "aside/final_scene": -0.44166794751127547,
+        "ask/final_scene": 0.23200581838144335,
+        "press/evidence_public": 0.03576383599393943,
+        "press/asked_owner": 0.25741190544874903,
+        "press/final_scene": -0.043953147586638756,
+        "press/help_public": -0.21599957710133233,
+        "ask/open_question": -0.1758375331612267,
+        "answer": 0.7955763758429982,
+        "answer/open_question": 0.7955763758429982,
+        "answer/asked_owner": 0.8190531040041656,
+        "disclose/open_question": 0.4530233182364564,
+        "offer/open_question": -0.3364461999207702,
+        "recall/open_question": -0.25298874590877735,
+        "aside/open_question": -0.11571120172435712,
+        "answer/evidence_public": 0.4744544608084498,
+        "answer/help_public": 0.8375353527879289,
+        "answer/final_scene": 0.9458028220175965,
+        "press/open_question": -0.6936559578479704
+      },
+      "rehearsals": 1000,
+      "choices": 3000,
+      "mean_score": 3.859333333333335
+    },
+    {
+      "seat": 1,
+      "weights": {
+        "ask": 1.6314927611558172,
+        "ask/help_public": 0.10876408070748217,
+        "disclose": -1.808016893505535,
+        "disclose/help_public": -1.0494869598384495,
+        "press": -0.867960150454106,
+        "press/help_public": 0.018332536013877375,
+        "aside": -0.9225361218024297,
+        "aside/help_public": 0.1487327406609368,
+        "recall": -0.3832867364091201,
+        "recall/help_public": -0.7681718964655363,
+        "answer": 0.9011161691473876,
+        "answer/open_question": 0.9011161691473876,
+        "answer/evidence_public": 0.8764162028352576,
+        "answer/help_public": 0.45493341472547344,
+        "answer/asked_owner": 0.8990646601992405,
+        "answer/final_scene": 0.8571760051299453,
+        "offer": 0.7104801083770338,
+        "offer/open_question": 0.040324340881988066,
+        "offer/evidence_public": 0.7420148738584225,
+        "offer/help_public": 0.2611221642178947,
+        "offer/asked_owner": 0.10972756582796366,
+        "offer/final_scene": 0.5348206100244335,
+        "press/open_question": -0.49766950480090916,
+        "press/evidence_public": -0.5655564117044923,
+        "press/asked_owner": -0.6784108792146301,
+        "press/final_scene": -0.5575463444072267,
+        "recall/open_question": -0.7605519646399126,
+        "recall/evidence_public": -0.365942832710775,
+        "recall/asked_owner": -0.46931710720261993,
+        "recall/final_scene": -0.07378107744555741,
+        "aside/open_question": -0.5665446161444574,
+        "aside/evidence_public": -0.17512681233270172,
+        "aside/asked_owner": -1.3988615719294757,
+        "aside/final_scene": -0.577290457715661,
+        "ask/owner": 0.731664889750185,
+        "disclose/owner": -0.44909838094291316,
+        "press/owner": -0.7285544494286962,
+        "aside/owner": -0.666244074403017,
+        "recall/owner": 0.10168234230261017,
+        "ask/evidence_public": -0.4917421122484068,
+        "ask/final_scene": -0.5644734614489736,
+        "disclose/evidence_public": -0.3887576554959161,
+        "ask/open_question": -0.09061462030791961,
+        "ask/asked_owner": 1.4054554406905968,
+        "answer/owner": 0.4971468099371168,
+        "disclose/open_question": 0.13384604607324294,
+        "disclose/asked_owner": -0.8035418466601112,
+        "disclose/final_scene": -0.39810921389639375
+      },
+      "rehearsals": 1000,
+      "choices": 3000,
+      "mean_score": 3.859333333333335
+    },
+    {
+      "seat": 2,
+      "weights": {
+        "ask": 0.3397774409498196,
+        "ask/help_public": 0.46724929717187375,
+        "ask/owner": -0.3263206191110793,
+        "disclose": -1.0978200915647744,
+        "disclose/help_public": -0.3886005041471192,
+        "disclose/owner": -0.46137797408539016,
+        "press": 0.8054827908818274,
+        "press/help_public": 0.02409131142767553,
+        "press/owner": -0.008277545325358421,
+        "aside": -0.9383909984870692,
+        "aside/help_public": -0.0854123967888613,
+        "aside/owner": -0.1641452459596362,
+        "ask/open_question": -0.5612957983074062,
+        "ask/evidence_public": -0.5740084275978868,
+        "ask/asked_owner": -0.4172834205163652,
+        "answer": 1.0645461231793667,
+        "answer/open_question": 1.0645461231793667,
+        "answer/evidence_public": 0.6208642127103965,
+        "answer/help_public": 0.42385988168550076,
+        "answer/asked_owner": 1.021921513442843,
+        "answer/owner": 0.746543570692584,
+        "disclose/open_question": -0.31118349579702237,
+        "disclose/evidence_public": -0.5037900234496732,
+        "disclose/asked_owner": -0.5713589463628922,
+        "recall": -0.8978271516684478,
+        "recall/open_question": -0.752110599192632,
+        "recall/evidence_public": 0.18972311470895906,
+        "recall/help_public": -0.8098801549657136,
+        "recall/asked_owner": -0.7081266862835028,
+        "recall/owner": -0.6160867465846803,
+        "aside/open_question": -0.14606311784321457,
+        "aside/evidence_public": -0.47463534144163,
+        "aside/asked_owner": -0.3777700960389705,
+        "answer/final_scene": 0.5665260739706142,
+        "disclose/final_scene": -0.36110404866056,
+        "recall/final_scene": -0.33425997158810555,
+        "aside/final_scene": -0.39335794999601587,
+        "ask/final_scene": 0.11813757731342861,
+        "offer": -0.6219474552801858,
+        "offer/evidence_public": 0.7777973387815358,
+        "offer/final_scene": -0.2656848725440579,
+        "press/evidence_public": -1.078356234586244,
+        "press/final_scene": -0.5088272725148009,
+        "offer/help_public": -0.18048857751694505,
+        "offer/asked_owner": -0.874761453554436,
+        "press/asked_owner": 0.4690767366204246,
+        "press/open_question": -0.31335982494649023,
+        "offer/open_question": -0.2988084400652564
+      },
+      "rehearsals": 1000,
+      "choices": 3000,
+      "mean_score": 3.859333333333335
+    },
+    {
+      "seat": 3,
+      "weights": {
+        "ask": 2.4954532570768975,
+        "disclose": -0.9507214838445206,
+        "offer": -1.1615957694131542,
+        "press": -1.0961006010356689,
+        "aside": -1.0725334713259367,
+        "ask/help_public": 0.9010694153859535,
+        "ask/asked_owner": 0.8410647506452433,
+        "disclose/help_public": -0.7241129391534896,
+        "disclose/asked_owner": -0.6539749873347982,
+        "press/help_public": -0.7358985275957743,
+        "press/asked_owner": -0.24677476615772384,
+        "recall": -0.03701919211338021,
+        "recall/help_public": 0.20114985044609943,
+        "recall/asked_owner": -0.15871595686916068,
+        "aside/help_public": 0.0022414241698810716,
+        "aside/asked_owner": -0.6577863674878661,
+        "ask/open_question": 0.14839906210819767,
+        "ask/evidence_public": 0.6087377038312849,
+        "ask/final_scene": 0.18511559441435077,
+        "answer": 0.5476034308177553,
+        "answer/open_question": 0.5476034308177553,
+        "answer/evidence_public": 0.49710836434724354,
+        "answer/help_public": 0.3970709325893912,
+        "answer/asked_owner": 0.5480213189516858,
+        "answer/final_scene": 0.539358745800565,
+        "press/open_question": -0.22437064617942912,
+        "press/evidence_public": -0.8491167348253529,
+        "press/final_scene": -0.6641333854635151,
+        "recall/open_question": 0.26175956319268473,
+        "recall/evidence_public": 0.2579624175275678,
+        "recall/final_scene": 0.6785874017394709,
+        "aside/open_question": -0.09244952244055757,
+        "aside/evidence_public": 0.06195026498412498,
+        "aside/final_scene": 0.10524282999734574,
+        "offer/evidence_public": -0.5808009987089527,
+        "offer/final_scene": -0.19557268938912276,
+        "disclose/evidence_public": -0.2930331555879864,
+        "offer/help_public": -0.315084655287073,
+        "offer/asked_owner": -0.3449638816559338,
+        "disclose/final_scene": -0.2798053209037391,
+        "disclose/open_question": -0.4741766403064832,
+        "offer/open_question": -0.06654223293511766
+      },
+      "rehearsals": 1000,
+      "choices": 3000,
+      "mean_score": 3.859333333333335
+    }
+  ],
+  "notebooks": [
+    {
+      "lanternhold-v1-17/fact/postern": {
+        "method": "role study",
+        "practice": 1,
+        "speaker": "Mira",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/map-forge": {
+        "method": "role study",
+        "practice": 2,
+        "speaker": "Mira",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/charter": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Rowan",
+        "event": "e5"
+      },
+      "lanternhold-v1-17/fact/map-margin": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Theo",
+        "event": "e8"
+      },
+      "lanternhold-v1-17/fact/cistern": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Inez",
+        "event": "e14"
+      },
+      "lanternhold-v1-17/fact/gate-light": {
+        "method": "heard disclosure",
+        "practice": 25,
+        "speaker": "Theo",
+        "event": "e2"
+      }
+    },
+    {
+      "lanternhold-v1-17/fact/charter": {
+        "method": "role study",
+        "practice": 1,
+        "speaker": "Rowan",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/map-margin": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Theo",
+        "event": "e8"
+      },
+      "lanternhold-v1-17/fact/cistern": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Inez",
+        "event": "e14"
+      },
+      "lanternhold-v1-17/fact/postern": {
+        "method": "heard disclosure",
+        "practice": 3,
+        "speaker": "Mira",
+        "event": "e10"
+      },
+      "lanternhold-v1-17/fact/gate-light": {
+        "method": "heard disclosure",
+        "practice": 25,
+        "speaker": "Theo",
+        "event": "e2"
+      },
+      "lanternhold-v1-17/fact/map-forge": {
+        "method": "heard disclosure",
+        "practice": 46,
+        "speaker": "Mira",
+        "event": "e13"
+      }
+    },
+    {
+      "lanternhold-v1-17/fact/cistern": {
+        "method": "role study",
+        "practice": 1,
+        "speaker": "Inez",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/charter": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Rowan",
+        "event": "e5"
+      },
+      "lanternhold-v1-17/fact/map-margin": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Theo",
+        "event": "e8"
+      },
+      "lanternhold-v1-17/fact/postern": {
+        "method": "heard disclosure",
+        "practice": 3,
+        "speaker": "Mira",
+        "event": "e10"
+      },
+      "lanternhold-v1-17/fact/gate-light": {
+        "method": "heard disclosure",
+        "practice": 25,
+        "speaker": "Theo",
+        "event": "e2"
+      },
+      "lanternhold-v1-17/fact/map-forge": {
+        "method": "heard disclosure",
+        "practice": 46,
+        "speaker": "Mira",
+        "event": "e13"
+      }
+    },
+    {
+      "lanternhold-v1-17/fact/gate-light": {
+        "method": "role study",
+        "practice": 1,
+        "speaker": "Theo",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/map-margin": {
+        "method": "role study",
+        "practice": 2,
+        "speaker": "Theo",
+        "event": null
+      },
+      "lanternhold-v1-17/fact/charter": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Rowan",
+        "event": "e5"
+      },
+      "lanternhold-v1-17/fact/cistern": {
+        "method": "heard disclosure",
+        "practice": 2,
+        "speaker": "Inez",
+        "event": "e14"
+      },
+      "lanternhold-v1-17/fact/postern": {
+        "method": "heard disclosure",
+        "practice": 3,
+        "speaker": "Mira",
+        "event": "e10"
+      },
+      "lanternhold-v1-17/fact/map-forge": {
+        "method": "heard disclosure",
+        "practice": 46,
+        "speaker": "Mira",
+        "event": "e13"
+      }
+    }
+  ]
+}

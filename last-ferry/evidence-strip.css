@@ -1,0 +1,79 @@
+/* Interactive SVG Honest Evidence & Ablation Strip (driven live from study_summary.json).
+ * Inherits simoneresearch.com light/dark tokens; zero text-transform uppercase; zero inline styles.
+ */
+.ev-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.ev-card {
+  border: 1px solid var(--border, var(--line, #c2cfd9));
+  border-radius: 7px;
+  padding: 13px 14px;
+  background: var(--surface, var(--card, #ffffff));
+  min-width: 0;
+}
+
+.ev-card h3 {
+  margin: 0 0 4px;
+  font: 600 15px/1.25 var(--sans, system-ui, sans-serif);
+  color: var(--text-primary, var(--ink, #111820));
+}
+
+.ev-sub {
+  margin: 0 0 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-muted, var(--muted, #4b5865));
+}
+
+.ev-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ev-label {
+  fill: var(--text-secondary, var(--ink, #2d3843));
+  font: 500 11px/1 var(--sans, system-ui, sans-serif);
+}
+
+.ev-num {
+  fill: var(--text-primary, var(--ink, #111820));
+  font: 700 11px/1 var(--mono, ui-monospace, monospace);
+}
+
+.ev-track {
+  fill: var(--surface-subtle, #e6ecea);
+}
+
+.ev-bar-teal {
+  fill: var(--accent, #0f6255);
+}
+
+.ev-bar-warn {
+  fill: #b8682f;
+}
+
+.ev-bar-muted {
+  fill: var(--text-faint, #7c8b96);
+}
+
+.ev-rule {
+  stroke: var(--border, #c2cfd9);
+  stroke-width: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ev-bar-warn {
+    fill: #e3a35b;
+  }
+}
+
+@media (max-width: 900px) {
+  .ev-strip {
+    grid-template-columns: 1fr;
+  }
+}

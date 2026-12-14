@@ -1,0 +1,204 @@
+/* Illustrated Vector Exhibits for Lanternhold & Book Studio:
+ * - Silver-Map Table & Memory-Thread Engraving
+ * - Interactive 1,000-Rehearsal Causal Trajectory Curve
+ * - 35mm Caravel Projection Booth Cutaway (The Room on Track Two)
+ * 100% CSP-safe CSS @keyframes; zero text-transform uppercase; light/dark native.
+ */
+.lh-exhibit {
+  padding: 16px 22px 20px;
+}
+
+.lh-top-stage {
+  margin-top: 22px;
+}
+
+.lh-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.lh-bar p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted, var(--muted, #535d51));
+  max-width: 68ch;
+}
+
+.lh-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lh-btn {
+  border: 1px solid var(--border, var(--line, #c2cfd9));
+  border-radius: 5px;
+  background: var(--surface-subtle, var(--paper, #f0ede2));
+  color: var(--text-primary, var(--ink, #111820));
+  padding: 6px 11px;
+  font: 600 12px/1.2 var(--sans, system-ui, sans-serif);
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.lh-btn:hover {
+  border-color: var(--accent, var(--forest, #0f6255));
+}
+
+.lh-btn[aria-pressed="true"] {
+  background: var(--accent, var(--forest, #0f6255));
+  border-color: var(--accent, var(--forest, #0f6255));
+  color: #ffffff;
+}
+
+.lh-frame {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0b1915;
+  border: 1px solid var(--border, var(--line, #c2cfd9));
+}
+
+.lh-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lh-label {
+  fill: #a7c4bd;
+  font: 600 11px/1 var(--mono, ui-monospace, monospace);
+}
+
+.lh-sub {
+  fill: #7f9d95;
+  font: 500 10px/1 var(--mono, ui-monospace, monospace);
+}
+
+.lh-title {
+  fill: #f6efde;
+  font: 600 13px/1 var(--serif, Georgia, serif);
+}
+
+.lh-readout {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent, var(--forest, #0f6255));
+  background: var(--surface-subtle, var(--paper, #f5f2e8));
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary, var(--ink, #212d26));
+}
+
+.lh-readout strong {
+  color: var(--text-primary, var(--ink, #111820));
+}
+
+.lh-pill {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(15, 98, 85, 0.14);
+  color: var(--accent, var(--forest, #0f6255));
+  font: 600 11px/1.3 var(--mono, ui-monospace, monospace);
+}
+
+/* Vector Animations */
+@keyframes lhDashFlow {
+  from { stroke-dashoffset: 40; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes lhReelSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes lhBeamFlicker {
+  0%, 100% { opacity: 0.34; }
+  45% { opacity: 0.44; }
+  52% { opacity: 0.28; }
+  78% { opacity: 0.42; }
+}
+
+@keyframes lhTapPulse {
+  0% { transform: scale(0.5); opacity: 0.92; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@keyframes lhRoadGlow {
+  0%, 100% { opacity: 0.78; }
+  50% { opacity: 1; }
+}
+
+.lh-flow {
+  animation: lhDashFlow 1.8s linear 1 forwards;
+}
+
+.lh-reel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: lhReelSpin 6.5s linear 1 forwards;
+}
+
+.lh-beam {
+  animation: lhBeamFlicker 3.2s ease-in-out 1 forwards;
+}
+
+.lh-tap-1 { transform-box: fill-box; transform-origin: center; animation: lhTapPulse 2.1s ease-out 1 forwards; }
+.lh-tap-2 { transform-box: fill-box; transform-origin: center; animation: lhTapPulse 2.1s ease-out 0.7s 1 forwards; }
+.lh-tap-3 { transform-box: fill-box; transform-origin: center; animation: lhTapPulse 2.1s ease-out 1.4s 1 forwards; }
+.lh-road-lit { animation: lhRoadGlow 2.8s ease-in-out 1 forwards; }
+
+.lh-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms ease;
+}
+
+.lh-shown {
+  opacity: 1;
+  transition: opacity 260ms ease;
+}
+
+.curve-dot {
+  cursor: pointer;
+  transition: r 140ms ease;
+}
+
+.curve-dot:focus-visible {
+  stroke: #f5ce7d;
+  stroke-width: 3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lh-btn[aria-pressed="true"] {
+    color: #0c1116;
+  }
+  .lh-readout {
+    background: var(--surface-subtle, #17202b);
+  }
+  .lh-pill {
+    background: rgba(82, 219, 184, 0.16);
+    color: #52dbb8;
+  }
+}
+
+@media (max-width: 700px) {
+  .lh-exhibit {
+    padding-inline: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lh-flow, .lh-reel, .lh-beam, .lh-tap-1, .lh-tap-2, .lh-tap-3, .lh-road-lit {
+    animation: none !important;
+  }
+  .lh-motion-bead {
+    display: none;
+  }
+}

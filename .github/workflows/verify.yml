@@ -1,0 +1,62 @@
+name: Verify Lanternhold
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Replay and tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+      PYGAME_HIDE_SUPPORT_PROMPT: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11'
+      - name: Install the viewer test dependency
+        run: python -m pip install -r requirements-test.txt
+      - name: Test the ferry simulator and director
+        working-directory: last-ferry
+        run: node --test
+      - name: Verify 100 archived ferry variants
+        working-directory: last-ferry
+        run: node run-variants.cjs --check
+      - name: Replay the 23:35 checkpoint after restart
+        working-directory: last-ferry
+        run: node silas-fork.cjs verify
+      - name: Check the browser entry point and fantasy API
+        working-directory: last-ferry
+        run: python -B -m unittest test_server
+      - name: Test the ensemble and research lab
+        working-directory: social-deduction-lab
+        run: python -B -m unittest discover -q
+      - name: Verify the archived 1,000-rehearsal cast
+        working-directory: social-deduction-lab
+        run: python -B fantasy_study.py --verify
+      - name: Replay the matched silver-map director experiment
+        working-directory: social-deduction-lab
+        run: python -B leaf_nudge_study.py --verify
+      - name: Verify deterministic static web fixtures, fluid-seal behavioral check, and strict CSP/privacy audit
+        working-directory: social-deduction-lab
+        run: |
+          python -B export_static_site_bundle.py --verify
+          python -B audit_static_web.py
+          python -B fluid_seal_adapter.py --verify

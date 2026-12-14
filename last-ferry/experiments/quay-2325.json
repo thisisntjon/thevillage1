@@ -1,0 +1,493 @@
+{
+  "checkpointId": "6a6ee7bba14bd6e7b07a31eb0e865fd669c1958e35eb0e7a2ea73ccdb713e10c",
+  "formatVersion": 2,
+  "scenario": "bracken-quay/v1",
+  "rulesHash": "74b67d6ec926e74934d44fe7da0aa2e34fbcd802c0b0892a86370ddbf640623e",
+  "worldHash": "b5cc879366361aed65ab7eff45dac2067577a67a1f8fd284a61ae0268e1ac589",
+  "prefixHash": "ee8cecd69f43f109c3b08bd43d6bbc6370bc06afaa7ba5abb6cf27b3be209dfd",
+  "completedSlot": 5,
+  "nextSlot": 6,
+  "nextActorId": "silas",
+  "session": {
+    "question": "What part of a duty will someone trust another traveler to carry?",
+    "observers": [
+      {
+        "id": "loader",
+        "location": "loading-shed"
+      }
+    ],
+    "state": {
+      "seed": "dm-dev-07",
+      "beat": 5,
+      "maxBeats": 12,
+      "clock": "23:25",
+      "ended": false,
+      "remainingNudges": 2,
+      "seats": 3,
+      "cast": [
+        {
+          "id": "mara",
+          "name": "Mara Voss",
+          "role": "Town doctor",
+          "goal": "Reach the fever ward with its last box of medicine.",
+          "loyalty": "June kept the ward's pump running through last winter.",
+          "location": "Bracken Quay",
+          "seat": false,
+          "memory": [
+            "The ward used its last dose this afternoon. The empty bottle is in my pocket.",
+            "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+            "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+            "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+            "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+            "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”"
+          ],
+          "heard": [
+            "june",
+            "silas",
+            "eli"
+          ],
+          "spoke": true,
+          "committed": false,
+          "pauses": 0,
+          "traits": {
+            "empathy": 2,
+            "anxiety": 54,
+            "resolve": 20,
+            "humor": 3
+          }
+        },
+        {
+          "id": "eli",
+          "name": "Eli Reed",
+          "role": "Courier",
+          "goal": "Get a witness's signed statement to the morning hearing.",
+          "loyalty": "Silas once vouched for him when a delivery went missing.",
+          "location": "Bracken Quay",
+          "seat": false,
+          "memory": [
+            "The witness is leaving on the dawn train. This envelope is the only signed copy.",
+            "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+            "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+            "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+            "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+            "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”"
+          ],
+          "heard": [
+            "june",
+            "silas",
+            "mara"
+          ],
+          "spoke": true,
+          "committed": false,
+          "pauses": 0,
+          "traits": {
+            "empathy": 4,
+            "anxiety": 72,
+            "resolve": 6,
+            "humor": 95
+          }
+        },
+        {
+          "id": "june",
+          "name": "June Vale",
+          "role": "Ferry mechanic",
+          "goal": "Bring a replacement pin to the failing pump on the east bank.",
+          "loyalty": "Mara sat beside her father through a long night at the ward.",
+          "location": "Ferry deck",
+          "seat": true,
+          "memory": [
+            "I heard the east-bank pump slip twice today. The cottages below it are still occupied.",
+            "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+            "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+            "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+            "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+            "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”"
+          ],
+          "heard": [
+            "silas",
+            "eli",
+            "mara"
+          ],
+          "spoke": true,
+          "committed": false,
+          "pauses": 0,
+          "traits": {
+            "empathy": 77,
+            "anxiety": 92,
+            "resolve": 63,
+            "humor": 39
+          }
+        },
+        {
+          "id": "silas",
+          "name": "Silas Ward",
+          "role": "Harbor clerk",
+          "goal": "Unlock the east-bank relief store before the breakfast queue forms.",
+          "loyalty": "Eli carried his father's letters for a year without charging a penny.",
+          "location": "Bracken Quay",
+          "seat": false,
+          "memory": [
+            "The spare relief-store key snapped this morning. Mine is the only one that turns.",
+            "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+            "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+            "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+            "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+            "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”"
+          ],
+          "heard": [
+            "june",
+            "eli",
+            "mara"
+          ],
+          "spoke": true,
+          "committed": false,
+          "pauses": 0,
+          "traits": {
+            "empathy": 53,
+            "anxiety": 21,
+            "resolve": 34,
+            "humor": 57
+          }
+        }
+      ],
+      "order": [
+        "june",
+        "silas",
+        "eli",
+        "mara"
+      ],
+      "ending": null,
+      "usedNudges": [],
+      "reservations": {},
+      "lookout": null,
+      "parcels": {
+        "mara": "mara",
+        "eli": "eli",
+        "june": "june",
+        "silas": "silas"
+      },
+      "log": [
+        {
+          "beat": 0,
+          "clock": "23:00",
+          "actor": "Skipper",
+          "kind": "opening",
+          "text": "The skipper drops the gangplank at Bracken Quay. Four travelers stand under the boarding lamp. Three passenger places remain. At midnight, the last ferry casts off."
+        },
+        {
+          "beat": 1,
+          "clock": "23:05",
+          "actor": "June Vale",
+          "text": "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+          "kind": "speak",
+          "actorId": "june",
+          "actionId": "speak",
+          "spoken": true,
+          "dialogue": "A pin this small can stop a pump that big. Try explaining the invoice.",
+          "humor": true,
+          "humorTopic": null,
+          "callback": false,
+          "callbackToBeat": null
+        },
+        {
+          "beat": 2,
+          "clock": "23:10",
+          "actor": "Silas Ward",
+          "text": "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+          "kind": "speak",
+          "actorId": "silas",
+          "actionId": "speak",
+          "spoken": true,
+          "dialogue": "These used to make a pair. Unless the good one crosses, the flour stays locked up.",
+          "humor": false,
+          "humorTopic": null,
+          "callback": false,
+          "callbackToBeat": null
+        },
+        {
+          "beat": 3,
+          "clock": "23:15",
+          "actor": "Eli Reed",
+          "text": "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+          "kind": "speak",
+          "actorId": "eli",
+          "actionId": "speak",
+          "spoken": true,
+          "dialogue": "For a piece of paper that can't swim, this one has a very important appointment.",
+          "humor": true,
+          "humorTopic": null,
+          "callback": false,
+          "callbackToBeat": null
+        },
+        {
+          "beat": 4,
+          "clock": "23:20",
+          "actor": "Mara Voss",
+          "text": "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+          "kind": "speak",
+          "actorId": "mara",
+          "actionId": "speak",
+          "spoken": true,
+          "dialogue": "That's what's left at the fever ward. My box has to cross tonight.",
+          "humor": false,
+          "humorTopic": null,
+          "callback": false,
+          "callbackToBeat": null
+        },
+        {
+          "beat": 5,
+          "clock": "23:25",
+          "actor": "June Vale",
+          "text": "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”",
+          "kind": "board",
+          "actorId": "june",
+          "actionId": "board",
+          "spoken": true,
+          "dialogue": "That squeak is the plank. It'll hold. It just likes to announce its work.",
+          "humor": true,
+          "humorTopic": "squeak",
+          "callback": false,
+          "callbackToBeat": null
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "2d32682fc01ad1f48045d88b61c7324dc21f546bbe1752ee05e342b0d6e053fc",
+        "slot": 0,
+        "clock": "23:00",
+        "kind": "opening",
+        "text": "The skipper drops the gangplank at Bracken Quay. Four travelers stand under the boarding lamp. Three passenger places remain. At midnight, the last ferry casts off.",
+        "actorId": "skipper",
+        "actionId": null,
+        "effects": [
+          {
+            "type": "gangplank-opened",
+            "seats": 3
+          }
+        ],
+        "heard": null,
+        "humorTopic": null,
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ]
+      },
+      {
+        "id": "d371cfea6a63ed417b6737f36da624aa23d8d6ec64930619c5f5c30f9dc1098f",
+        "slot": 1,
+        "clock": "23:05",
+        "kind": "speak",
+        "text": "June shows the others the spare pin and tells them about the failing pump above the occupied cottages. June says, “A pin this small can stop a pump that big. Try explaining the invoice.”",
+        "actorId": "june",
+        "actionId": "speak",
+        "effects": [],
+        "heard": {
+          "speakerId": "june",
+          "quote": "A pin this small can stop a pump that big. Try explaining the invoice.",
+          "report": {
+            "factId": "pump-failing",
+            "text": "The east-bank pump has slipped twice above occupied cottages."
+          }
+        },
+        "humorTopic": null,
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ]
+      },
+      {
+        "id": "5f513ba543d99ca3f7470aa41a9184e1cc83631fcbadb8ea7dd16db99c184caf",
+        "slot": 2,
+        "clock": "23:10",
+        "kind": "speak",
+        "text": "Silas produces a key and half of another. “These used to make a pair. Unless the good one crosses, the flour stays locked up.”",
+        "actorId": "silas",
+        "actionId": "speak",
+        "effects": [],
+        "heard": {
+          "speakerId": "silas",
+          "quote": "These used to make a pair. Unless the good one crosses, the flour stays locked up.",
+          "report": {
+            "factId": "broken-spare-key",
+            "text": "The spare relief-store key is broken and only the good one opens the store."
+          }
+        },
+        "humorTopic": null,
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ]
+      },
+      {
+        "id": "035e5696cdb2f36de9b5e220935a8d6e8c2b0487803beb8cde6a8d8ff8ce0352",
+        "slot": 3,
+        "clock": "23:15",
+        "kind": "speak",
+        "text": "Eli holds up the sealed statement and explains that the only witness will be on the dawn train. Eli says, “For a piece of paper that can't swim, this one has a very important appointment.”",
+        "actorId": "eli",
+        "actionId": "speak",
+        "effects": [],
+        "heard": {
+          "speakerId": "eli",
+          "quote": "For a piece of paper that can't swim, this one has a very important appointment.",
+          "report": {
+            "factId": "witness-on-dawn-train",
+            "text": "The witness leaves on the dawn train and the sealed statement is the only signed copy."
+          }
+        },
+        "humorTopic": null,
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ]
+      },
+      {
+        "id": "33ef693b63de43649d5112f91203c574f325402b8bea6717b621a82349dc6b54",
+        "slot": 4,
+        "clock": "23:20",
+        "kind": "speak",
+        "text": "Mara sets an empty bottle on the gangplank. “That's what's left at the fever ward. My box has to cross tonight.”",
+        "actorId": "mara",
+        "actionId": "speak",
+        "effects": [],
+        "heard": {
+          "speakerId": "mara",
+          "quote": "That's what's left at the fever ward. My box has to cross tonight.",
+          "report": {
+            "factId": "ward-out-of-medicine",
+            "text": "The fever ward used its last dose this afternoon."
+          }
+        },
+        "humorTopic": null,
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ]
+      },
+      {
+        "id": "a338e31d9f5c597bb2753a996cec3ff86994170753cd7639192cd315afaab26d",
+        "slot": 5,
+        "clock": "23:25",
+        "kind": "board",
+        "text": "June tests the plank with her heel and climbs onto the deck. June says, “That squeak is the plank. It'll hold. It just likes to announce its work.”",
+        "actorId": "june",
+        "actionId": "board",
+        "effects": [
+          {
+            "type": "seat",
+            "travelerId": "june",
+            "from": false,
+            "to": true
+          }
+        ],
+        "heard": {
+          "speakerId": "june",
+          "quote": "That squeak is the plank. It'll hold. It just likes to announce its work.",
+          "report": null
+        },
+        "humorTopic": "squeak",
+        "callbackToId": null,
+        "seenBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas"
+        ],
+        "heardBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ],
+        "witnessedBy": [
+          "mara",
+          "eli",
+          "june",
+          "silas",
+          "loader"
+        ]
+      }
+    ],
+    "branchId": "3cc281dbe8443e092db6ffb0345c708618d6736ba054a6f7f1154550a8c7e635"
+  }
+}
