@@ -1,12 +1,12 @@
 # Third-Party Notices, Licensing, and Asset Audit
 
-**Audit date:** 2026-12-12  
+**Audit date:** 2026-12-15  
 **Scope:** `thisisntjon/thevillage1` (Lanternhold & Book Studio)
 
 ## 1. Repository License Status
 
 - **Root `LICENSE` file:** Committed at repository root under standard SPDX **MIT** (`Copyright (c) 2026 Jonathan Simone`).
-- **Hard privacy hold:** `/book-projects/` is excluded via `.gitignore` and contains private autobiographical manuscript files, notes, and studies. Nothing from `/book-projects/` may be committed, published, or referenced in static web exports or receipts.
+- **Local workspace boundary:** `/book-projects/` is excluded via `.gitignore` and reserved for local untracked user manuscripts and drafts. Nothing from `/book-projects/` is tracked in git, published, or referenced in static web exports or receipts.
 
 ## 2. Runtime and Optional Dependencies
 
@@ -36,7 +36,7 @@ All shipped static web hero backgrounds use original, CSP-safe SVG illustrations
 
 ### Removed Legacy AI-Generated `.webp` Assets
 
-The four prototyping `.webp` assets (`last-ferry/harbor.webp`, `last-ferry/fantasy-quay.webp`, `social-deduction-lab/story_art/ferry.webp`, `social-deduction-lab/story_art/funeral.webp`) had undocumented generator licensing (`LICENSE UNKNOWN`) and were **deleted from `HEAD`** on 2026-12-11 (1.65 MB removed). `last-ferry/` now uses original SVG heroes (`harbor-hero.svg`, `lanternhold-hero.svg`) and `social-deduction-lab/story_theatre.html` uses pure CSS gradients.
+The four prototyping `.webp` assets (`last-ferry/harbor.webp`, `last-ferry/fantasy-quay.webp`, `social-deduction-lab/story_art/ferry.webp`, `social-deduction-lab/story_art/funeral.webp`) had undocumented generator licensing (`LICENSE UNKNOWN`) and were **purged from the clean-history `v1.0.0` release** (`0` `.webp` blobs across all reachable commits; 1.65 MB removed). `last-ferry/` uses original SVG heroes (`harbor-hero.svg`, `lanternhold-hero.svg`) and `social-deduction-lab/story_theatre.html` uses pure CSS gradients.
 
 ### Code-Generated Research Plots and Replays (Local Study Artifacts)
 

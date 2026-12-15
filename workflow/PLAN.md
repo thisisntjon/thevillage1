@@ -1,12 +1,12 @@
 # Lanternhold & Book Studio Upgrade Plan (living document)
 
 Format: phased-investigation-workflow (`$phased`). Triage depth: **Standard** — multi-component deterministic sim + shared browser widget + cross-lane coordination, bounded to local repo during active site hold.
-Current stage: phase 3 — awaiting Jon approvals (HOLD_LOCAL / HOLD)
-Last updated: 2026-12-12
+Current stage: phase 3 (kill-gate paused after public v1.0.0 CI failure) — awaiting Jon go-ahead for v1.0.1 cross-OS fix + website PR
+Last updated: 2026-12-15
 
 ## Problem
 
-**Problem:** Although `/sim/lanternhold/` (`PR #742`) and shared `BlindBallot.astro` are live and CI-green, four structural gaps limit Lanternhold's external scientific and portfolio value: (1) `0` human reader ballots exist and `BlindBallot.astro` lacks client-side WebCrypto verification and a strict zero-PII copyable receipt + tally pipeline; (2) `thisisntjon/thevillage1` is still private and `11` commits behind on GitHub (blocking `BIZ` grant citations) with a live `thevillage1` homonym collision against `BOOKSIM-01`; (3) `29/42` verified CSP-clean browser exhibits (playable *The Last Ferry*, Quay Cutaway/Silas Split, 100-Crossing Constellation) remain unmounted; and (4) tabular rehearsal still suffers `32/32` held-out ferry collapse and a `101`-line template ceiling.
+**Problem:** Although `/sim/lanternhold/` (`PR #742`) and shared `BlindBallot.astro` are live and `thisisntjon/thevillage1` (`v1.0.0`, `0d29575`) is now public under SPDX MIT, four concrete gaps block full MVP closure and downstream scientific value: (1) hosted GitHub Actions `Verify Lanternhold` (`49193588442`, `49193591241`) is currently RED on both `windows-latest` (`6` files) and `ubuntu-latest` (`12` files) due to local CRLF working-tree drift on `results/*.json` and cross-OS `libm` ULP drift in `practice.policyDigest`; (2) live `simoneresearch.com/sim/lanternhold/` still serves the pre-WebCrypto `blind-ballot-widget.js` (`11,326 B`), has `0` links to `github.com/thisisntjon/thevillage1`, and does not yet mount the `29` ready Ferry / Quay Cutaway / Silas Fork / 100-Crossings exhibits (`/ferry/` and `/crossings/` return 404); (3) `0` human reader ballots have been collected via the new `blind-ballot-receipt.v1` + `ballot_tally.py` pipeline; and (4) tabular rehearsal still suffers `32/32` held-out ferry collapse and a `101`-line template ceiling.
 **Why now:** Team harvest check-ins (`thisisntjon/phone#2`) exposed the imminent `BOOKSIM-01` GitHub naming collision, revealed that `VIL` (`thevillage2`) independently reproduced held-out DM policy collapse (`80/80` vs our `32/32`), and showed exact reusable patterns (`HEAR`'s strict playtest gate, `BOOKSIM-01`'s WebCrypto SHA-256 verification, `FLUID-A12`'s `fluid-seal`, `PROG-01`'s `ssr-verify`) that we can prepare locally now without disturbing active Lanes 1–2.
 **Original hypothesis:** Turning the cross-team observations into a disciplined 4-phase plan — starting immediately with locally unblocked verifiable ballot receipts, WebCrypto checks, offline tallying, and `PORTFOLIO.md` in Phase 1 while cleanly gating pushes, site mounts, and new compute runs in Phases 2–4 — maximizes scientific and portfolio ROI with zero overlap or hold violations.
 
@@ -58,14 +58,14 @@ Bring *Lanternhold & Book Studio* (`thisisntjon/thevillage1` + `/sim/lanternhold
   Status: verified (2026-12-12; `social-deduction-lab/CROSS-ENGINE-DM-COLLAPSE.md` committed with `0` local paths and `0` repo coupling)
   | Affects: Phase 2
 
-- Assumption: A6 — Clean-mirror/history scrub of commit `e4ab6bd` removes all `4` `.webp` blobs while keeping all `225` Python + `22` Node tests and `verify.yml` green on Ubuntu + Windows.
-  Source: research (`git log --all --stat -- '*.webp'`)
-  Status: holding (2026-12-12; gated on Jon push approval)
+- Assumption: A6 — Clean-mirror/history scrub of commit `e4ab6bd` removes all `4` `.webp` blobs while keeping all `233` Python + `24` Node tests and `verify.yml` green on Ubuntu + Windows.
+  Source: research (`git log --all --stat -- '*.webp'`, GitHub Actions `49193588442`)
+  Status: partially refuted / fix identified (2026-12-14; clean MIT `0d29575` / `v1.0.0` pushed public with `0` `.webp` blobs and `0` private files, but hosted CI failed Step 10 on CRLF `results/*.json` hashes + cross-OS `libm` ULP drift in `practice.policyDigest`; zero-weakening fix designed using LF checkout + saved `lanternhold-1000-cast.json` checkpoint)
   | Affects: Phase 3
 
-- Assumption: A7 — Dedicated Wave-2B subroutes keep the remaining `29` static Ferry/Quay/Silas/100-Crossings assets well under `72,000 B` HTML+CSS and `8,600 B` gz initial JS.
-  Source: research (`audit_static_web.py`: Ferry `31,604 B`, Emotions-100 `14,674 B`, loader `1,014 B` gz)
-  Status: verified by investigation (2026-12-12)
+- Assumption: A7 — Dedicated Wave-2B subroutes keep the remaining `29` static Ferry/Quay/Silas/100-Crossings assets well under `72,000 B` HTML+CSS, `8,600 B` gz initial JS, and `0` `public-date-policy.mjs` clock-time violations.
+  Source: research (`audit_static_web.py`: Ferry `31,604 B`, Emotions-100 `14,674 B`, loader `1,014 B` gz; `simoneresearch` `scripts/checks/public-date-policy.mjs`)
+  Status: refined by investigation (2026-12-14; site worktree must rebase onto `simoneresearch` `main >= a7fec60a`, and site-mounted Ferry/Emotions/Silas static HTML/JSON must represent in-world harbor beats without raw `HH:MM` tokens so `public-date-policy.mjs` passes with zero weakening)
   | Affects: Phase 3
 
 - Assumption: A8 — Bounded policy saturation / L2 regularization in `story_training.py:85-89` increases held-out ending entropy `> 0` bits across 8 unseen worlds without degrading `source-v1` factual precision.
@@ -109,9 +109,11 @@ Integrate Lanternhold with SSR's shared verification spine strictly inside `this
 **Produces:** `fluid_seal_adapter.py`, `test_fluid_seal_adapter.py`, `last-ferry/static-data/{datapackage.json,SHA256SUMS.txt}`, `CROSS-ENGINE-DM-COLLAPSE.md`, `bitemporal_adapter.py`, `test_bitemporal_adapter.py`, updated `verify.yml` and `audit_static_web.py`.
 **Verifies:** Assumptions A4, A5; Success Criterion 4.
 
-### Phase 3 — Repo Disambiguation, Clean-History MIT Release & Wave-2B Web Scope  [status: pending]
-*(Gated on post-Lane-2 window and `[JON]` approvals.)* Disambiguate `PROG-04` (`thisisntjon/thevillage1`) vs separate local `BOOKSIM-01` on the ownership map; execute Jon-approved clean-history public MIT push (`0` `.webp` blobs in pushed history, normalized author metadata, `v1.0.0` tag, green Ubuntu+Windows `verify.yml`) to unblock grant citations; sync upgraded `blind-ballot-widget.{js,css}` to `simoneresearch/public/sim/shared/` and execute Jon's Wave-2B decision on the `29` unmounted Ferry/Quay/Silas/100-Crossings exhibits; archive stale non-git sibling directories.
-**Produces:** Public MIT GitHub release + green hosted CI, disambiguated ownership map, updated live `BlindBallot.astro` asset, settled Wave-2B routes.
+### Phase 3 — Clean-History MIT Release, Cross-OS CI Green & Website Sync  [status: in_progress — kill-gate paused]
+1. **Done (2026-12-14):** Archived pre-rewrite refs to local backup bundle, built clean single-root MIT `main` @ `0d29575` (`262` files, `0` `.webp` objects, `0` private files, `0` local paths), tagged `v1.0.0`, pushed to `thisisntjon/thevillage1`, and flipped repo **PUBLIC** under Jon's `CLEAN_MIT_PUSH_AND_FLIP_PUBLIC` approval.
+2. **Kill-gate fix queued (awaiting Jon yes on `v1.0.1` vs. retag `v1.0.0`):** Normalize local `social-deduction-lab/results/*.json` working-tree line endings to LF matching `.gitattributes`, load frozen `results/lanternhold-1000-cast.json` in `fantasy_rehearsal._ready_cast(17, 1000)` (same cross-OS pattern as `fantasy_study.py --verify`) so `practice.policyDigest` is byte-identical across `glibc` and `ucrtbase`, re-export `last-ferry/static-data/`, and verify hosted `verify.yml` passes on **both** `ubuntu-latest` and `windows-latest`.
+3. **Website PR queued (after green CI):** Rebase isolated site worktree onto `simoneresearch` `main` (`>= a7fec60a`, zero locked shell files), sync upgraded WebCrypto `blind-ballot-widget.{js,css}` to `public/sim/shared/`, add the public `github.com/thisisntjon/thevillage1` link to `/sim/lanternhold/`, and mount `/sim/lanternhold/ferry/` and `/sim/lanternhold/crossings/` with LF-pinned `SHA256SUMS.txt` and clock-token-clean static JSON/HTML, passing full `npm.cmd run check` before opening ONE review PR (no merge/deploy).
+**Produces:** Green Ubuntu+Windows CI on public MIT `thisisntjon/thevillage1` (`v1.0.1` or retagged `v1.0.0`), synced live-ready WebCrypto `BlindBallot` + `/ferry/` + `/crossings/` PR on `simoneresearch`, and final `PROG-04` closeout receipt on active Today.
 **Verifies:** Assumptions A6, A7; Success Criterion 5.
 
 ### Phase 4 — Post-Hold Generalization Sweep & $0 Local-LLM Lexical Ceiling Ablation  [status: pending]
@@ -132,6 +134,12 @@ Integrate Lanternhold with SSR's shared verification spine strictly inside `this
 - **Verification:** `233/233` Python tests, `24/24` Node tests, `4/4` `test_server`, `100/100` ferry variants, `6/6` Silas replays, `64+32` `fantasy_study`, `64` `leaf_nudge` pairs, `21/21` `export_static_site_bundle.py --verify`, `fluid_seal_adapter.py --verify` (`PASS`, `3/3` knockouts killed), and `audit_static_web.py` (`PASS`, `0` CSP/privacy/local-path violations).
 - **Surprise / design note:** Neither `fluid_seal` nor `ssr_verify` is globally pip-installed on Roach, so matching their exact upstream contracts via zero-dependency stdlib modules preserved 100% offline CI portability; also in *The Room on Track Two*, Bess still shares `three-taps` with Kit on seed `0`, so bi-temporal eviction tests verify an authentic `book_snitch`-clear withheld-thimble branch instead.
 - **Carry-over / gates:** Both `HOLD_LOCAL` (clean-history MIT push) and `HOLD` (bounded CPU generalization sweep) were respected because `[CHOOSE]` brackets were unselected; Phase 3 and Phase 4 await explicit Jon go-ahead.
+
+### Phase 3 (Partial — Kill-Gate Pause) — 2026-12-14 / 2026-12-15
+- **Completed vs plan:** Archived prior local refs to a verified backup bundle, scrubbed remaining internal paths from tracked research notes, built single-root MIT `main` @ `0d29575` (`262` files, `277` git objects, `0` `.webp`, `0` private files, `0` secrets), passed all local pre-push checks (`233/233` Python, `24/24` Node, `4/4` server, `100` variants, `6` Silas replays, `64+32` `fantasy_study`, `64` `leaf_nudge`, `fluid-seal` 3/3, `audit_static_web.py` PASS), pushed `main` + `v1.0.0`, and flipped `thisisntjon/thevillage1` **PUBLIC**.
+- **Kill gate triggered:** GitHub Actions `Verify Lanternhold` failed Step 10 (`232/233` Python tests, `1` failure in `test_static_web_csp_routes_privacy_and_bundle_audit_passes`) on runs `49193588442` (`main`) and `49193591241` (`v1.0.0`): `6` files drifted on `windows-latest` and `12` on `ubuntu-latest`. Stopped immediately before editing `simoneresearch`.
+- **Root causes verified (read-only):** (1) `30` local working-tree text files (including `social-deduction-lab/results/*.json`) still had CRLF bytes despite `.gitattributes` `i/lf`, so `export_static_site_bundle.py` embedded CRLF SHA-256 hashes; (2) `fantasy_rehearsal.py:190` hashed live 1,000-rehearsal float weights (`practice.policyDigest`) which drift by ~1 ULP between `glibc` and `ucrtbase` `tanh`/`exp` (while story transcripts/endings matched identically, verified by `fresh-vs-rehearsed-blind-ballot.json` passing on Ubuntu).
+- **Carry-over / gates:** Zero test weakening; waiting on Jon's go-ahead for `v1.0.1` (recommended forward commit) vs. retagging `v1.0.0`, followed by rebasing the clean site worktree onto `simoneresearch` `main @ a7fec60a` for the website review PR.
 
 ## Research
 

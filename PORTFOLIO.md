@@ -1,9 +1,10 @@
 # PORTFOLIO.md — Lanternhold & Book Studio (`thisisntjon/thevillage1`)
 
 **Project ID:** `PROG-04` (`05-lanternhold`, Wave 2, Pillar 3)  
-**License:** SPDX `MIT` (`LICENSE`, `THIRD_PARTY_NOTICES.md`)  
-**Live Exhibit:** `https://simoneresearch.com/sim/lanternhold/` (`PR #742`, `13` LF SHA-256 assets + shared `BlindBallot.astro`)  
-**Last Updated:** `2026-12-12`
+**Repository:** `https://github.com/thisisntjon/thevillage1` (**PUBLIC**, SPDX `MIT`, `main @ 0d29575`, tag `v1.0.0`)  
+**Hosted CI Status:** **RED on `v1.0.0`** (`49193588442` / `49193591241`, `232/233` Python pass; cross-OS CRLF + `policyDigest` ULP fix identified, awaiting `v1.0.1` approval)  
+**Live Exhibit:** `https://simoneresearch.com/sim/lanternhold/` (`PR #742`, `13` LF SHA-256 assets + shared `BlindBallot.astro`; WebCrypto ballot upgrade, GitHub repo link, and `/ferry/` + `/crossings/` subroutes pending Step 2 PR)  
+**Last Updated:** `2026-12-15`
 
 > **Identity & Homonym Notice:** This repository (`thisisntjon/thevillage1`) is the **Python 3.11 + Node 22 Lanternhold, The Last Ferry, Night Ledger & Book Studio** testbed. Do not confuse it with sister Godot repos `thisisntjon/thevillage2` (*The Village 3D*, `VIL-069`), `thisisntjon/thevillage3` (*Hearsay*, `HEAR-01`), or the separate local Godot/MoE `BOOKSIM-01` project. Any untracked local private manuscript workspace stays strictly excluded via `.gitignore` (`0` tracked files, `0` public fixture mentions).
 
@@ -60,7 +61,8 @@ python -B fluid_seal_adapter.py --verify
 
 ## 4. Hard Engineering & Privacy Invariants
 
-1. **Zero Private-Manuscript Leakage:** Local untracked private drafts stay excluded in `.gitignore` (`git ls-files book-projects` must stay empty; `audit_static_web.py` hard-fails on any tracked private file or mention).
+1. **Zero Private-Manuscript Leakage:** Local untracked user drafts stay excluded in `.gitignore` (`git ls-files book-projects` must stay empty; `audit_static_web.py` hard-fails on any tracked private file or static-bundle mention).
 2. **Strict Static CSP:** Shipped web files enforce `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'` with `0` inline `<script>`/`<style>`, `0` `.style` mutations, `0` external URLs, `0` `text-transform: uppercase`, `0` em dashes, and date-only (`YYYY-MM-DD`) receipts.
-3. **Zero Unlicensed Rasters:** All 4 legacy `.webp` files are deleted from `HEAD` (`legacy_webp_count = 0`); hero art uses original CSP-safe SVGs (`harbor-hero.svg`, `lanternhold-hero.svg`).
+3. **Zero Unlicensed Rasters:** All 4 legacy `.webp` files are purged from clean-history `main` (`0` `.webp` objects across all reachable commits, `legacy_webp_count = 0`); hero art uses original CSP-safe SVGs (`harbor-hero.svg`, `lanternhold-hero.svg`).
 4. **No Public API Proxy:** `last-ferry/server.py` stays localhost-only (`127.0.0.1`) and is never shipped in `astro-pack-manifest.json`.
+5. **Local Quality Gate Counts (on `0d29575`):** `233` Python unit tests, `24` Node tests, `4` localhost server tests, `100` ferry variants, `6` fresh-process Silas replays, `64+32` `fantasy_study`, `64` matched `leaf_nudge` pairs, `21/21` deterministic static bundle files (`datapackage.json` + `SHA256SUMS.txt`), `3/3` `fluid-seal` knockouts, and `audit_static_web.py` PASS. Hosted Linux+Windows CI currently fails `1/233` Python tests due to local CRLF hashes in `results/*.json` and `libm` ULP float drift in `practice.policyDigest` (zero-weakening fix planned in `workflow/PLAN.md` Phase 3).

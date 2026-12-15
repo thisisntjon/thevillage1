@@ -1,8 +1,9 @@
 # Astro Drop-In Integration Pack for `/sim/lanternhold/`
 
-**Date:** 2026-12-12  
+**Date:** 2026-12-15  
 **Target route:** `/sim/lanternhold/` (Wave 2, Pillar 3: Deterministic & Epistemic Simulation + Verified Memory)  
-**Source repo:** `thisisntjon/thevillage1` (`MIT` license, `THIRD_PARTY_NOTICES.md`)
+**Source repo:** `https://github.com/thisisntjon/thevillage1` (public `MIT` license, `v1.0.0` @ `0d29575`, `THIRD_PARTY_NOTICES.md`)  
+**Current live mount:** `13` core assets live on `simoneresearch.com/sim/lanternhold/` (`PR #742`); upgraded WebCrypto `blind-ballot-widget.{js,css}` and `29` playable Ferry / Quay Cutaway / Silas Fork / 100-Crossings assets are staged here for the Wave-2B subroute PR (`/sim/lanternhold/ferry/` and `/sim/lanternhold/crossings/`).
 
 ## 1. Public-Safe Asset Allowlist
 
@@ -22,8 +23,8 @@ Verified static CSP header:
    - **Silver-Map Council Table (`data-silver-map-stage`):** Toggles Fresh (0) vs Rehearsed (1,000) with an animated gold memory thread etching the second road and Rowan's shield-to-boots swap.
    - **1,000-Rehearsal Trajectory Curve (`data-rehearsal-curve`):** Interactive 9-milestone SVG chart (`static-data/lanternhold-curve.json`) highlighting the Rehearsal-200 `97/101` unique-line ceiling alongside score convergence.
    - **Book Studio 35mm Projection Booth Cutaway (`data-booth-cutaway`):** Animated spinning reels, flickering projector beam, 3 pulsing thimble-tap soundwaves, and downstairs floor barrier isolating Jo in *The Room on Track Two*.
-4. **Shared `blind-ballot.v1` Browser Widget with Wax-Seal Reveal (`blind-ballot-widget.js` + `blind-ballot-widget.css`):**
-   - Zero-dependency ES module serving both `lanternhold` (4-reply Silver-Map Readthrough, 2-arm Fresh vs Rehearsed) and `the-village` (`thevillage2`) ballots with an animated SVG wax-seal crack reveal and color-coded SHA-256 provenance bar.
+4. **Shared `blind-ballot.v1` Browser Widget with WebCrypto SHA-256 & Wax-Seal Reveal (`blind-ballot-widget.js` + `blind-ballot-widget.css`):**
+   - Zero-dependency ES module serving both `lanternhold` (4-reply Silver-Map Readthrough, 2-arm Fresh vs Rehearsed) and `the-village` (`thevillage2`) ballots with live WebCrypto SHA-256 fixture verification (plus pure-JS SHA-256 fallback), strict zero-PII copy/download `blind-ballot-receipt.v1` export (`ballot_tally.py` compatible), an animated SVG wax-seal crack reveal, and color-coded SHA-256 provenance bar.
 5. **Honest Evidence & Ablation SVG Strip (`evidence-strip.js` + `evidence-strip.css`):**
    - Driven live from `static-data/study_summary.json` (Night Ledger `134` vs `0` epistemic ablation, `101`-line ceiling, `215` legacy false-credit replies, `0/64` `leaf-v1` null effect, `32/32` held-out ferry collapse, and borrowed-lore causal funnel).
 6. **Lazy Loader (`ferry-loader.js`, `< 1.1 KB` gzip):**
@@ -42,7 +43,7 @@ All copy below obeys `ROUTES.md` Section 3 (date-only `2026-12-11`, zero clock t
 > **Lanternhold & Book Studio** (`2026-12-11`): Deterministic narrative-simulation testbed with live browser quay cutaway, epistemic sightline inspector, `blind-ballot.v1` reader readthroughs, and SHA-256 verified ablations (`134` vs `0` memory shifts, `252` borrowed-lore flips, `101`-line ceiling, `0/64` `leaf-v1` null result).
 
 ### `/evidence/` Ledger Entry
-> **Lanternhold & The Last Ferry (`2026-12-11`)**: Verified deterministic multi-agent simulation archive (`225` Python tests, `22` Node tests, `100` ferry variants, `6` fresh-process Silas checkpoint replays, `1,000` fantasy rehearsals). Reports positive causal ablations (`134` vs `0` Night Ledger memory shifts; `252` endings flipped by removing one borrowed fact) beside negative findings (`101` unique spoken lines, `215` false-credit replies, `0/64` `leaf-v1` DM changes, `32/32` held-out ferry collapse, `0` human ballots).
+> **Lanternhold & The Last Ferry (`2026-12-15`)**: Verified deterministic multi-agent simulation archive (`233` Python tests, `24` Node tests, `100` ferry variants, `6` fresh-process Silas checkpoint replays, `1,000` fantasy rehearsals, `21` `ssr-verify` static bundle files, `3/3` `fluid-seal` behavioral knockouts). Reports positive causal ablations (`134` vs `0` Night Ledger memory shifts; `252` endings flipped by removing one borrowed fact) beside negative findings (`101` unique spoken lines, `215` false-credit replies, `0/64` `leaf-v1` DM changes, `32/32` held-out ferry collapse, `0` human ballots).
 
 ### `/hire/` Proof Bullet
 > Built a zero-dependency deterministic narrative simulation and browser evaluation bench (`thisisntjon/thevillage1`, MIT) featuring strict epistemic isolation, cross-process SHA-256 checkpoint forking, CSP-clean interactive SVG cutaway instrumentation, and published negative controls (`0/64` DM nudge null effect, `32/32` transfer collapse).

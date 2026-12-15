@@ -1,6 +1,8 @@
-# Lanternhold Story Sandbox
+# Lanternhold Story Sandbox & Book Studio
 
-Lanternhold is a local fantasy story theatre. Four performers receive a three-act brief, private knowledge and competing obligations. Rehearsals teach them acting habits and facts about their world. You can switch between the fresh and practiced casts on the same scene and follow a choice back to the person who made it possible.
+**License:** MIT ([LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)) · **Live Exhibit:** [simoneresearch.com/sim/lanternhold/](https://simoneresearch.com/sim/lanternhold/) · **Portfolio Map:** [PORTFOLIO.md](PORTFOLIO.md)
+
+Lanternhold is a deterministic, zero-dependency narrative-simulation and ablation testbed (Python 3.11 + Node.js 22). Four performers receive a three-act brief, private knowledge, and competing obligations. Rehearsals teach them acting habits and facts about their world. You can switch between fresh (0) and practiced (1,000) casts on the same scene, inspect witness-scoped disclosures, vote blind with SHA-256 verifiable receipts, and inspect negative controls beside positive causal ablations.
 
 ## Stage a book
 
@@ -28,11 +30,15 @@ The readthrough holds Theo's question and Inez's delivery choice fixed. Compare 
 
 | Location | Contents |
 | --- | --- |
-| [last-ferry/](last-ferry/) | Browser rehearsal hall, local server, original Bracken Quay simulator and restartable director checkpoints |
-| [social-deduction-lab/](social-deduction-lab/) | The ensemble, world generator, rehearsal engine, Night Ledger research, tests and study runners |
-| [Master plan](last-ferry/LANTERNHOLD-MASTER-PLAN.md) | Product vision, milestones and the independent relationship with Neon's Living Village |
-| [1,000-rehearsal analysis](last-ferry/LANTERNHOLD-SWEEP.md) | Findings, methods, controls and links to the practice transcripts |
-| [Giving Theo the floor](last-ferry/LEAF-NUDGE.md) | A matched experiment with the silver-map director, including seed-by-seed outcomes |
+| [last-ferry/](last-ferry/) | Playable Bracken Quay simulator (`engine.js`), animated SVG cutaway (`quay-stage.js`), `100`-Crossing Constellation (`emotions-100.js`), Lanternhold visuals, shared `blind-ballot.v1` WebCrypto widget, strict-CSP static fixtures (`static-data/datapackage.json`), and localhost-only server (`server.py`) |
+| [social-deduction-lab/](social-deduction-lab/) | Ensemble rehearsal engine, Night Ledger ablation lab, Book Studio continuity & `book_snitch.py`, offline ballot tally (`ballot_tally.py`), `fluid-seal` behavioral adapter (`fluid_seal_adapter.py`), bi-temporal SQLite adapter (`bitemporal_adapter.py`), and static bundle exporter/auditor |
+| [PORTFOLIO.md](PORTFOLIO.md) | Fast onboarding map, pinned empirical record (positive ablations + negative findings), and engineering invariants |
+| [workflow/PLAN.md](workflow/PLAN.md) | Living phased plan, assumption registry (`A0`–`A9`), and current release/CI status |
+| [Cross-engine DM collapse note](social-deduction-lab/CROSS-ENGINE-DM-COLLAPSE.md) | Receipt-cited comparison of Lanternhold `32/32` held-out collapse + `0/64` `leaf-v1` null vs. `thevillage2` `T092` `80/80` holdout collapse |
+| [Astro integration pack](ASTRO-INTEGRATION-PACK.md) | Static allowlist, CSP header contract, and reusable Astro exhibit guide for `/sim/lanternhold/` |
+| [Master plan](last-ferry/LANTERNHOLD-MASTER-PLAN.md) | Product vision, milestones, and independent relationship with sibling Village projects |
+| [1,000-rehearsal analysis](last-ferry/LANTERNHOLD-SWEEP.md) | Findings, methods, controls, and links to practice transcripts |
+| [Giving Theo the floor](last-ferry/LEAF-NUDGE.md) | Matched `64`-pair silver-map director experiment (`0` changes across `64` pairs) |
 
 This repository is the development home for Lanternhold. Neon's Living Village and Story Foundry develop separately. The [historical integration investigation](last-ferry/LIVING-VILLAGE-INTEGRATION.md) records the earlier comparison.
 
@@ -51,6 +57,9 @@ cd ../social-deduction-lab
 python -B -m unittest discover -q
 python -B fantasy_study.py --verify
 python -B leaf_nudge_study.py --verify
+python -B export_static_site_bundle.py --verify
+python -B audit_static_web.py
+python -B fluid_seal_adapter.py --verify
 ```
 
-These checks validate the web entry point, the 100 archived ferry variants, the independent 23:35 Silas continuations, and the 64 fantasy plus 32 held-out ferry performances reconstructed from the saved ensemble. GitHub Actions runs them on Linux and Windows. [CI workflow](.github/workflows/verify.yml)
+These checks validate `24` Node tests, `100` archived ferry variants, `6` fresh-process Silas checkpoint replays, `4` localhost server checks, `233` Python unit tests (including `ballot_tally.py` and `bitemporal_adapter.py`), `64` fantasy + `32` held-out ferry replays, `64` matched `leaf-v1` pairs, `21` deterministic static bundle files (`datapackage.json` + `SHA256SUMS.txt`), strict CSP/privacy/license gates, and `3/3` `fluid-seal` behavioral knockouts. GitHub Actions runs the full matrix on Linux and Windows ([CI workflow](.github/workflows/verify.yml)).
