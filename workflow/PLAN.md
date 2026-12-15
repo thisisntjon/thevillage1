@@ -1,7 +1,7 @@
 # Lanternhold & Book Studio Upgrade Plan (living document)
 
 Format: phased-investigation-workflow (`$phased`). Triage depth: **Standard** — multi-component deterministic sim + shared browser widget + cross-lane coordination, bounded to local repo during active site hold.
-Current stage: phase 3 (kill-gate paused after public v1.0.0 CI failure) — awaiting Jon go-ahead for v1.0.1 cross-OS fix + website PR
+Current stage: archived / maintained at v1.0.1 (pivoted new modern NPC AI work to standalone Tomodachi Bill repo per Jon Option A)
 Last updated: 2026-12-15
 
 ## Problem
@@ -59,8 +59,8 @@ Bring *Lanternhold & Book Studio* (`thisisntjon/thevillage1` + `/sim/lanternhold
   | Affects: Phase 2
 
 - Assumption: A6 — Clean-mirror/history scrub of commit `e4ab6bd` removes all `4` `.webp` blobs while keeping all `233` Python + `24` Node tests and `verify.yml` green on Ubuntu + Windows.
-  Source: research (`git log --all --stat -- '*.webp'`, GitHub Actions `49193588442`)
-  Status: partially refuted / fix identified (2026-12-14; clean MIT `0d29575` / `v1.0.0` pushed public with `0` `.webp` blobs and `0` private files, but hosted CI failed Step 10 on CRLF `results/*.json` hashes + cross-OS `libm` ULP drift in `practice.policyDigest`; zero-weakening fix designed using LF checkout + saved `lanternhold-1000-cast.json` checkpoint)
+  Source: research (`git log --all --stat -- '*.webp'`, GitHub Actions `49193588442`, `v1.0.1` fix)
+  Status: verified locally & queued for v1.0.1 CI verification (2026-12-15; `0` `.webp` blobs, LF-normalized `results/*.json` hashes, and frozen `lanternhold-1000-cast.json` load in `fantasy_rehearsal._ready_cast(17, 1000)` eliminate both CRLF and `libm` ULP drift without weakening any test)
   | Affects: Phase 3
 
 - Assumption: A7 — Dedicated Wave-2B subroutes keep the remaining `29` static Ferry/Quay/Silas/100-Crossings assets well under `72,000 B` HTML+CSS, `8,600 B` gz initial JS, and `0` `public-date-policy.mjs` clock-time violations.

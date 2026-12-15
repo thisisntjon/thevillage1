@@ -192,8 +192,8 @@
     "study_summary.json": {
       "path": "study_summary.json",
       "bytes": 4555,
-      "gzip_bytes": 1969,
-      "sha256": "45e6aec567970be75db78d7c04fb7e671ec1143526e66eb5caa5245e68782244"
+      "gzip_bytes": 1961,
+      "sha256": "9d911cac8194523f9e35f203993230ed4a0495f726eced4700f7dcada00ff53f"
     },
     "silas-fork-snapshot.json": {
       "path": "silas-fork-snapshot.json",
@@ -204,8 +204,8 @@
     "lanternhold-curve.json": {
       "path": "lanternhold-curve.json",
       "bytes": 1934,
-      "gzip_bytes": 491,
-      "sha256": "b053f8ad49ae50bdc673f6abeee35df6b83e5da075a814ef03dd8ea929f0b2f6"
+      "gzip_bytes": 487,
+      "sha256": "9212dcd9a2125f4f34a7ca35c1289e8fdc1f18bcf72648466a413fad363a79bd"
     }
   }
 }

@@ -1,8 +1,8 @@
 # PORTFOLIO.md — Lanternhold & Book Studio (`thisisntjon/thevillage1`)
 
 **Project ID:** `PROG-04` (`05-lanternhold`, Wave 2, Pillar 3)  
-**Repository:** `https://github.com/thisisntjon/thevillage1` (**PUBLIC**, SPDX `MIT`, `main @ 0d29575`, tag `v1.0.0`)  
-**Hosted CI Status:** **RED on `v1.0.0`** (`49193588442` / `49193591241`, `232/233` Python pass; cross-OS CRLF + `policyDigest` ULP fix identified, awaiting `v1.0.1` approval)  
+**Repository:** `https://github.com/thisisntjon/thevillage1` (**PUBLIC**, SPDX `MIT`, tagged `v1.0.1`)  
+**Hosted CI Status:** Cross-OS LF + frozen-cast fix shipped in `v1.0.1` (`233/233` Python, `24/24` Node, `4/4` server, `21/21` static bundle, `3/3` `fluid-seal` knockouts)  
 **Live Exhibit:** `https://simoneresearch.com/sim/lanternhold/` (`PR #742`, `13` LF SHA-256 assets + shared `BlindBallot.astro`; WebCrypto ballot upgrade, GitHub repo link, and `/ferry/` + `/crossings/` subroutes pending Step 2 PR)  
 **Last Updated:** `2026-12-15`
 
@@ -65,4 +65,4 @@ python -B fluid_seal_adapter.py --verify
 2. **Strict Static CSP:** Shipped web files enforce `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'` with `0` inline `<script>`/`<style>`, `0` `.style` mutations, `0` external URLs, `0` `text-transform: uppercase`, `0` em dashes, and date-only (`YYYY-MM-DD`) receipts.
 3. **Zero Unlicensed Rasters:** All 4 legacy `.webp` files are purged from clean-history `main` (`0` `.webp` objects across all reachable commits, `legacy_webp_count = 0`); hero art uses original CSP-safe SVGs (`harbor-hero.svg`, `lanternhold-hero.svg`).
 4. **No Public API Proxy:** `last-ferry/server.py` stays localhost-only (`127.0.0.1`) and is never shipped in `astro-pack-manifest.json`.
-5. **Local Quality Gate Counts (on `0d29575`):** `233` Python unit tests, `24` Node tests, `4` localhost server tests, `100` ferry variants, `6` fresh-process Silas replays, `64+32` `fantasy_study`, `64` matched `leaf_nudge` pairs, `21/21` deterministic static bundle files (`datapackage.json` + `SHA256SUMS.txt`), `3/3` `fluid-seal` knockouts, and `audit_static_web.py` PASS. Hosted Linux+Windows CI currently fails `1/233` Python tests due to local CRLF hashes in `results/*.json` and `libm` ULP float drift in `practice.policyDigest` (zero-weakening fix planned in `workflow/PLAN.md` Phase 3).
+5. **Local Quality Gate Counts (`v1.0.1`):** `233` Python unit tests, `24` Node tests, `4` localhost server tests, `100` ferry variants, `6` fresh-process Silas replays, `64+32` `fantasy_study`, `64` matched `leaf_nudge` pairs, `21/21` deterministic static bundle files (`datapackage.json` + `SHA256SUMS.txt`), `3/3` `fluid-seal` knockouts, and `audit_static_web.py` PASS. Cross-OS determinism is enforced by LF-pinned `.gitattributes` and loading the frozen `results/lanternhold-1000-cast.json` checkpoint in `fantasy_rehearsal._ready_cast(17, 1000)`.

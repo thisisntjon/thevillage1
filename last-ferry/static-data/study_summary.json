@@ -90,10 +90,10 @@
     }
   },
   "source_receipts": {
-    "social-deduction-lab/results/lanternhold-1000-sweep.json": "4b13a81cdf0c07ec77d2cd1692df1fa4704466aba7b330bdff3bd1239312fc10",
-    "social-deduction-lab/results/lanternhold-1000-study.json": "fa9041bf9263ef94fbe4a801c3bb2ccb7b4c314eb30197964a760dca96885987",
-    "social-deduction-lab/results/lanternhold-leaf-nudge.json": "a8cac0fb7c3c88644390a18c9c9135af823ca04deee39bafb80edc13bf7606d8",
-    "social-deduction-lab/results/social-memory.json": "6b8c89feaba7bb605b15ffbf3a83b4f36506e68c16be2017fc5b46e94872d970",
+    "social-deduction-lab/results/lanternhold-1000-sweep.json": "3c95ecdedbb4eb6cf8e245dc11006cdaa7c3ec8ea766c72406c6af7b5facdb84",
+    "social-deduction-lab/results/lanternhold-1000-study.json": "1a882747e679ca083b9b20e6194fadbda05af8e1aaf03b4995ec7498fe0c914c",
+    "social-deduction-lab/results/lanternhold-leaf-nudge.json": "441fd04449ecc2d2af5e05a5632f48c0894975b3597b11f4d9361365b02b7ea0",
+    "social-deduction-lab/results/social-memory.json": "fab561902a5841b4fe03c913635b3189776a9516a1ded6cfbe0784e799ee504d",
     "last-ferry/experiments/emotions-100.json": "1a80d7201ea9ab3e0cc33da20154994817b984a88029b77f4c27d04eca98b4fa",
     "last-ferry/experiments/silas-2335.json": "0a1c5752ecd986a634933a923968603bebed4de2f59765e7e56dfc60b8a49536"
   }

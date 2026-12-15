@@ -18,7 +18,7 @@
       "format": "json",
       "mediatype": "application/json",
       "bytes": 8404,
-      "hash": "sha256:2cc4154b6090b9b0a7d13bf9548a490ab921fcbb50de6883c7cc58c56141bc4d"
+      "hash": "sha256:8472abc8d5f907f85735de34be08072a3d47abcae5ae8de8532bca7377729a45"
     },
     {
       "name": "blind-ballot-schema_json",
@@ -58,7 +58,7 @@
       "format": "json",
       "mediatype": "application/json",
       "bytes": 1934,
-      "hash": "sha256:b053f8ad49ae50bdc673f6abeee35df6b83e5da075a814ef03dd8ea929f0b2f6"
+      "hash": "sha256:9212dcd9a2125f4f34a7ca35c1289e8fdc1f18bcf72648466a413fad363a79bd"
     },
     {
       "name": "manifest_json",
@@ -66,7 +66,7 @@
       "format": "json",
       "mediatype": "application/json",
       "bytes": 7736,
-      "hash": "sha256:ccdbcc2d9ccff8a2873952b26bb0a2f81c84ec5fa0825affc6a1abf6771ae4d3"
+      "hash": "sha256:1bceab552ed2354c9c26eddfd0c70df0b0a992ed74a9952422712c395f642a5a"
     },
     {
       "name": "productions_w17-c1-t21-r1000_json",
@@ -162,7 +162,7 @@
       "format": "json",
       "mediatype": "application/json",
       "bytes": 4555,
-      "hash": "sha256:45e6aec567970be75db78d7c04fb7e671ec1143526e66eb5caa5245e68782244"
+      "hash": "sha256:9d911cac8194523f9e35f203993230ed4a0495f726eced4700f7dcada00ff53f"
     }
   ]
 }

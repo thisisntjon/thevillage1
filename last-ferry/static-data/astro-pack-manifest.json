@@ -12,7 +12,7 @@
   ],
   "file_count": 42,
   "total_bytes": 833857,
-  "total_gzip_bytes": 157356,
+  "total_gzip_bytes": 157343,
   "files": [
     {
       "path": "index.html",
@@ -185,14 +185,14 @@
     {
       "path": "static-data/lanternhold-curve.json",
       "bytes": 1934,
-      "gzip_bytes": 491,
-      "sha256": "b053f8ad49ae50bdc673f6abeee35df6b83e5da075a814ef03dd8ea929f0b2f6"
+      "gzip_bytes": 487,
+      "sha256": "9212dcd9a2125f4f34a7ca35c1289e8fdc1f18bcf72648466a413fad363a79bd"
     },
     {
       "path": "static-data/manifest.json",
       "bytes": 7736,
-      "gzip_bytes": 2192,
-      "sha256": "ccdbcc2d9ccff8a2873952b26bb0a2f81c84ec5fa0825affc6a1abf6771ae4d3"
+      "gzip_bytes": 2191,
+      "sha256": "1bceab552ed2354c9c26eddfd0c70df0b0a992ed74a9952422712c395f642a5a"
     },
     {
       "path": "static-data/productions/w17-c1-t21-r1000.json",
@@ -263,8 +263,8 @@
     {
       "path": "static-data/study_summary.json",
       "bytes": 4555,
-      "gzip_bytes": 1969,
-      "sha256": "45e6aec567970be75db78d7c04fb7e671ec1143526e66eb5caa5245e68782244"
+      "gzip_bytes": 1961,
+      "sha256": "9d911cac8194523f9e35f203993230ed4a0495f726eced4700f7dcada00ff53f"
     }
   ]
 }
